@@ -248,15 +248,18 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:명일방주: 엔드필드 방송 30분 전
-TRIGGER:-PT30M
+DESCRIPTION:자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치 종료 2일 전
+TRIGGER:P2W4DT20H59M59S
 END:VALARM
-DESCRIPTION:https://www.youtube.com/watch?v=vpr1L_5SJ4A
-DTEND:20261121T130000Z
-DTSTART:20261121T113000Z
-SUMMARY:[명일방주: 엔드필드] 「명일방주: 엔드필드」신규 버전 & 2.0 공개 미리보기 특별 방송
-UID:endfield-vpr1L_5SJ4A@gameschedule
-URL:https://www.youtube.com/watch?v=vpr1L_5SJ4A
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치 종료 3시간 전
+TRIGGER:P2W6DT17H59M59S
+END:VALARM
+DTEND:20261215T065959Z
+DTSTART:20261124T100000Z
+SUMMARY:[원신] [픽업] 자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치
+UID:genshin-banner-242@gameschedule
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -297,22 +300,6 @@ DTSTART:20261111T030000Z
 SUMMARY:[이환] [픽업] 엘림\, 신쿠
 UID:ihwan-off-264952-엘림@gameschedule
 URL:https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치 종료 2일 전
-TRIGGER:P2W4DT20H59M59S
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치 종료 3시간 전
-TRIGGER:P2W6DT17H59M59S
-END:VALARM
-DTEND:20261215T065959Z
-DTSTART:20261124T100000Z
-SUMMARY:[원신] [픽업] 자백\, 린네아\, 바레사\, 차스카\, 실로닌\, 말라니\, 키니치
-UID:genshin-banner-242@gameschedule
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
