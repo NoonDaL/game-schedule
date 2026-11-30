@@ -1287,7 +1287,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00"
+    "updated_at": "2026-11-30T18:07:41.537414+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1504,7 +1504,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1518,7 +1518,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1535,7 +1535,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1552,7 +1552,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1573,7 +1573,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2118,7 +2118,7 @@
     "url": "https://www.youtube.com/watch?v=MK4bIOILTHM",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2321,7 +2321,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00"
+    "updated_at": "2026-11-30T18:07:41.537414+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2675,7 +2675,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2700,7 +2700,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3145,25 +3145,6 @@
     "source": "youtube",
     "updated_at": "2026-11-21T06:47:49.727373+00:00"
   },
-  "manual-474794e4@gameschedule": {
-    "uid": "manual-474794e4@gameschedule",
-    "game": "명일방주: 엔드필드",
-    "type": "banner",
-    "title": "[픽업] 로시",
-    "start": "2026-12-16T04:00:00+00:00",
-    "end": "2027-01-06T22:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-11-25T08:05:16.733287+00:00",
-    "chars": [
-      "로시"
-    ],
-    "note": "재구축 헤드헌팅 #1 「붉은색의 진주」 (복각). 12/16 12:00(서버) ~ 버전 업데이트 점검 전. 종료는 버전 가이드의 다음 점검 시작(01/07 06:00 서버). 공지가 나오면 자동이 대체한다.",
-    "confirmed": true,
-    "image": {
-      "yt": "Uxu0wlEnRQg"
-    }
-  },
   "manual-2e45214d@gameschedule": {
     "uid": "manual-2e45214d@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -3421,24 +3402,24 @@
     "uid": "endfield-off-0740-2@gameschedule",
     "game": "명일방주: 엔드필드",
     "type": "banner",
-    "title": "[예측] 로시",
+    "title": "[픽업] 로시",
     "version_name": "뜻밖의 만남, 버섯 동산 대모험",
     "chars": [
       "로시"
     ],
     "start": "2026-12-16T04:00:00+00:00",
-    "end": "2027-01-06T04:00:00+00:00",
+    "end": "2027-01-06T22:00:00+00:00",
     "start_confirmed": true,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
     "date_evidence": {
-      "method": "next_version_estimate"
+      "method": "version_guide_close"
     },
     "url": "https://endfield.gryphline.com/ko-kr/news/0740",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-11-25T08:05:16.733287+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "image": {
       "yt": "Uxu0wlEnRQg"
     }
@@ -3454,7 +3435,7 @@
     "url": "https://www.youtube.com/watch?v=eHkaECBEoUo",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
+    "updated_at": "2026-11-30T18:07:41.537414+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
