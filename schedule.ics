@@ -158,6 +158,19 @@ UID:manual-e0e0d999@gameschedule
 URL:https://www.agfkorea.com/
 END:VEVENT
 BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:퍼니싱: 그레이 레이븐 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/@PGR-KR
+DTEND:20261205T123000Z
+DTSTART:20261205T110000Z
+SUMMARY:[퍼니싱: 그레이 레이븐] 7주년 프리뷰 특별 방송
+UID:manual-e96cbccf@gameschedule
+URL:https://www.youtube.com/@PGR-KR
+END:VEVENT
+BEGIN:VEVENT
 DTEND:20261125T163000Z
 DTSTART:20261125T150000Z
 SUMMARY:[아주르 프로밀리아] 출시
