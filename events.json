@@ -1287,7 +1287,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00"
+    "updated_at": "2026-12-02T01:56:51.831834+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1504,7 +1504,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1518,7 +1518,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1535,7 +1535,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1552,7 +1552,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1573,7 +1573,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2107,31 +2107,6 @@
     "source": "youtube",
     "updated_at": "2026-10-18T10:49:15.840534+00:00"
   },
-  "ihwan-shp-2026-12-02@gameschedule": {
-    "uid": "ihwan-shp-2026-12-02@gameschedule",
-    "game": "이환",
-    "type": "banner",
-    "title": "[예측] Exe",
-    "version_name": "지금 거신 번호는",
-    "start": "2026-12-02T03:00:00+00:00",
-    "end": "2026-12-23T03:00:00+00:00",
-    "url": "https://www.youtube.com/watch?v=MK4bIOILTHM",
-    "url_kind": "공지",
-    "source": "showcase",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
-    "start_confirmed": false,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
-    "date_evidence": {
-      "method": "showcase_duration",
-      "url": "https://www.youtube.com/watch?v=MK4bIOILTHM"
-    },
-    "new_char": true,
-    "image": {
-      "yt": "ex-JoebggiE"
-    }
-  },
   "endfield-off-9560-2@gameschedule": {
     "uid": "endfield-off-9560-2@gameschedule",
     "game": "명일방주: 엔드필드",
@@ -2321,7 +2296,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00"
+    "updated_at": "2026-12-02T01:56:51.831834+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2646,11 +2621,7 @@
       "genshin-banner-240@gameschedule"
     ],
     "evidence_urls": [],
-    "url_kind": null,
-    "new_char": true,
-    "image": {
-      "yt": "6V0kctC2-Tg"
-    }
+    "url_kind": null
   },
   "ihwan-hint-MK4bIOILTHM@gameschedule": {
     "uid": "ihwan-hint-MK4bIOILTHM@gameschedule",
@@ -2675,7 +2646,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2700,7 +2671,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3435,7 +3406,7 @@
     "url": "https://www.youtube.com/watch?v=eHkaECBEoUo",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-01T01:42:27.907550+00:00",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3514,5 +3485,70 @@
     "url_kind": "공식 채널",
     "note": "Global 공식 X 12/5 11:00 UTC = 한국 20:00. 한국 공식 X(@grayraven_kr) 답글 공지도 12/5(토) 20:00. 유튜브 예정 라이브가 올라오면 자동으로 대체된다",
     "confirmed": true
+  },
+  "zzz-banner-76c6c48d4d@gameschedule": {
+    "uid": "zzz-banner-76c6c48d4d@gameschedule",
+    "game": "젠레스 존 제로",
+    "type": "banner",
+    "title": "[픽업] 앨리스",
+    "chars": [
+      "앨리스"
+    ],
+    "char_icons": {
+      "앨리스": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1401.png"
+    },
+    "confirmed": true,
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "date_evidence": {
+      "method": "fan_api_period"
+    },
+    "rerun": false,
+    "version": "3.4",
+    "version_name": null,
+    "start": "2027-01-01T04:00:00+00:00",
+    "end": "2027-01-12T06:59:59+00:00",
+    "url": null,
+    "source": "hoyolab",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "image": {
+      "yt": "aCbyeOersQw"
+    }
+  },
+  "ihwan-off-265318-Exe@gameschedule": {
+    "uid": "ihwan-off-265318-Exe@gameschedule",
+    "game": "이환",
+    "type": "banner",
+    "title": "[픽업] Exe, 카오스",
+    "version_name": "지금 거신 번호는",
+    "board": "오프라인 알고리즘",
+    "start": "2026-12-02T03:00:00+00:00",
+    "end": "2026-12-22T21:59:00+00:00",
+    "chars": [
+      "Exe",
+      "카오스"
+    ],
+    "confirmed": true,
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "evidence_uids": [
+      "ihwan-off-265318-Exe@gameschedule",
+      "ihwan-off-265318-카오스@gameschedule"
+    ],
+    "evidence_urls": [
+      "https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html"
+    ],
+    "new_char": true,
+    "image": {
+      "yt": "ex-JoebggiE"
+    }
   }
 }
