@@ -1,16 +1,4 @@
 {
-  "hsr-banner-83@gameschedule": {
-    "uid": "hsr-banner-83@gameschedule",
-    "game": "붕괴: 스타레일",
-    "type": "banner",
-    "title": "[배너 4.4] 스파키, 단항•등황, 에버나이트, 맥택, 한아, 서벌",
-    "start": "2026-07-15T02:00:00+00:00",
-    "end": "2026-08-05T10:59:00+00:00",
-    "url": null,
-    "source": "hoyolab",
-    "updated_at": "2026-07-10T12:16:35.857280+00:00",
-    "version_name": "적막이 깃든 순간, 울리는 경적"
-  },
   "hsr-banner-87@gameschedule": {
     "uid": "hsr-banner-87@gameschedule",
     "game": "붕괴: 스타레일",
@@ -1275,7 +1263,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00"
+    "updated_at": "2026-12-03T13:25:53.655296+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1492,7 +1480,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1506,7 +1494,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1523,7 +1511,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1540,7 +1528,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1557,7 +1545,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2276,7 +2264,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00"
+    "updated_at": "2026-12-03T13:25:53.655296+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2626,7 +2614,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2863,7 +2851,7 @@
     "game": "이환",
     "type": "banner",
     "title": "[예측] 니샤",
-    "version_name": null,
+    "version_name": "인형의 아름다운 소원",
     "start": "2026-12-23T03:00:00+00:00",
     "end": "2027-01-13T03:00:00+00:00",
     "url": "https://www.youtube.com/watch?v=dwt-MKfMblI",
@@ -2958,7 +2946,7 @@
     "game": "이환",
     "type": "banner",
     "title": "[예측] 앨리",
-    "version_name": null,
+    "version_name": "인형의 아름다운 소원",
     "start": "2027-01-13T03:00:00+00:00",
     "end": "2027-02-03T03:00:00+00:00",
     "url": "https://www.youtube.com/watch?v=q1F4Zjb8YE0",
@@ -3361,7 +3349,7 @@
     "url": "https://www.youtube.com/watch?v=eHkaECBEoUo",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3501,7 +3489,7 @@
     "start": "2026-12-04T12:00:00Z",
     "url": "https://www.youtube.com/watch?v=pMVc35-rDLY",
     "source": "youtube",
-    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
     "image": {
       "yt": "pMVc35-rDLY"
     }
@@ -3532,5 +3520,97 @@
     "image": {
       "yt": "fI3lXgUAdNQ"
     }
+  },
+  "ihwan-NVOMzgo9Bl4@gameschedule": {
+    "uid": "ihwan-NVOMzgo9Bl4@gameschedule",
+    "game": "이환",
+    "type": "broadcast",
+    "version": "1.6",
+    "title": "「이환」1.6 버전 프리뷰 특별 방송",
+    "start": "2026-12-09T11:30:00Z",
+    "url": "https://www.youtube.com/watch?v=NVOMzgo9Bl4",
+    "source": "youtube",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
+    "image": {
+      "yt": "NVOMzgo9Bl4"
+    }
+  },
+  "ihwan-ver-1.6@gameschedule": {
+    "uid": "ihwan-ver-1.6@gameschedule",
+    "game": "이환",
+    "type": "version",
+    "version": "1.6",
+    "version_name": "인형의 아름다운 소원",
+    "title": "1.6 버전 「인형의 아름다운 소원」",
+    "start": "2026-12-03T08:58:08Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=NVOMzgo9Bl4",
+    "url_kind": "공지",
+    "source": "youtube",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00"
+  },
+  "manual-fbd93cd3@gameschedule": {
+    "uid": "manual-fbd93cd3@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 헌츠원 릴리아",
+    "start": "2026-12-16T15:00:00+00:00",
+    "end": "2027-01-27T15:00:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
+    "chars": [
+      "헌츠원 릴리아"
+    ],
+    "note": "4.0 버전 전체. reverse1999-simulator.com 미래시(한국 서버) 기준. 이름은 의역일 수 있다. 버전 이름은 공식 PV 가 나오면 자동으로 붙는다.",
+    "confirmed": true
+  },
+  "manual-387a7a5a@gameschedule": {
+    "uid": "manual-387a7a5a@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 드레이크",
+    "start": "2027-01-06T15:00:00+00:00",
+    "end": "2027-01-27T15:00:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
+    "chars": [
+      "드레이크"
+    ],
+    "note": "4.0 후반기. 헌츠원 릴리아와 겹쳐 진행. reverse1999-simulator.com 미래시(한국 서버) 기준.",
+    "confirmed": true
+  },
+  "manual-b461db58@gameschedule": {
+    "uid": "manual-b461db58@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 페르히타",
+    "start": "2027-01-27T15:00:00+00:00",
+    "end": "2027-02-17T15:00:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
+    "chars": [
+      "페르히타"
+    ],
+    "note": "4.1 전반기. reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다.",
+    "predicted": true
+  },
+  "manual-a71dbdb4@gameschedule": {
+    "uid": "manual-a71dbdb4@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 에블린",
+    "start": "2027-02-17T15:00:00+00:00",
+    "end": "2027-03-03T15:00:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-03T13:25:53.655296+00:00",
+    "chars": [
+      "에블린"
+    ],
+    "note": "4.1 후반기(2주). reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다.",
+    "predicted": true
   }
 }
