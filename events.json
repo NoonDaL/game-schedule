@@ -132,18 +132,6 @@
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
   },
-  "wuwa-hint-RyNy4RVmXYI@gameschedule": {
-    "uid": "wuwa-hint-RyNy4RVmXYI@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "hint",
-    "title": "수수",
-    "start": "2026-08-04T10:00:15Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=RyNy4RVmXYI",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
   "hsr-P6GC-HP4lHo@gameschedule": {
     "uid": "hsr-P6GC-HP4lHo@gameschedule",
     "game": "붕괴: 스타레일",
@@ -1287,7 +1275,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00"
+    "updated_at": "2026-12-03T06:53:01.682911+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1504,7 +1492,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1518,7 +1506,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1535,7 +1523,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1552,17 +1540,13 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "chars": [
       "헤도네"
     ],
     "note": "3.9 전반기. reverse1999-simulator.com 미래시(한국 서버) 기준. 버전 이름은 공식 PV 가 나오면 자동으로 붙는다.",
     "confirmed": true,
-    "version_name": "다시 타올라라, 황금빛 바다여!",
-    "new_char": true,
-    "image": {
-      "yt": "aG374hoA1nQ"
-    }
+    "version_name": "다시 타올라라, 황금빛 바다여!"
   },
   "manual-bcf6f7ec@gameschedule": {
     "uid": "manual-bcf6f7ec@gameschedule",
@@ -1573,7 +1557,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2128,11 +2112,7 @@
     "url": "https://endfield.gryphline.com/ko-kr/news/9560",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-11-21T12:20:32.634631+00:00",
-    "new_char": true,
-    "image": {
-      "yt": "LGRJvchK9jg"
-    }
+    "updated_at": "2026-11-21T12:20:32.634631+00:00"
   },
   "endfield-off-9560-1@gameschedule": {
     "uid": "endfield-off-9560-1@gameschedule",
@@ -2296,7 +2276,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00"
+    "updated_at": "2026-12-03T06:53:01.682911+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2635,31 +2615,6 @@
     "source": "youtube",
     "updated_at": "2026-11-05T06:17:01.618844+00:00"
   },
-  "wuwa-pred-2026-11-12@gameschedule": {
-    "uid": "wuwa-pred-2026-11-12@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "banner",
-    "title": "[픽업] 릴리, 시그리카, 구원",
-    "version_name": "아득한 꿈속, 잔잔히 스러진 백합",
-    "start": "2026-11-11T15:00:00+00:00",
-    "end": "2026-12-03T03:59:00+00:00",
-    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
-    "url_kind": "공지",
-    "source": "cycle",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
-    "start_confirmed": true,
-    "end_confirmed": true,
-    "confirmed": true,
-    "predicted": false,
-    "date_evidence": {
-      "method": "explicit_window",
-      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784"
-    },
-    "new_char": true,
-    "image": {
-      "yt": "nNuN0rPi2YA"
-    }
-  },
   "wuwa-pred-2026-12-03@gameschedule": {
     "uid": "wuwa-pred-2026-12-03@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -2671,7 +2626,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3055,12 +3010,12 @@
     },
     "rerun": false,
     "version": "3.4",
-    "version_name": null,
+    "version_name": "긴 나날의 끝자락",
     "start": "2026-12-02T03:00:00+00:00",
     "end": "2027-01-12T06:59:59+00:00",
     "url": null,
     "source": "hoyolab",
-    "updated_at": "2026-11-21T13:24:16.585443+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "new_char": true,
     "image": {
       "yt": "SpsokNg4Ww8"
@@ -3406,7 +3361,7 @@
     "url": "https://www.youtube.com/watch?v=eHkaECBEoUo",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3472,20 +3427,6 @@
       "yt": "HDnNltjLvfo"
     }
   },
-  "manual-e96cbccf@gameschedule": {
-    "uid": "manual-e96cbccf@gameschedule",
-    "game": "퍼니싱: 그레이 레이븐",
-    "type": "broadcast",
-    "title": "7주년 프리뷰 특별 방송",
-    "start": "2026-12-05T11:00:00+00:00",
-    "end": null,
-    "url": "https://www.youtube.com/@PGR-KR",
-    "source": "manual",
-    "updated_at": "2026-11-30T17:52:35.092580+00:00",
-    "url_kind": "공식 채널",
-    "note": "Global 공식 X 12/5 11:00 UTC = 한국 20:00. 한국 공식 X(@grayraven_kr) 답글 공지도 12/5(토) 20:00. 유튜브 예정 라이브가 올라오면 자동으로 대체된다",
-    "confirmed": true
-  },
   "zzz-banner-76c6c48d4d@gameschedule": {
     "uid": "zzz-banner-76c6c48d4d@gameschedule",
     "game": "젠레스 존 제로",
@@ -3505,12 +3446,12 @@
     },
     "rerun": false,
     "version": "3.4",
-    "version_name": null,
+    "version_name": "긴 나날의 끝자락",
     "start": "2027-01-01T04:00:00+00:00",
     "end": "2027-01-12T06:59:59+00:00",
     "url": null,
     "source": "hoyolab",
-    "updated_at": "2026-12-02T01:56:51.831834+00:00",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
     "image": {
       "yt": "aCbyeOersQw"
     }
@@ -3549,6 +3490,47 @@
     "new_char": true,
     "image": {
       "yt": "ex-JoebggiE"
+    }
+  },
+  "genshin-pMVc35-rDLY@gameschedule": {
+    "uid": "genshin-pMVc35-rDLY@gameschedule",
+    "game": "원신",
+    "type": "broadcast",
+    "version": "7.3",
+    "title": "원신 | 7.3 버전 특별 방송 예고",
+    "start": "2026-12-04T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=pMVc35-rDLY",
+    "source": "youtube",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "image": {
+      "yt": "pMVc35-rDLY"
+    }
+  },
+  "zzz-ver-3.4@gameschedule": {
+    "uid": "zzz-ver-3.4@gameschedule",
+    "game": "젠레스 존 제로",
+    "type": "version",
+    "version": "3.4",
+    "version_name": "긴 나날의 끝자락",
+    "title": "3.4 버전 「긴 나날의 끝자락」",
+    "start": "2026-12-02T03:30:24Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=hSrBl1jsrDM",
+    "url_kind": "공지",
+    "source": "youtube",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00"
+  },
+  "pgr-fI3lXgUAdNQ@gameschedule": {
+    "uid": "pgr-fI3lXgUAdNQ@gameschedule",
+    "game": "퍼니싱: 그레이 레이븐",
+    "type": "broadcast",
+    "title": "「퍼니싱: 그레이 레이븐」 [그대가 내일에 태어나기를] 7주년 프리뷰 특별 방송",
+    "start": "2026-12-05T11:00:00Z",
+    "url": "https://www.youtube.com/watch?v=fI3lXgUAdNQ",
+    "source": "youtube",
+    "updated_at": "2026-12-03T06:53:01.682911+00:00",
+    "image": {
+      "yt": "fI3lXgUAdNQ"
     }
   }
 }
