@@ -395,12 +395,14 @@
         "first": "2027-02-17T15:00:00+00:00"
       }
     },
-    "versions": {}
+    "versions": {
+      "문지기는 누구인가?": "V68ebl6cQNU"
+    }
   },
   "퍼니싱: 그레이 레이븐": {
     "key": "pgr",
     "avatar": "https://yt3.ggpht.com/ue0j73c7U0UAN_gfxl216ZgQacKxfNzWwiPp3t0x0hz9DSU61IfriO7OVvHHaHRTNXad0bwSqhc=s800-c-k-c0x00ffffff-no-rj",
-    "banner": "https://yt3.googleusercontent.com/Q4595ekdG_vXanRqNZ1VL10VK2q4F0U57IqiwZ0tqykyofpe4MW89GDfvNSXMBeMDh6LwlV7=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "banner": "https://yt3.googleusercontent.com/m2qoZkh2CRl8zAYMroB6EWwvRNZkgrYlmJjFHofnF26PpKh0-MzLEUOu9t4mESC1dCuTS4SWGg=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "channel": "https://www.youtube.com/channel/UCD3ClCZBZ8VLg_PfYMGOJjA",
     "chars": {
       "카레니나·신항": {
@@ -425,7 +427,9 @@
         "short": true
       }
     },
-    "versions": {}
+    "versions": {
+      "그대가 내일에 태어나기를": "Jv1bd4E9gSk"
+    }
   },
   "아주르 프로밀리아": {
     "key": "azur",
@@ -439,6 +443,24 @@
       },
       "미나모토 치요": {
         "first": "2026-12-16T20:00:00+00:00"
+      }
+    },
+    "versions": {}
+  },
+  "실버팰리스": {
+    "key": "silver",
+    "avatar": "https://yt3.ggpht.com/Vtpwq0HxBSAQl_gYGwrB8L03GAOpShVVduPCA2owc9dEduNJBjziaL8D0i6aHVcnC7udWoHk=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/gAaCRMCLlJfEH6g6MZAwz-cvba477vkaVvpdyk6ALIA2MWm7SBpy_zLvxbNv4n15OJktgQx5=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "channel": "https://www.youtube.com/channel/UC2_90rY9bL2-aAK1Ttox6Pw",
+    "chars": {
+      "신데렐라": {
+        "first": "2026-12-13T15:00:00+00:00",
+        "yt": "zp87_4psoKA"
+      },
+      "붉은 장미": {
+        "first": "2027-01-03T15:00:00+00:00",
+        "yt": "MFTvOU4qnyM",
+        "short": true
       }
     },
     "versions": {}

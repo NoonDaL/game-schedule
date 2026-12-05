@@ -1,8 +1,8 @@
 BEGIN:VCALENDAR
 X-WR-CALNAME:게임 일정
 NAME:게임 일정
-X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 픽업/방송 (일부 추정 포함)
-DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 픽업/방송 (일부 추정 포함)
+X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버팰리스 픽업/방송 (일부 추정 포함)
+DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버팰리스 픽업/방송 (일부 추정 포함)
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 VERSION:2.0
@@ -229,6 +229,12 @@ UID:wuwa-YyHHxH4TY3c@gameschedule
 URL:https://www.youtube.com/watch?v=YyHHxH4TY3c
 END:VEVENT
 BEGIN:VEVENT
+DTEND:20270103T150000Z
+DTSTART:20261213T150000Z
+SUMMARY:[실버팰리스] [예측] 신데렐라
+UID:manual-5d201821@gameschedule
+END:VEVENT
+BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:케르 종료 2일 전
@@ -245,6 +251,12 @@ DTSTART:20261125T040000Z
 SUMMARY:[명일방주: 엔드필드] [픽업] 케르
 UID:endfield-off-0740-0@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
+END:VEVENT
+BEGIN:VEVENT
+DTEND:20270124T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:[실버팰리스] [예측] 붉은 장미
+UID:manual-1da52a72@gameschedule
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -303,12 +315,12 @@ UID:ihwan-shp-2027-01-13@gameschedule
 URL:https://www.youtube.com/watch?v=q1F4Zjb8YE0
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://www.youtube.com/watch?v=eHkaECBEoUo
+DESCRIPTION:https://www.youtube.com/watch?v=nl_4lM79IRs
 DTEND:20270118T150000Z
 DTSTART:20261216T150000Z
 SUMMARY:[퍼니싱: 그레이 레이븐] [예측] 카오스
 UID:pgr-shp-2026-12-17@gameschedule
-URL:https://www.youtube.com/watch?v=eHkaECBEoUo
+URL:https://www.youtube.com/watch?v=nl_4lM79IRs
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
