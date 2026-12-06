@@ -120,17 +120,6 @@
     "source": "youtube",
     "updated_at": "2026-08-17T17:41:45.077803+00:00"
   },
-  "ihwan-7KQ_fEnYLqo@gameschedule": {
-    "uid": "ihwan-7KQ_fEnYLqo@gameschedule",
-    "game": "이환",
-    "type": "broadcast",
-    "version": "1.3",
-    "title": "「이환」 1.3 버전 프리뷰 특별 방송",
-    "start": "2026-08-08T11:20:00Z",
-    "url": "https://www.youtube.com/watch?v=7KQ_fEnYLqo",
-    "source": "youtube",
-    "updated_at": "2026-08-17T17:41:45.077803+00:00"
-  },
   "ihwan-hint-b7XDjnBiLn0@gameschedule": {
     "uid": "ihwan-hint-b7XDjnBiLn0@gameschedule",
     "game": "이환",
@@ -223,21 +212,6 @@
       "링코"
     ],
     "url": "https://www.youtube.com/watch?v=EHrwyVbZSAo",
-    "url_kind": "공지",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
-  "endfield-rel-2026-08-08@gameschedule": {
-    "uid": "endfield-rel-2026-08-08@gameschedule",
-    "game": "명일방주: 엔드필드",
-    "type": "release",
-    "version": null,
-    "version_name": "심연으로",
-    "title": "버전 출시",
-    "start": "2026-08-08T15:00:00+00:00",
-    "end": null,
-    "chars": [],
-    "url": "https://www.youtube.com/watch?v=zwijZviOauA",
     "url_kind": "공지",
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
@@ -922,20 +896,6 @@
     "source": "youtube",
     "updated_at": "2026-09-11T14:25:16.662707+00:00"
   },
-  "ihwan-ver-1.3@gameschedule": {
-    "uid": "ihwan-ver-1.3@gameschedule",
-    "game": "이환",
-    "type": "version",
-    "version": "1.3",
-    "version_name": "안개 너머의 별빛",
-    "title": "1.3 버전 「안개 너머의 별빛」",
-    "start": "2026-08-08T13:22:15Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=7KQ_fEnYLqo",
-    "url_kind": "공지",
-    "source": "youtube",
-    "updated_at": "2026-09-11T14:25:16.662707+00:00"
-  },
   "ihwan-ver-1.4@gameschedule": {
     "uid": "ihwan-ver-1.4@gameschedule",
     "game": "이환",
@@ -1216,7 +1176,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00"
+    "updated_at": "2026-12-06T20:16:20.940851+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1433,7 +1393,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1447,7 +1407,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1464,7 +1424,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1481,7 +1441,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1498,7 +1458,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2217,7 +2177,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00"
+    "updated_at": "2026-12-06T20:16:20.940851+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2553,7 +2513,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2770,7 +2730,7 @@
     "url": "https://www.youtube.com/watch?v=dwt-MKfMblI",
     "url_kind": "쇼케이스",
     "source": "showcase",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2865,7 +2825,7 @@
     "url": "https://www.youtube.com/watch?v=q1F4Zjb8YE0",
     "url_kind": "쇼케이스",
     "source": "showcase",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3262,7 +3222,7 @@
     "url": "https://www.youtube.com/watch?v=7ykPZukyj24",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3432,7 +3392,7 @@
     "start": "2026-12-09T11:30:00Z",
     "url": "https://www.youtube.com/watch?v=NVOMzgo9Bl4",
     "source": "youtube",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "image": {
       "yt": "NVOMzgo9Bl4"
     }
@@ -3460,7 +3420,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3481,7 +3441,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3534,7 +3494,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00",
+    "updated_at": "2026-12-06T20:16:20.940851+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3579,7 +3539,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-06T07:03:10.298634+00:00"
+    "updated_at": "2026-12-06T20:16:20.940851+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
