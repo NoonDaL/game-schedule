@@ -516,6 +516,19 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:붕괴: 스타레일 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/watch?v=icurj1hV2gA
+DTEND:20261211T130000Z
+DTSTART:20261211T113000Z
+SUMMARY:[붕괴: 스타레일] 〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램
+UID:hsr-icurj1hV2gA@gameschedule
+URL:https://www.youtube.com/watch?v=icurj1hV2gA
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:도산소옥 종료 2일 전
 TRIGGER:P2W5DT4H59M
 END:VALARM

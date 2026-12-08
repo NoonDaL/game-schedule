@@ -1153,7 +1153,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00"
+    "updated_at": "2026-12-08T01:45:24.538583+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1370,7 +1370,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1384,7 +1384,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1401,7 +1401,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1418,7 +1418,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1435,7 +1435,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2154,7 +2154,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00"
+    "updated_at": "2026-12-08T01:45:24.538583+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2490,7 +2490,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2707,7 +2707,7 @@
     "url": "https://www.youtube.com/watch?v=dwt-MKfMblI",
     "url_kind": "쇼케이스",
     "source": "showcase",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2802,7 +2802,7 @@
     "url": "https://www.youtube.com/watch?v=q1F4Zjb8YE0",
     "url_kind": "쇼케이스",
     "source": "showcase",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3199,7 +3199,7 @@
     "url": "https://www.youtube.com/watch?v=7ykPZukyj24",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3369,7 +3369,7 @@
     "start": "2026-12-09T11:30:00Z",
     "url": "https://www.youtube.com/watch?v=NVOMzgo9Bl4",
     "source": "youtube",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "image": {
       "yt": "NVOMzgo9Bl4"
     }
@@ -3397,7 +3397,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3418,7 +3418,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3471,7 +3471,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3516,7 +3516,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-07T07:40:12.529686+00:00"
+    "updated_at": "2026-12-08T01:45:24.538583+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3583,6 +3583,20 @@
     "image": {
       "yt": "MFTvOU4qnyM",
       "short": true
+    }
+  },
+  "hsr-icurj1hV2gA@gameschedule": {
+    "uid": "hsr-icurj1hV2gA@gameschedule",
+    "game": "붕괴: 스타레일",
+    "type": "broadcast",
+    "version": "4.8",
+    "title": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
+    "start": "2026-12-11T11:30:00Z",
+    "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
+    "source": "youtube",
+    "updated_at": "2026-12-08T01:45:24.538583+00:00",
+    "image": {
+      "yt": "icurj1hV2gA"
     }
   }
 }
