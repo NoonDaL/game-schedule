@@ -58,8 +58,8 @@ DESCRIPTION:이환 방송 30분 전
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:https://www.youtube.com/watch?v=NVOMzgo9Bl4
-DTEND:20261209T130000Z
-DTSTART:20261209T113000Z
+DTEND:20261209T125000Z
+DTSTART:20261209T112000Z
 SUMMARY:[이환] 「이환」1.6 버전 프리뷰 특별 방송
 UID:ihwan-NVOMzgo9Bl4@gameschedule
 URL:https://www.youtube.com/watch?v=NVOMzgo9Bl4
@@ -267,20 +267,12 @@ SUMMARY:[실버 팰리스] [예측] 붉은 장미
 UID:manual-2963e561@gameschedule
 END:VEVENT
 BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:은랑 LV.999\, 스파키\, 효광 종료 2일 전
-TRIGGER:P2W5DT59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:은랑 LV.999\, 스파키\, 효광 종료 3시간 전
-TRIGGER:P2W6DT21H59M
-END:VALARM
-DTEND:20261202T035900Z
-DTSTART:20261111T030000Z
-SUMMARY:[붕괴: 스타레일] [픽업] 은랑 LV.999\, 스파키\, 효광
-UID:hsr-banner-101@gameschedule
+DESCRIPTION:https://www.youtube.com/watch?v=0oHmFEKYiX8
+DTEND:20270118T150000Z
+DTSTART:20261216T150000Z
+SUMMARY:[퍼니싱: 그레이 레이븐] [예측] 카오스
+UID:pgr-shp-2026-12-17@gameschedule
+URL:https://www.youtube.com/watch?v=0oHmFEKYiX8
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://www.youtube.com/watch?v=t9OeVIBZtuI
@@ -289,14 +281,6 @@ DTSTART:20270112T150000Z
 SUMMARY:[이환] [예측] 앨리
 UID:ihwan-shp-2027-01-13@gameschedule
 URL:https://www.youtube.com/watch?v=t9OeVIBZtuI
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.youtube.com/watch?v=0oHmFEKYiX8
-DTEND:20270118T150000Z
-DTSTART:20261216T150000Z
-SUMMARY:[퍼니싱: 그레이 레이븐] [예측] 카오스
-UID:pgr-shp-2026-12-17@gameschedule
-URL:https://www.youtube.com/watch?v=0oHmFEKYiX8
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -348,24 +332,6 @@ DTEND:20261223T043000Z
 DTSTART:20261223T030000Z
 SUMMARY:[붕괴: 스타레일] [예측] 젠레스 존 제로 콜라보
 UID:manual-27d5f51c@gameschedule
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:엘림\, 신쿠 종료 2일 전
-TRIGGER:P2W4DT18H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:엘림\, 신쿠 종료 3시간 전
-TRIGGER:P2W6DT15H59M
-END:VALARM
-DESCRIPTION:https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
-DTEND:20261201T215900Z
-DTSTART:20261111T030000Z
-SUMMARY:[이환] [픽업] 엘림\, 신쿠
-UID:ihwan-off-264952-엘림@gameschedule
-URL:https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM

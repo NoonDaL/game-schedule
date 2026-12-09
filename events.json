@@ -132,42 +132,6 @@
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
   },
-  "ihwan-hint-kgfqCYynz6s@gameschedule": {
-    "uid": "ihwan-hint-kgfqCYynz6s@gameschedule",
-    "game": "이환",
-    "type": "hint",
-    "title": "잔홍",
-    "start": "2026-08-11T09:21:06Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=kgfqCYynz6s",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
-  "ihwan-hint-jEHQy0TFmy0@gameschedule": {
-    "uid": "ihwan-hint-jEHQy0TFmy0@gameschedule",
-    "game": "이환",
-    "type": "hint",
-    "title": "잔홍",
-    "start": "2026-08-11T09:20:25Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=jEHQy0TFmy0",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
-  "ihwan-hint-qgFp22vGdro@gameschedule": {
-    "uid": "ihwan-hint-qgFp22vGdro@gameschedule",
-    "game": "이환",
-    "type": "hint",
-    "title": "잔홍",
-    "start": "2026-08-11T09:18:37Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=qgFp22vGdro",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
   "wuwa-rel-2026-08-19@gameschedule": {
     "uid": "wuwa-rel-2026-08-19@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -935,18 +899,6 @@
     "note": "평촌CGV점·금강스마트점. 4주마다 주차별 특전 변경, 현장 이벤트(일일카페 등)는 추후 공지. 경기도 IP기업 지원사업.",
     "confirmed": true
   },
-  "pgr-hint-qu6zTSJ6Sbk@gameschedule": {
-    "uid": "pgr-hint-qu6zTSJ6Sbk@gameschedule",
-    "game": "퍼니싱: 그레이 레이븐",
-    "type": "hint",
-    "title": "카레니나·신항",
-    "start": "2026-08-11T04:00:25Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=qu6zTSJ6Sbk",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-09-11T16:23:07.293191+00:00"
-  },
   "pgr-rel-2026-08-18@gameschedule": {
     "uid": "pgr-rel-2026-08-18@gameschedule",
     "game": "퍼니싱: 그레이 레이븐",
@@ -1153,7 +1105,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00"
+    "updated_at": "2026-12-09T10:55:03.661056+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1370,7 +1322,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1384,7 +1336,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1401,7 +1353,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1418,7 +1370,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1435,7 +1387,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2150,7 +2102,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00"
+    "updated_at": "2026-12-09T10:55:03.661056+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2301,11 +2253,7 @@
     "end": "2026-12-02T03:59:00+00:00",
     "url": null,
     "source": "hoyolab",
-    "updated_at": "2026-11-21T13:24:16.585443+00:00",
-    "image": {
-      "src": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
-      "wide": "2sUF2R9FtjE"
-    }
+    "updated_at": "2026-11-21T13:24:16.585443+00:00"
   },
   "hsr-banner-102@gameschedule": {
     "uid": "hsr-banner-102@gameschedule",
@@ -2486,7 +2434,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2619,11 +2567,7 @@
     ],
     "evidence_urls": [
       "https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html"
-    ],
-    "new_char": true,
-    "image": {
-      "yt": "MK4bIOILTHM"
-    }
+    ]
   },
   "wuwa-hint-oc25BG8Nh1g@gameschedule": {
     "uid": "wuwa-hint-oc25BG8Nh1g@gameschedule",
@@ -2703,7 +2647,7 @@
     "url": "https://www.youtube.com/watch?v=t9OeVIBZtuI",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -2797,7 +2741,7 @@
     "url": "https://www.youtube.com/watch?v=t9OeVIBZtuI",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3194,7 +3138,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3361,10 +3305,10 @@
     "type": "broadcast",
     "version": "1.6",
     "title": "「이환」1.6 버전 프리뷰 특별 방송",
-    "start": "2026-12-09T11:30:00Z",
+    "start": "2026-12-09T11:20:00Z",
     "url": "https://www.youtube.com/watch?v=NVOMzgo9Bl4",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "image": {
       "yt": "NVOMzgo9Bl4"
     }
@@ -3392,7 +3336,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3413,7 +3357,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3466,7 +3410,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3511,7 +3455,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00"
+    "updated_at": "2026-12-09T10:55:03.661056+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3589,7 +3533,7 @@
     "start": "2026-12-11T11:30:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00",
+    "updated_at": "2026-12-09T10:55:03.661056+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
