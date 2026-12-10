@@ -216,18 +216,6 @@
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
   },
-  "re1999-hint-DDapNPktn2s@gameschedule": {
-    "uid": "re1999-hint-DDapNPktn2s@gameschedule",
-    "game": "리버스: 1999",
-    "type": "hint",
-    "title": "리아논",
-    "start": "2026-08-12T07:15:20Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=DDapNPktn2s",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
   "wuwa-off-5229@gameschedule": {
     "uid": "wuwa-off-5229@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -1105,7 +1093,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00"
+    "updated_at": "2026-12-10T22:19:34.623265+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1322,7 +1310,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1336,7 +1324,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1353,7 +1341,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1370,7 +1358,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1387,7 +1375,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2102,7 +2090,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00"
+    "updated_at": "2026-12-10T22:19:34.623265+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2434,7 +2422,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3087,7 +3075,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3285,7 +3273,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3306,7 +3294,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3359,7 +3347,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3404,7 +3392,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00"
+    "updated_at": "2026-12-10T22:19:34.623265+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3482,7 +3470,7 @@
     "start": "2026-12-11T11:30:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
@@ -3512,10 +3500,10 @@
       "니샤",
       "앨리"
     ],
-    "url": "https://www.youtube.com/watch?v=t9OeVIBZtuI",
+    "url": "https://www.youtube.com/watch?v=-RxSHNpIW6Y",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-08T18:01:07.915357+00:00"
+    "updated_at": "2026-12-10T22:19:34.623265+00:00"
   },
   "manual-66ef0306@gameschedule": {
     "uid": "manual-66ef0306@gameschedule",
@@ -3526,7 +3514,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3548,7 +3536,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T02:47:36.801921+00:00",
+    "updated_at": "2026-12-10T22:19:34.623265+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3559,7 +3547,8 @@
     "new_char": true,
     "image": {
       "yt": "q1F4Zjb8YE0",
-      "short": true
+      "short": true,
+      "wide": "-RxSHNpIW6Y"
     }
   }
 }
