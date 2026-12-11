@@ -1093,7 +1093,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00"
+    "updated_at": "2026-12-11T11:13:41.692503+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1310,7 +1310,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1324,7 +1324,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1341,7 +1341,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1358,7 +1358,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1375,7 +1375,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2090,7 +2090,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00"
+    "updated_at": "2026-12-11T11:13:41.692503+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2422,7 +2422,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2746,7 +2746,11 @@
     "source": "manual",
     "updated_at": "2026-11-20T14:40:14.440531+00:00",
     "note": "전국 8개 매장 콜라보 인형 (배추닭, 스티칭 키보 3종). 프리뷰 방송(11-20) 콜라보 일정 화면 기준.",
-    "confirmed": true
+    "confirmed": true,
+    "image": {
+      "src": "https://dszw1qtcnsa5e.cloudfront.net/community/20261210/77866f9c-7f0f-498b-bfe5-788bbc4a69b3/%EC%A7%B1%EC%98%A4%EB%9D%BD%EC%8B%A4%EC%BD%9C%EB%9D%BC%EB%B3%B4%EB%A9%94%EC%9D%B8.jpg",
+      "page": "https://azurpromilia.nexon.com/news/notice/3600549"
+    }
   },
   "manual-a14ea197@gameschedule": {
     "uid": "manual-a14ea197@gameschedule",
@@ -2791,67 +2795,41 @@
     "type": "release",
     "title": "안나",
     "start": "2026-12-21T15:00:00+00:00",
-    "end": null,
+    "end": "2027-01-14T01:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-21T12:25:11.701606+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "안나"
     ],
-    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다.",
+    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 후반부(루시엘) 01-14 시작 (사용자 확인, 12-11 프리뷰 방송). 1부 종료 시각은 미공개라 3.6·3.7 전례(10:59)를 따랐다. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다.",
     "version": null
   },
   "wuwa-pred-2026-12-22@gameschedule": {
     "uid": "wuwa-pred-2026-12-22@gameschedule",
     "game": "명조: 워더링 웨이브",
     "type": "banner",
-    "title": "[예측] 안나",
+    "title": "[픽업] 안나",
     "version_name": null,
     "start": "2026-12-21T15:00:00+00:00",
-    "end": "2027-01-11T15:00:00+00:00",
+    "end": "2027-01-14T01:59:00+00:00",
     "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-11-21T12:25:11.701606+00:00",
-    "start_confirmed": false,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
     "date_evidence": {
-      "method": "cycle",
+      "method": "explicit_window",
       "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg"
     },
+    "new_char": true,
     "image": {
       "yt": "Nhq1-GPogDg",
       "short": true
-    },
-    "new_char": true
-  },
-  "wuwa-pred-2027-01-12@gameschedule": {
-    "uid": "wuwa-pred-2027-01-12@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "banner",
-    "title": "[예측] 루시엘",
-    "version_name": null,
-    "start": "2027-01-11T15:00:00+00:00",
-    "end": "2027-02-01T15:00:00+00:00",
-    "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
-    "url_kind": "쇼케이스",
-    "source": "cycle",
-    "updated_at": "2026-11-21T12:25:11.701606+00:00",
-    "start_confirmed": false,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
-    "date_evidence": {
-      "method": "cycle",
-      "url": "https://www.youtube.com/watch?v=tiew3-YmxDg"
-    },
-    "image": {
-      "yt": "tiew3-YmxDg",
-      "short": true
-    },
-    "new_char": true
+    }
   },
   "manual-46fffe0d@gameschedule": {
     "uid": "manual-46fffe0d@gameschedule",
@@ -3075,7 +3053,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3273,7 +3251,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3294,7 +3272,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3347,7 +3325,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3392,7 +3370,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00"
+    "updated_at": "2026-12-11T11:13:41.692503+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3467,10 +3445,10 @@
     "type": "broadcast",
     "version": "4.8",
     "title": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
-    "start": "2026-12-11T11:30:00Z",
+    "start": "2026-12-11T11:25:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
@@ -3514,7 +3492,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3536,7 +3514,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-10T22:19:34.623265+00:00",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3549,6 +3527,32 @@
       "yt": "q1F4Zjb8YE0",
       "short": true,
       "wide": "-RxSHNpIW6Y"
+    }
+  },
+  "wuwa-pred-2027-01-14@gameschedule": {
+    "uid": "wuwa-pred-2027-01-14@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "banner",
+    "title": "[예측] 루시엘",
+    "version_name": null,
+    "start": "2027-01-14T02:00:00+00:00",
+    "end": "2027-02-01T15:00:00+00:00",
+    "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
+    "url_kind": "쇼케이스",
+    "source": "cycle",
+    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "start_confirmed": false,
+    "end_confirmed": false,
+    "confirmed": false,
+    "predicted": true,
+    "date_evidence": {
+      "method": "cycle",
+      "url": "https://www.youtube.com/watch?v=tiew3-YmxDg"
+    },
+    "new_char": true,
+    "image": {
+      "yt": "tiew3-YmxDg",
+      "short": true
     }
   }
 }
