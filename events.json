@@ -1093,7 +1093,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00"
+    "updated_at": "2026-12-11T11:21:18.873013+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1310,7 +1310,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1324,7 +1324,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1341,7 +1341,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1358,7 +1358,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1375,7 +1375,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -2090,7 +2090,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00"
+    "updated_at": "2026-12-11T11:21:18.873013+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2422,7 +2422,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3053,7 +3053,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3251,7 +3251,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3272,7 +3272,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3325,7 +3325,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3370,7 +3370,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00"
+    "updated_at": "2026-12-11T11:21:18.873013+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3448,7 +3448,7 @@
     "start": "2026-12-11T11:25:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
@@ -3492,7 +3492,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3514,7 +3514,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3553,6 +3553,49 @@
     "image": {
       "yt": "tiew3-YmxDg",
       "short": true
+    }
+  },
+  "manual-81d28ed4@gameschedule": {
+    "uid": "manual-81d28ed4@gameschedule",
+    "game": "원신",
+    "type": "banner",
+    "title": "[픽업] 아나스타샤, 다니카",
+    "start": "2026-12-16T03:00:00+00:00",
+    "end": "2027-01-05T09:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
+    "chars": [
+      "아나스타샤",
+      "다니카"
+    ],
+    "note": "7.3 「그녀가 사랑한 세상」 전반. 12-16 업데이트·전반 신규 둘은 공식(호요버스 12-07 발표). 시각은 7.0~7.2 HoYoLAB 공식 배너 전례(전반 수 12:00 ~ 화 18:59, 후반 화 19:00 ~ 화 15:59). HoYoLAB 이 열리면 자동이 대체한다.",
+    "confirmed": true,
+    "version_name": "그녀가 사랑한 세상",
+    "new_char": true,
+    "image": {
+      "yt": "el9TQKswVfA"
+    }
+  },
+  "manual-b0f92e10@gameschedule": {
+    "uid": "manual-b0f92e10@gameschedule",
+    "game": "원신",
+    "type": "banner",
+    "title": "[예측] 니콜, 바르카",
+    "start": "2027-01-05T10:00:00+00:00",
+    "end": "2027-01-26T06:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-11T11:21:18.873013+00:00",
+    "chars": [
+      "니콜",
+      "바르카"
+    ],
+    "note": "7.3 후반 복각(공식). 후반 시작일은 공식 미공개 — 국내 커뮤니티 일정표 '1월 5일(화) 오후 7시'와 전례로 맞춘 예측. 해외 정리는 1/5~1/6 으로 갈린다. 시각은 7.0~7.2 HoYoLAB 공식 배너 전례(전반 수 12:00 ~ 화 18:59, 후반 화 19:00 ~ 화 15:59). HoYoLAB 이 열리면 자동이 대체한다.",
+    "predicted": true,
+    "version_name": "그녀가 사랑한 세상",
+    "image": {
+      "yt": "l5lKuR49jNM"
     }
   }
 }

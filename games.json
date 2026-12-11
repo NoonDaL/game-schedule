@@ -1,8 +1,8 @@
 {
   "명조: 워더링 웨이브": {
     "key": "wuwa",
-    "avatar": "https://yt3.ggpht.com/cSPkhOsGA2bfRzBnmgwcZSJHzkdOwEsQr4Pj-PMj5Ak-axCj_OOCNp09Uazt9H6s6Bzes4k3=s800-c-k-c0x00ffffff-no-rj",
-    "banner": "https://yt3.googleusercontent.com/z5oveZn0kIH4xmyQqbu7gPRzus5oxgG6lQEYQk6xIh02a2SmUbWNqApAsuGQg-zFMg0HaSH40w=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "avatar": "https://yt3.ggpht.com/-mrIBNf8wWZwCIPXSETozXbYawjZr5Md_GkD4Cvn3YL7Y8anJsLNI-asKgIMmKUXPLVYOfJzgzw=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/OLiv8NmDHqxajqj7shOwl68twG-dZFIfUdW5vNVC_EcUJxs8gXEISJS2D3sc5_MWkninmDhtaQ=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "channel": "https://www.youtube.com/channel/UCKuq0c-RXYaulECSuu5hFug",
     "chars": {
       "청초": {
@@ -292,6 +292,20 @@
       },
       "키니치": {
         "first": "2026-11-24T10:00:00+00:00"
+      },
+      "아나스타샤": {
+        "first": "2026-12-16T03:00:00+00:00",
+        "yt": "el9TQKswVfA"
+      },
+      "다니카": {
+        "first": "2026-12-16T03:00:00+00:00"
+      },
+      "니콜": {
+        "first": "2027-01-05T10:00:00+00:00",
+        "yt": "l5lKuR49jNM"
+      },
+      "바르카": {
+        "first": "2027-01-05T10:00:00+00:00"
       }
     },
     "versions": {}
