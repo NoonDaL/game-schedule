@@ -146,6 +146,9 @@
         <img class="portrait" src="${src}" alt="" loading="lazy" onerror="${fb}">`;
       return `<img class="cover" loading="lazy" alt="" src="${src}" onerror="${fb}">`;
     }
+    // 행사 그림(공지 대표 그림·공식 포스터)은 그대로 채운다. 아래 아이콘 방식은
+    // HoYoLAB 캐릭터 정사각 아이콘용이라, 포스터가 작은 네모로 줄어들었다.
+    if (im.src && e.type === "event") return `<img class="cover" src="${esc(im.src)}" alt="" loading="lazy">`;
     if (im.src) {
       const back = art ? `<img class="backdrop" src="${esc(art)}" alt="" loading="lazy">` : "";
       return `${back}<img class="icon" src="${esc(im.src)}" alt="" loading="lazy">`;
