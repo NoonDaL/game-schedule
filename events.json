@@ -1093,7 +1093,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00"
+    "updated_at": "2026-12-11T12:58:23.552614+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1296,7 +1296,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1310,7 +1310,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1327,7 +1327,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1344,7 +1344,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1361,7 +1361,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1382,7 +1382,7 @@
     "end": null,
     "url": null,
     "source": "manual",
-    "updated_at": "2026-09-20T12:59:00.019675+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "note": "4.8 버전 콜라보 예측. 공식 발표는 '2026년 겨울' 까지만 (2026-07-17 젠레스 3.1 방송). 날짜는 4.7 추정(11-11) + 42일이라 몇 주 어긋날 수 있고, 기간은 미공개라 비워 둔다.",
     "predicted": true,
     "version_name": "필름에서 온 여행객",
@@ -2081,7 +2081,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00"
+    "updated_at": "2026-12-11T12:58:23.552614+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2413,7 +2413,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2789,19 +2789,20 @@
     "end": "2027-01-14T01:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T11:13:41.692503+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "안나"
     ],
-    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 후반부(루시엘) 01-14 시작 (사용자 확인, 12-11 프리뷰 방송). 1부 종료 시각은 미공개라 3.6·3.7 전례(10:59)를 따랐다. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다.",
-    "version": null
+    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 후반부(루시엘) 01-14 시작 (사용자 확인, 12-11 프리뷰 방송). 1부 종료 시각은 미공개라 3.6·3.7 전례(10:59)를 따랐다. 버전 이름은 공식 X(12-11 방송 후) 기준. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다.",
+    "version": null,
+    "version_name": "저물어 가는 고향, 아물지 않은 상처"
   },
   "wuwa-pred-2026-12-22@gameschedule": {
     "uid": "wuwa-pred-2026-12-22@gameschedule",
     "game": "명조: 워더링 웨이브",
     "type": "banner",
     "title": "[픽업] 안나",
-    "version_name": null,
+    "version_name": "저물어 가는 고향, 아물지 않은 상처",
     "start": "2026-12-21T15:00:00+00:00",
     "end": "2027-01-14T01:59:00+00:00",
     "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg",
@@ -3044,7 +3045,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3242,7 +3243,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3263,7 +3264,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3316,7 +3317,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3361,7 +3362,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00"
+    "updated_at": "2026-12-11T12:58:23.552614+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3439,7 +3440,7 @@
     "start": "2026-12-11T11:25:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
@@ -3483,7 +3484,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3505,7 +3506,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3525,7 +3526,7 @@
     "game": "명조: 워더링 웨이브",
     "type": "banner",
     "title": "[예측] 루시엘",
-    "version_name": null,
+    "version_name": "저물어 가는 고향, 아물지 않은 상처",
     "start": "2027-01-14T02:00:00+00:00",
     "end": "2027-02-01T15:00:00+00:00",
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
@@ -3555,7 +3556,7 @@
     "end": "2027-01-05T09:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "아나스타샤",
       "다니카"
@@ -3577,7 +3578,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T12:32:13.837723+00:00",
+    "updated_at": "2026-12-11T12:58:23.552614+00:00",
     "chars": [
       "니콜",
       "바르카"
