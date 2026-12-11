@@ -1093,7 +1093,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00"
+    "updated_at": "2026-12-11T13:38:59.251462+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1296,7 +1296,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1310,7 +1310,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1327,7 +1327,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1344,7 +1344,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1361,7 +1361,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1382,7 +1382,7 @@
     "end": null,
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "note": "4.8 버전 콜라보 예측. 공식 발표는 '2026년 겨울' 까지만 (2026-07-17 젠레스 3.1 방송). 날짜는 4.7 추정(11-11) + 42일이라 몇 주 어긋날 수 있고, 기간은 미공개라 비워 둔다.",
     "predicted": true,
     "version_name": "필름에서 온 여행객",
@@ -1718,19 +1718,6 @@
     "url_kind": "쇼케이스",
     "source": "youtube",
     "updated_at": "2026-10-05T05:15:20.974812+00:00"
-  },
-  "manual-129a72b2@gameschedule": {
-    "uid": "manual-129a72b2@gameschedule",
-    "game": "명일방주: 엔드필드",
-    "type": "event",
-    "title": "1주년 기념 오프라인 행사",
-    "start": "2027-01-08T15:00:00+00:00",
-    "end": "2027-01-10T14:59:59+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-10-06T12:50:43.483051+00:00",
-    "note": "사용자 확인. 장소·시간 등 세부는 공지가 나오면 보강.",
-    "confirmed": true
   },
   "wuwa-up-gknmYfbX57g@gameschedule": {
     "uid": "wuwa-up-gknmYfbX57g@gameschedule",
@@ -2081,7 +2068,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00"
+    "updated_at": "2026-12-11T13:38:59.251462+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2413,7 +2400,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2808,7 +2795,7 @@
     "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -3045,7 +3032,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3239,7 +3226,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3260,7 +3247,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3313,7 +3300,7 @@
     "start": "2026-12-11T11:00:00Z",
     "url": "https://www.youtube.com/watch?v=YyHHxH4TY3c",
     "source": "youtube",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "image": {
       "yt": "YyHHxH4TY3c"
     }
@@ -3358,7 +3345,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00"
+    "updated_at": "2026-12-11T13:38:59.251462+00:00"
   },
   "manual-e334d681@gameschedule": {
     "uid": "manual-e334d681@gameschedule",
@@ -3436,7 +3423,7 @@
     "start": "2026-12-11T11:25:00Z",
     "url": "https://www.youtube.com/watch?v=icurj1hV2gA",
     "source": "youtube",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "image": {
       "yt": "icurj1hV2gA"
     }
@@ -3480,7 +3467,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3502,7 +3489,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3528,7 +3515,7 @@
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3552,7 +3539,7 @@
     "end": "2027-01-05T09:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "아나스타샤",
       "다니카"
@@ -3574,7 +3561,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3716,7 +3703,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-11T13:31:02.207419+00:00",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3728,5 +3715,21 @@
     "image": {
       "yt": "FOum33_Rewo"
     }
+  },
+  "manual-99a9b887@gameschedule": {
+    "uid": "manual-99a9b887@gameschedule",
+    "game": "명일방주: 엔드필드",
+    "type": "event",
+    "title": "엔드필드 1주년 페스티벌",
+    "start": "2027-01-09T01:00:00+00:00",
+    "end": "2027-01-10T09:00:00+00:00",
+    "url": "https://x.com/AKEndfieldKR/status/2130957702369358270",
+    "source": "manual",
+    "updated_at": "2026-12-11T13:38:59.251462+00:00",
+    "image": {
+      "src": "img/endfield-1st-festival.webp"
+    },
+    "note": "「집결! 1st 프로토콜 온라인」. 킨텍스 제2전시장 10A홀, 양일 10:00~18:00. 티켓 12-21(월) 19:00 티켓링크 예매 시작(1일권 25,000원, ID당 하루 2매). 공식 X 상세 공지(12-10) 기준.",
+    "confirmed": true
   }
 }
