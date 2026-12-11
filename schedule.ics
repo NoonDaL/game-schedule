@@ -544,6 +544,14 @@ SUMMARY:[아주르 프로밀리아] [픽업] 미나모토 치요
 UID:manual-b5f3f555@gameschedule
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://x.com/AKEndfieldKR/status/2130957702369358270
+DTEND:20261221T113000Z
+DTSTART:20261221T100000Z
+SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
+UID:manual-20555a9b@gameschedule
+URL:https://x.com/AKEndfieldKR/status/2130957702369358270
+END:VEVENT
+BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:붕괴: 스타레일 방송 30분 전
