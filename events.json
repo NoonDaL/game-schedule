@@ -1039,7 +1039,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00"
+    "updated_at": "2026-12-12T13:32:43.692562+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1242,7 +1242,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1256,7 +1256,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1273,7 +1273,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1290,7 +1290,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1307,7 +1307,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1328,7 +1328,7 @@
     "end": null,
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "note": "4.8 버전 콜라보 예측. 공식 발표는 '2026년 겨울' 까지만 (2026-07-17 젠레스 3.1 방송). 날짜는 4.7 추정(11-11) + 42일이라 몇 주 어긋날 수 있고, 기간은 미공개라 비워 둔다.",
     "predicted": true,
     "version_name": "필름에서 온 여행객",
@@ -2014,7 +2014,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00"
+    "updated_at": "2026-12-12T13:32:43.692562+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2346,7 +2346,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2741,7 +2741,7 @@
     "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2978,7 +2978,7 @@
     "url": "https://www.youtube.com/watch?v=0oHmFEKYiX8",
     "url_kind": "공지",
     "source": "showcase",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "start_confirmed": true,
     "end_confirmed": false,
     "confirmed": false,
@@ -3167,7 +3167,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3188,7 +3188,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3283,7 +3283,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00"
+    "updated_at": "2026-12-12T13:32:43.692562+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -3371,7 +3371,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3393,7 +3393,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3419,7 +3419,7 @@
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3443,7 +3443,7 @@
     "end": "2027-01-05T09:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "아나스타샤",
       "다니카"
@@ -3465,7 +3465,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3591,7 +3591,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-12T13:32:43.692562+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3728,34 +3728,6 @@
       "src": "img/ddingjo-ajit-gangnam.webp"
     },
     "note": "부제 「끝과 시작이 만나는 곳」. 강남구 강남대로 422(역삼동) 레드버튼 컬쳐스테이지 2층. 매일 10:00~21:30 (01-01 은 23:00 까지). 카페 회차 1회 10:00~12:00·2회 12:30~14:30(5,000원), 연극 회차 「다녀올게」 3회 15:30~18:00·4회 19:00~21:30(소파 25,000·이동형 21,000·고정형 17,000원). 예매 수수료 1,000원, 방문일별 카페·연극 각 최대 2매. 테마: 1차 안나 12-24~12-31, 2차 루시엘 01-01~01-10. 01-01 연극 3회차에 「띵조 어워즈 2026」. 공식 운영 안내 이미지(사용자 제공)·공식 X(12-12) 기준.",
-    "confirmed": true
-  },
-  "manual-36c9ce09@gameschedule": {
-    "uid": "manual-36c9ce09@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "event",
-    "title": "띵조 아지트 1차(안나) 티켓 예매",
-    "start": "2026-12-17T11:00:00+00:00",
-    "end": null,
-    "url": "https://x.com/WW_KR_Official/status/2131715688884510940",
-    "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
-    "url_kind": "예매",
-    "note": "티켓링크. 1차 테마(안나, 12-24~12-31 방문분) 예매 12-17 20:00 ~ 12-30 23:59. 공식 운영 안내 이미지 기준.",
-    "confirmed": true
-  },
-  "manual-2d3a2360@gameschedule": {
-    "uid": "manual-2d3a2360@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "event",
-    "title": "띵조 아지트 2차(루시엘) 티켓 예매",
-    "start": "2026-12-23T11:00:00+00:00",
-    "end": null,
-    "url": "https://x.com/WW_KR_Official/status/2131715688884510940",
-    "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
-    "url_kind": "예매",
-    "note": "티켓링크. 2차 테마(루시엘, 01-01~01-10 방문분) 예매 12-23 20:00 ~ 01-09 23:59. 공식 운영 안내 이미지 기준.",
     "confirmed": true
   }
 }
