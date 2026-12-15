@@ -1015,7 +1015,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00"
+    "updated_at": "2026-12-15T12:39:01.873457+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1218,7 +1218,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1232,7 +1232,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1249,7 +1249,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1266,7 +1266,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1283,7 +1283,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1293,24 +1293,6 @@
     "new_char": true,
     "image": {
       "yt": "i7Qe1FpG-MI"
-    }
-  },
-  "manual-27d5f51c@gameschedule": {
-    "uid": "manual-27d5f51c@gameschedule",
-    "game": "붕괴: 스타레일",
-    "type": "banner",
-    "title": "[예측] 젠레스 존 제로 콜라보",
-    "start": "2026-12-23T03:00:00+00:00",
-    "end": null,
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
-    "note": "4.8 버전 콜라보 예측. 공식 발표는 '2026년 겨울' 까지만 (2026-07-17 젠레스 3.1 방송). 날짜는 4.7 추정(11-11) + 42일이라 몇 주 어긋날 수 있고, 기간은 미공개라 비워 둔다.",
-    "predicted": true,
-    "version_name": "필름에서 온 여행객",
-    "image": {
-      "yt": "eYPJqHbbYZM",
-      "of": "version"
     }
   },
   "manual-555fbf8f@gameschedule": {
@@ -1990,7 +1972,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00"
+    "updated_at": "2026-12-15T12:39:01.873457+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2315,20 +2297,20 @@
     "uid": "wuwa-pred-2026-12-03@gameschedule",
     "game": "명조: 워더링 웨이브",
     "type": "banner",
-    "title": "[예측] 양양 · 현령, 수수, 히유키",
+    "title": "[픽업] 양양 · 현령, 수수, 히유키",
     "version_name": "아득한 꿈속, 잔잔히 스러진 백합",
     "start": "2026-12-03T04:00:00+00:00",
-    "end": "2026-12-21T15:00:00+00:00",
+    "end": "2026-12-21T03:59:00+00:00",
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
-    "start_confirmed": false,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
     "date_evidence": {
-      "method": "cycle",
+      "method": "explicit_window",
       "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784"
     },
     "image": {
@@ -2717,7 +2699,7 @@
     "url": "https://www.youtube.com/watch?v=Nhq1-GPogDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -3119,7 +3101,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "헌츠원 릴리아"
     ],
@@ -3140,7 +3122,7 @@
     "end": "2027-01-27T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3235,7 +3217,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00"
+    "updated_at": "2026-12-15T12:39:01.873457+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -3249,26 +3231,6 @@
     "updated_at": "2026-12-05T15:24:36.370081+00:00",
     "note": "공식 이미지 기준 12/05 19:00(UTC+8) = 한국 20:00 (사용자 제공)",
     "confirmed": true
-  },
-  "manual-2963e561@gameschedule": {
-    "uid": "manual-2963e561@gameschedule",
-    "game": "실버 팰리스",
-    "type": "banner",
-    "title": "[예측] 붉은 장미",
-    "start": "2027-01-03T15:00:00+00:00",
-    "end": "2027-01-24T15:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-05T15:24:36.370081+00:00",
-    "chars": [
-      "붉은 장미"
-    ],
-    "note": "「핏빛 성상에 피어난 장미」. 출시 버전 「잿더미 신데렐라」(12-14~01-24) 한정 공연. 순서는 공식(신데렐라 → 붉은 장미), 갈리는 날은 미공개라 사용자 예측(3주씩, 신데렐라 끝나는 날 붉은 장미 시작). 3주면 01-25 인데 그날 1.1 이 열려 버전 끝(01-24)에서 끊었다.",
-    "predicted": true,
-    "image": {
-      "yt": "MFTvOU4qnyM",
-      "short": true
-    }
   },
   "hsr-icurj1hV2gA@gameschedule": {
     "uid": "hsr-icurj1hV2gA@gameschedule",
@@ -3323,7 +3285,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3345,7 +3307,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3371,7 +3333,7 @@
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3395,7 +3357,7 @@
     "end": "2027-01-05T09:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "아나스타샤",
       "다니카"
@@ -3417,7 +3379,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3543,7 +3505,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:29:54.070356+00:00",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3598,26 +3560,6 @@
     "date_precision": "day",
     "note": "출시일 확정 (사용자 확인). 확정 날짜라 캘린더에도 들어간다. 오픈 시각 12:00(KST)은 공식 X 사전 다운로드 공지(12-11) 기준.",
     "confirmed": true
-  },
-  "manual-e644d86f@gameschedule": {
-    "uid": "manual-e644d86f@gameschedule",
-    "game": "실버 팰리스",
-    "type": "banner",
-    "title": "[예측] 신데렐라",
-    "start": "2026-12-14T03:00:00+00:00",
-    "end": "2027-01-03T15:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-11T14:43:20.069679+00:00",
-    "chars": [
-      "신데렐라"
-    ],
-    "note": "「개미의 복수」. 출시 버전 「잿더미 신데렐라」(12-14~01-24) 한정 공연. 순서는 공식(신데렐라 → 붉은 장미), 갈리는 날은 미공개라 사용자 예측(3주씩, 신데렐라 끝나는 날 붉은 장미 시작).",
-    "predicted": true,
-    "new_char": true,
-    "image": {
-      "yt": "w9uXd-Ih3tg"
-    }
   },
   "manual-b9afd13f@gameschedule": {
     "uid": "manual-b9afd13f@gameschedule",
@@ -3748,5 +3690,74 @@
     "image": {
       "yt": "88BqfN8gvOs"
     }
+  },
+  "manual-17f4241f@gameschedule": {
+    "uid": "manual-17f4241f@gameschedule",
+    "game": "실버 팰리스",
+    "type": "banner",
+    "title": "[픽업] 신데렐라",
+    "start": "2026-12-14T03:00:00+00:00",
+    "end": "2027-01-04T02:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "chars": [
+      "신데렐라"
+    ],
+    "note": "「개미의 복수」 한정 공연. 12-14 12:00 오픈 ~ 01-04 11:59 (교체 시각은 픽업 일정 사이트 기준). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "confirmed": true,
+    "new_char": true,
+    "image": {
+      "yt": "w9uXd-Ih3tg"
+    }
+  },
+  "manual-90d02150@gameschedule": {
+    "uid": "manual-90d02150@gameschedule",
+    "game": "실버 팰리스",
+    "type": "banner",
+    "title": "[픽업] 붉은 장미",
+    "start": "2027-01-04T03:00:00+00:00",
+    "end": "2027-01-24T14:59:59+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "chars": [
+      "붉은 장미"
+    ],
+    "note": "「핏빛 성상에 피어난 장미」 한정 공연. 01-04 시작, 1.0 버전 끝(01-24)까지. 01-25 는 1.1 「지난날의 소망과 첫눈」과 「황혼의 샛별」(분젠). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "confirmed": true,
+    "image": {
+      "yt": "MFTvOU4qnyM",
+      "short": true
+    }
+  },
+  "manual-79dcc852@gameschedule": {
+    "uid": "manual-79dcc852@gameschedule",
+    "game": "실버 팰리스",
+    "type": "banner",
+    "title": "[예측] 분젠",
+    "start": "2027-01-24T15:00:00+00:00",
+    "end": "2027-02-15T14:59:59+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "chars": [
+      "분젠"
+    ],
+    "note": "「황혼의 샛별」 한정 공연, 1.1 「지난날의 소망과 첫눈」(01-25~). 시작일은 공식 일정표, 종료는 3주로 짐작한 예측. 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "predicted": true
+  },
+  "manual-ffed740f@gameschedule": {
+    "uid": "manual-ffed740f@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "window",
+    "title": "일정",
+    "start": "2026-12-03T04:00:00+00:00",
+    "end": "2026-12-21T03:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "note": "3.8 후반부(양양 · 현령, 수수, 히유키 복각). 시작은 공식 전반부 종료(12-03 12:59) 직후. 종료는 3.6·3.7 후반부가 모두 '다음 버전 전날 12:59' 에 끝났고 3.8 공지의 버전 이벤트도 12-21 12:59 에 끝나서. 공식 튜닝 공지는 라운지에만 있어 자동 수집이 못 본다.",
+    "version": null
   }
 }
