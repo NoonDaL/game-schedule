@@ -490,12 +490,12 @@ ACTION:DISPLAY
 DESCRIPTION:안나 종료 3시간 전
 TRIGGER:P3W2DT7H59M
 END:VALARM
-DESCRIPTION:https://www.youtube.com/watch?v=Nhq1-GPogDg
+DESCRIPTION:https://www.youtube.com/watch?v=DviYKt0k60U
 DTEND:20270114T015900Z
 DTSTART:20261221T150000Z
 SUMMARY:[명조: 워더링 웨이브] [픽업] 안나
 UID:wuwa-pred-2026-12-22@gameschedule
-URL:https://www.youtube.com/watch?v=Nhq1-GPogDg
+URL:https://www.youtube.com/watch?v=DviYKt0k60U
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
