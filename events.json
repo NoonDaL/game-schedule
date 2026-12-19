@@ -222,19 +222,6 @@
     "source": "official",
     "updated_at": "2026-09-10T20:45:06.950254+00:00"
   },
-  "manual-65f4cc87@gameschedule": {
-    "uid": "manual-65f4cc87@gameschedule",
-    "game": "명일방주: 엔드필드",
-    "type": "broadcast",
-    "title": "「눈꽃 속에 피어난 고요한 꿈」 버전 미리보기 방송",
-    "start": "2026-08-21T11:30:00+00:00",
-    "end": null,
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-08-23T15:23:57.021825+00:00",
-    "note": "공식 공지. 유튜브 예정 라이브가 올라오면 자동으로 대체된다",
-    "confirmed": true
-  },
   "manual-8b0fff95@gameschedule": {
     "uid": "manual-8b0fff95@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -861,7 +848,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00"
+    "updated_at": "2026-12-19T15:07:40.571468+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1064,7 +1051,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1078,7 +1065,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1095,7 +1082,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1112,7 +1099,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1129,7 +1116,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1818,7 +1805,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00"
+    "updated_at": "2026-12-19T15:07:40.571468+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2150,7 +2137,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2545,7 +2532,7 @@
     "url": "https://www.youtube.com/watch?v=DviYKt0k60U",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2934,78 +2921,20 @@
     "source": "youtube",
     "updated_at": "2026-12-09T13:51:48.929810+00:00"
   },
-  "manual-fbd93cd3@gameschedule": {
-    "uid": "manual-fbd93cd3@gameschedule",
-    "game": "리버스: 1999",
-    "type": "banner",
-    "title": "[픽업] 헌츠원 릴리아",
-    "start": "2026-12-16T15:00:00+00:00",
-    "end": "2027-01-27T15:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
-    "chars": [
-      "헌츠원 릴리아"
-    ],
-    "note": "4.0 버전 전체. reverse1999-simulator.com 미래시(한국 서버) 기준. 이름은 의역일 수 있다. 버전 이름은 공식 PV 가 나오면 자동으로 붙는다.",
-    "confirmed": true,
-    "version_name": "문지기는 누구인가?",
-    "image": {
-      "yt": "V68ebl6cQNU",
-      "of": "version"
-    }
-  },
-  "manual-387a7a5a@gameschedule": {
-    "uid": "manual-387a7a5a@gameschedule",
-    "game": "리버스: 1999",
-    "type": "banner",
-    "title": "[픽업] 드레이크",
-    "start": "2027-01-06T15:00:00+00:00",
-    "end": "2027-01-27T15:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
-    "chars": [
-      "드레이크"
-    ],
-    "note": "4.0 후반기. 헌츠원 릴리아와 겹쳐 진행. reverse1999-simulator.com 미래시(한국 서버) 기준.",
-    "confirmed": true,
-    "version_name": "문지기는 누구인가?",
-    "image": {
-      "yt": "V68ebl6cQNU",
-      "of": "version"
-    }
-  },
   "manual-40f05eb2@gameschedule": {
     "uid": "manual-40f05eb2@gameschedule",
     "game": "리버스: 1999",
     "type": "banner",
     "title": "[예측] 페르히타",
     "start": "2027-01-27T15:00:00+00:00",
-    "end": "2027-02-17T15:00:00+00:00",
+    "end": "2027-02-17T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-03T13:28:33.551091+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "페르히타"
     ],
-    "note": "4.1 전반기. reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다.",
-    "predicted": true
-  },
-  "manual-f152ceca@gameschedule": {
-    "uid": "manual-f152ceca@gameschedule",
-    "game": "리버스: 1999",
-    "type": "banner",
-    "title": "[예측] 에블린",
-    "start": "2027-02-17T15:00:00+00:00",
-    "end": "2027-03-03T15:00:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-03T13:28:33.551091+00:00",
-    "chars": [
-      "에블린"
-    ],
-    "note": "4.1 후반기(2주). reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다.",
+    "note": "4.1 전반기. reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다. 공식 쇼케이스가 올라오면 정식 이름으로 자동으로 바뀐다.",
     "predicted": true
   },
   "wuwa-YyHHxH4TY3c@gameschedule": {
@@ -3056,7 +2985,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00"
+    "updated_at": "2026-12-19T15:07:40.571468+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -3121,7 +3050,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3143,7 +3072,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3169,7 +3098,7 @@
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3193,7 +3122,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3321,7 +3250,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3639,31 +3568,6 @@
       "yt": "4zVP7Jt_5Tk"
     }
   },
-  "re1999-shp-2026-12-21@gameschedule": {
-    "uid": "re1999-shp-2026-12-21@gameschedule",
-    "game": "리버스: 1999",
-    "type": "banner",
-    "title": "[예측] 사냥 서약의 마녀 릴리아",
-    "version_name": "문지기는 누구인가?",
-    "start": "2026-12-20T15:00:00+00:00",
-    "end": "2027-01-10T15:00:00+00:00",
-    "url": "https://www.youtube.com/watch?v=oaXXBKmhu6o",
-    "url_kind": "쇼케이스",
-    "source": "showcase",
-    "updated_at": "2026-12-19T11:48:09.129848+00:00",
-    "start_confirmed": false,
-    "end_confirmed": false,
-    "confirmed": false,
-    "predicted": true,
-    "date_evidence": {
-      "method": "showcase_duration",
-      "url": "https://www.youtube.com/watch?v=oaXXBKmhu6o"
-    },
-    "new_char": true,
-    "image": {
-      "yt": "oaXXBKmhu6o"
-    }
-  },
   "wuwa-hint-DviYKt0k60U@gameschedule": {
     "uid": "wuwa-hint-DviYKt0k60U@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -3747,5 +3651,84 @@
     "url_kind": "쇼케이스",
     "source": "youtube",
     "updated_at": "2026-12-18T04:56:31.060896+00:00"
+  },
+  "manual-6ff7000b@gameschedule": {
+    "uid": "manual-6ff7000b@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 사냥 서약의 마녀 릴리아",
+    "start": "2026-12-16T15:00:00+00:00",
+    "end": "2027-01-27T19:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "chars": [
+      "사냥 서약의 마녀 릴리아"
+    ],
+    "note": "4.0 버전 전체. 순례 한정 모집 「변함없는 자의 항해」, 12-17 업데이트 후 ~ 01-28 04:59 (공식 앱스토어 이벤트 안내). 처음엔 미래시 의역 '헌츠원 릴리아' 로 넣었다가 정식 이름으로 고쳤다.",
+    "confirmed": true,
+    "version_name": "문지기는 누구인가?",
+    "new_char": true,
+    "image": {
+      "yt": "oaXXBKmhu6o"
+    }
+  },
+  "manual-806b00a8@gameschedule": {
+    "uid": "manual-806b00a8@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 드레이크",
+    "start": "2027-01-06T20:00:00+00:00",
+    "end": "2027-01-27T19:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "chars": [
+      "드레이크"
+    ],
+    "note": "4.0 후반기. 릴리아와 겹쳐 진행. 날짜는 reverse1999-simulator.com 미래시(한국 서버), 이름은 보도자료(12-11)로 확인. 시각은 공식 모집 공지 전례(05:00 교체).",
+    "confirmed": true,
+    "version_name": "문지기는 누구인가?",
+    "image": {
+      "yt": "V68ebl6cQNU",
+      "of": "version"
+    }
+  },
+  "manual-969d396d@gameschedule": {
+    "uid": "manual-969d396d@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[예측] 에블린",
+    "start": "2027-02-17T20:00:00+00:00",
+    "end": "2027-03-03T19:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "chars": [
+      "에블린"
+    ],
+    "note": "4.1 후반기(2주). reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다. 공식 쇼케이스가 올라오면 정식 이름으로 자동으로 바뀐다.",
+    "predicted": true
+  },
+  "manual-ea4a0ab6@gameschedule": {
+    "uid": "manual-ea4a0ab6@gameschedule",
+    "game": "리버스: 1999",
+    "type": "banner",
+    "title": "[픽업] 베릴",
+    "start": "2026-12-17T20:00:00+00:00",
+    "end": "2027-01-06T19:59:00+00:00",
+    "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
+    "source": "manual",
+    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "chars": [
+      "베릴"
+    ],
+    "parallel": true,
+    "note": "순례 한정 복각 모집 「운명도 관객이 필요하다」. 공식 X(12-18) 기준. 릴리아와 나란히 돈다.",
+    "confirmed": true,
+    "version_name": "문지기는 누구인가?",
+    "image": {
+      "yt": "MnUTYUbOU6s"
+    }
   }
 }
