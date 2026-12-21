@@ -24,12 +24,6 @@ SUMMARY:[붕괴: 스타레일] [픽업] 로빈•서머레토
 UID:hsr-banner-107@gameschedule
 END:VEVENT
 BEGIN:VEVENT
-DTEND:20261214T043000Z
-DTSTART:20261214T030000Z
-SUMMARY:[실버 팰리스] 출시
-UID:manual-0e45e7c6@gameschedule
-END:VEVENT
-BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:앨리\, 잔홍 종료 2일 전
@@ -79,24 +73,6 @@ DTEND:20270124T145959Z
 DTSTART:20270104T030000Z
 SUMMARY:[실버 팰리스] [픽업] 붉은 장미
 UID:manual-90d02150@gameschedule
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:양양 · 현령\, 수수\, 히유키 종료 2일 전
-TRIGGER:P2W1DT23H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:양양 · 현령\, 수수\, 히유키 종료 3시간 전
-TRIGGER:P2W3DT20H59M
-END:VALARM
-DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
-DTEND:20261221T035900Z
-DTSTART:20261203T040000Z
-SUMMARY:[명조: 워더링 웨이브] [픽업] 양양 · 현령\, 수수\, 히유키
-UID:wuwa-pred-2026-12-03@gameschedule
-URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
