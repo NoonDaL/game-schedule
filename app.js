@@ -12,6 +12,7 @@
     "명조: 워더링 웨이브": "명조", "붕괴: 스타레일": "스타레일", "젠레스 존 제로": "젠레스",
     "명일방주: 엔드필드": "엔드필드", "리버스: 1999": "리버스", "퍼니싱: 그레이 레이븐": "퍼니싱",
     "아주르 프로밀리아": "아주르", "승리의 여신: 니케": "니케",
+    "블루 아카이브": "블아", "블루 아카이브 (일본)": "블아 일본",
   };
   const MISC = "기타";
   // 게임 색. 게임 이름 글자와, 카드에 올렸을 때 그림 주변 빛에만 쓴다 (넓은 면엔 안 쓴다).
@@ -21,6 +22,7 @@
     "젠레스 존 제로": "#c4ee3a", "이환": "#ff7aa6", "명일방주: 엔드필드": "#f2d43a",
     "리버스: 1999": "#e7a165", "퍼니싱: 그레이 레이븐": "#ff6262", "아주르 프로밀리아": "#bd9bff",
     "실버 팰리스": "#c9d3e3", "승리의 여신: 니케": "#f5b5a8",
+    "블루 아카이브": "#62bfff", "블루 아카이브 (일본)": "#b4e1ff",
   };
   const gcolor = g => GAME_COLOR[g] || "";
   const gvar = g => (gcolor(g) ? `--g:${gcolor(g)};` : "");
@@ -180,9 +182,9 @@
         <img class="portrait" src="${src}" alt="" loading="lazy" onerror="${fb}">`;
       return `<img class="cover" loading="lazy" alt="" src="${src}" onerror="${fb}">`;
     }
-    // 행사 그림(공지 대표 그림·공식 포스터)은 그대로 채운다. 아래 아이콘 방식은
+    // 행사 그림(공지 대표 그림·공식 포스터)과 공지의 픽업 그림(cover)은 그대로 채운다. 아래 아이콘 방식은
     // HoYoLAB 캐릭터 정사각 아이콘용이라, 포스터가 작은 네모로 줄어들었다.
-    if (im.src && e.type === "event") return `<img class="cover" src="${esc(im.src)}" alt="" loading="lazy">`;
+    if (im.src && (e.type === "event" || im.cover)) return `<img class="cover" src="${esc(im.src)}" alt="" loading="lazy">`;
     if (im.src) {
       const back = art ? `<img class="backdrop" src="${esc(art)}" alt="" loading="lazy">` : "";
       return `${back}<img class="icon" src="${esc(im.src)}" alt="" loading="lazy">`;
@@ -442,11 +444,13 @@
     if (!el || !Object.keys(D.games).length) return;      // 데이터를 못 읽으면 html 에 적힌 전체 주소가 남는다
     const list = [["", "전체"]].concat(D.order.filter(meta).map(g => [meta(g).key, short(g)]));
     let key = first && meta(first) ? meta(first).key : "";
+    // 전체 캘린더에 안 들어 있는 게임 (한 게임의 다른 서버). 따로 구독해야 한다고 알려 준다.
+    const apart = D.order.filter(g => meta(g) && meta(g).apart).map(short);
     const draw = () => {
       const url = new URL(key ? `ics/${key}.ics` : "schedule.ics", location.href.split("#")[0]).href;
       const cal = url.replace(/^https?:/, "webcal:");
       el.innerHTML = `<h2>캘린더 구독</h2>
-        <p>일정이 바뀌면 캘린더에도 반영됩니다. 여러 게임을 보려면 게임마다 구독해 주세요.</p>
+        <p>일정이 바뀌면 캘린더에도 반영됩니다. 여러 게임을 보려면 게임마다 구독해 주세요.${!key && apart.length ? ` ${esc(apart.join(", "))} 일정은 전체에 들어 있지 않으니 따로 구독해 주세요.` : ""}</p>
         <div class="pick" role="group" aria-label="구독할 게임">${list.map(([k, n]) => `<button type="button" data-cal="${esc(k)}" aria-pressed="${k === key}">${esc(n)}</button>`).join("")}</div>
         <div class="sub-act"><a class="btn btn-main btn-sm" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(cal)}" target="_blank" rel="noopener">구글 캘린더</a>
           <a class="btn btn-ghost btn-sm" href="${esc(cal)}">애플·아웃룩</a>

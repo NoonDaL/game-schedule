@@ -1,8 +1,8 @@
 BEGIN:VCALENDAR
 X-WR-CALNAME:게임 일정
 NAME:게임 일정
-X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 픽업/방송 (일부 추정 포함)
-DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 픽업/방송 (일부 추정 포함)
+X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 블루 아카이브 픽업/방송 (일부 추정 포함)
+DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 블루 아카이브 픽업/방송 (일부 추정 포함)
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 VERSION:2.0
@@ -219,6 +219,14 @@ SUMMARY:[붕괴: 스타레일] [픽업] 아케론\, 단항•음월\, 경원
 UID:hsr-banner-102@gameschedule
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/700
+DTEND:20270209T015900Z
+DTSTART:20270202T020000Z
+SUMMARY:[블루 아카이브] [예측] 토모에(치파오)\, 마리나(치파오)\, 칸나\, 노아
+UID:ba-fc-20261021-7@gameschedule
+URL:https://bluearchive.jp/news/newsJump/700
+END:VEVENT
+BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:승리의 여신: 니케 방송 30분 전
@@ -376,6 +384,24 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:코코로\, 코토네 종료 2일 전
+TRIGGER:P1W4DT18H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:코코로\, 코토네 종료 3시간 전
+TRIGGER:P1W6DT15H59M
+END:VALARM
+DESCRIPTION:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
+DTEND:20261222T015900Z
+DTSTART:20261208T070000Z
+SUMMARY:[블루 아카이브] [픽업] 코코로\, 코토네
+UID:ba-off-20261208-코코로@gameschedule
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Exe\, 카오스 종료 2일 전
 TRIGGER:P2W4DT18H59M
 END:VALARM
@@ -432,6 +458,32 @@ DTSTART:20261217T030000Z
 SUMMARY:[퍼니싱: 그레이 레이븐] [픽업] 카오스
 UID:pgr-off-5940-2026-12-17@gameschedule
 URL:https://pgr.kurogames.com/kr/news/5940
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/696
+DTEND:20270202T015900Z
+DTSTART:20270119T020000Z
+SUMMARY:[블루 아카이브] [예측] 츠무기\, 에리\, 카노에\, 미야코(수영복)\, 사키(수영복)
+UID:ba-fc-20261007-14@gameschedule
+URL:https://bluearchive.jp/news/newsJump/696
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복) 종료 2일 전
+TRIGGER:P1W4DT20H29M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복) 종료 3시간 전
+TRIGGER:P1W6DT17H29M
+END:VALARM
+DESCRIPTION:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952
+DTEND:20270105T015900Z
+DTSTART:20261222T053000Z
+SUMMARY:[블루 아카이브] [픽업] 카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복)
+UID:ba-off-20261222-카스미수영복@gameschedule
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
@@ -538,6 +590,14 @@ DTSTART:20261217T200000Z
 SUMMARY:[리버스: 1999] [픽업] 베릴
 UID:manual-ea4a0ab6@gameschedule
 URL:https://x.com/REVERSE1999KR/status/2133728962694262956
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/693
+DTEND:20270119T015900Z
+DTSTART:20270105T020000Z
+SUMMARY:[블루 아카이브] [예측] 안나\, 에리나
+UID:ba-fc-20260923-14@gameschedule
+URL:https://bluearchive.jp/news/newsJump/693
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066

@@ -37,7 +37,7 @@
 
   function out(e) {
     const m = A.meta(e.game), im = e.image || {};
-    if (e.url) return [e.url, e.url_kind === "예매" ? "예매하기" : e.url_kind === "쇼케이스" ? "쇼케이스 보기" : "공지 보기"];
+    if (e.url) return [e.url, e.url_kind === "예매" ? "예매하기" : e.url_kind === "쇼케이스" ? "쇼케이스 보기" : e.url_kind === "일본 공지" ? "일본 공지 보기" : "공지 보기"];
     if (im.page) return [im.page, "공지 보기"];
     if (im.yt) return [`https://www.youtube.com/watch?v=${im.yt}`, "영상 보기"];
     return m && m.channel ? [m.channel, "유튜브 채널"] : null;

@@ -6,6 +6,7 @@
   const MAX_DAYS = 56;      // 이보다 먼 일정은 오른쪽 끝에서 잘린다
   const BEFORE = 1;         // 오늘 앞에 보여줄 날 수
   const TIGHT_DAYS = 5;     // 이보다 짧은 막대에는 이름이 안 들어간다
+  const SHORT_DAYS = 9;     // 이보다 짧으면(블루 아카이브의 7일 픽업) 시작 날짜를 빼고 이름만 쓴다
   const POINT_DAYS = 9;     // 끝이 없는 일정(방송·예매 시작) 이름표가 차지하는 폭
 
   const midnight = i => new Date(i * DAY - 9 * 3600e3);          // KST 날짜 번호 → 그날 0시
@@ -46,7 +47,7 @@
   function bar(it, r) {
     const { e } = it, t = A.timing(e), name = A.title(e);
     const point = isPoint(e);
-    const cls = ["bar", point && "point", e.predicted && "pred", e.new_char && "new", it.cut && "cut", it.more && "more", it.tight && (it.cut ? "tight" : "spill")].filter(Boolean).join(" ");
+    const cls = ["bar", point && "point", e.predicted && "pred", e.new_char && "new", it.cut && "cut", it.more && "more", it.tight ? (it.cut ? "tight" : "spill") : !point && !it.cut && it.w < SHORT_DAYS && "short"].filter(Boolean).join(" ");
     const when = point ? A.when(e, "start") : `${A.when(e, "start")} ~ ${A.when(e, "end")}`;
     const im = e.image && e.image.yt ? `<img src="https://i.ytimg.com/vi/${A.esc(e.image.yt)}/mqdefault.jpg" alt="" loading="lazy">` : "";
     const tags = [e.new_char && "신규", e.predicted && "예측"].filter(Boolean).join(", ");

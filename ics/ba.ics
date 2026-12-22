@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:블루 아카이브 일정
+NAME:블루 아카이브 일정
+X-WR-CALDESC:블루 아카이브 픽업/방송/행사 (일부 추정 포함)
+DESCRIPTION:블루 아카이브 픽업/방송/행사 (일부 추정 포함)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/700
+DTEND:20270209T015900Z
+DTSTART:20270202T020000Z
+SUMMARY:[블루 아카이브] [예측] 토모에(치파오)\, 마리나(치파오)\, 칸나\, 노아
+UID:ba-fc-20261021-7@gameschedule
+URL:https://bluearchive.jp/news/newsJump/700
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/693
+DTEND:20270119T015900Z
+DTSTART:20270105T020000Z
+SUMMARY:[블루 아카이브] [예측] 안나\, 에리나
+UID:ba-fc-20260923-14@gameschedule
+URL:https://bluearchive.jp/news/newsJump/693
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:코코로\, 코토네 종료 2일 전
+TRIGGER:P1W4DT18H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:코코로\, 코토네 종료 3시간 전
+TRIGGER:P1W6DT15H59M
+END:VALARM
+DESCRIPTION:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
+DTEND:20261222T015900Z
+DTSTART:20261208T070000Z
+SUMMARY:[블루 아카이브] [픽업] 코코로\, 코토네
+UID:ba-off-20261208-코코로@gameschedule
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/696
+DTEND:20270202T015900Z
+DTSTART:20270119T020000Z
+SUMMARY:[블루 아카이브] [예측] 츠무기\, 에리\, 카노에\, 미야코(수영복)\, 사키(수영복)
+UID:ba-fc-20261007-14@gameschedule
+URL:https://bluearchive.jp/news/newsJump/696
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복) 종료 2일 전
+TRIGGER:P1W4DT20H29M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복) 종료 3시간 전
+TRIGGER:P1W6DT17H29M
+END:VALARM
+DESCRIPTION:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952
+DTEND:20270105T015900Z
+DTSTART:20261222T053000Z
+SUMMARY:[블루 아카이브] [픽업] 카스미(수영복)\, 모에(수영복)\, 세이아(수영복)\, 하스미(수영복)\, 후부키(수영복)
+UID:ba-off-20261222-카스미수영복@gameschedule
+URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952
+END:VEVENT
+END:VCALENDAR

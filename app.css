@@ -721,6 +721,7 @@ footer.site {
 .bar small { font-size: 12px; color: var(--ink-2); flex: none; }
 .bar small.hot { color: var(--accent-text); font-weight: 700; }
 .bar.tight b, .bar.tight small { display: none; }
+.bar.short small { display: none; }
 .bar.spill { overflow: visible; }
 .bar.spill .in { max-width: none; }
 .bar.spill .in:not(:has(img)) { position: absolute; left: 100%; padding-left: 8px; }
