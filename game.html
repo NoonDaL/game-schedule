@@ -4,13 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>게임 | 게임 일정</title>
+<meta name="description" content="게임별 픽업 일정과 방송, 행사.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="게임 일정">
+<meta property="og:title" content="게임별 픽업 일정">
+<meta property="og:description" content="게임별 픽업 일정과 방송, 행사.">
+<meta property="og:url" content="https://noondal.github.io/game-schedule/game.html">
+<meta property="og:image" content="https://noondal.github.io/game-schedule/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c0c0f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="app.css?v=20">
+<link rel="stylesheet" href="app.css?v=21">
 </head>
 <body>
 
@@ -31,6 +41,7 @@
     <div class="id">
       <img id="avatar" alt="" hidden>
       <h1 id="name">&nbsp;</h1>
+      <div class="keep" id="keep"></div>
       <div class="act">
         <a class="btn btn-ghost btn-sm" id="channel" target="_blank" rel="noopener"><i class="ph ph-youtube-logo"></i>유튜브</a>
         <a class="btn btn-main btn-sm" id="all">전체 일정에서 보기</a>
@@ -58,7 +69,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 <script>
 (async () => {
   const A = App, D = await A.load();
@@ -76,6 +87,7 @@
   if (m.banner) document.getElementById("banner").style.backgroundImage = `url('${m.banner}')`;
   const av = document.getElementById("avatar");
   if (m.avatar) { av.src = m.avatar; av.hidden = false; }
+  document.getElementById("keep").innerHTML = A.pinButton(name, "내 게임").replace('class="pin"', 'class="pin big"');
   document.getElementById("channel").href = m.channel;
   document.getElementById("all").href = `schedule.html?g=${encodeURIComponent(key)}`;
 

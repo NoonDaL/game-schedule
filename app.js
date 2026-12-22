@@ -55,9 +55,36 @@
     const known = Object.keys(D.games);
     const extra = [...new Set(D.events.filter(e => e.type !== "launch").map(e => e.game))]
       .filter(g => !known.includes(g) && g !== MISC).sort();
-    D.order = known.concat(extra).concat(D.events.some(e => e.game === MISC) ? [MISC] : []);
+    D.base = known.concat(extra).concat(D.events.some(e => e.game === MISC) ? [MISC] : []);
+    sortGames();
     return D;
   }
+
+  // ---------- 내 게임 ----------
+  // 별표한 게임은 모든 목록에서 앞에 온다. 브라우저에만 저장한다.
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("gsched-v2:" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem("gsched-v2:" + k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const saved = store.get("pins", []);
+  const pins = new Set(Array.isArray(saved) ? saved : []);
+  const pinned = e => gamesOf(e).some(g => pins.has(g));
+  const mineFirst = (a, b) => pinned(b) - pinned(a);
+  function sortGames() { D.order = D.base.slice().sort((a, b) => pins.has(b) - pins.has(a)); }
+  function pinButton(g, label = "") {
+    const on = pins.has(g);
+    return `<button type="button" class="pin" data-pin="${esc(g)}" aria-pressed="${on}" aria-label="${esc(short(g))} 내 게임" title="내 게임"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>${label ? `<span>${label}</span>` : ""}</button>`;
+  }
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest && ev.target.closest("[data-pin]");
+    if (!b) return;
+    const g = b.dataset.pin;
+    if (pins.has(g)) pins.delete(g); else pins.add(g);
+    store.set("pins", [...pins]);
+    sortGames();
+    document.querySelectorAll("[data-pin]").forEach(x => x.setAttribute("aria-pressed", String(pins.has(x.dataset.pin))));
+    document.dispatchEvent(new CustomEvent("pins", { detail: g }));
+  });
 
   // ---------- 시각 ----------
   const fmtParts = new Intl.DateTimeFormat("ko-KR", {
@@ -115,6 +142,8 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const short = g => SHORT[g] || g;
   const meta = g => D.games[g] || null;
+  // 채널 아이콘 원본은 800px(개당 약 170KB)다. 쓰는 자리는 커야 48px 이라 96px 로 받는다.
+  const small = (u, px = 96) => String(u || "").replace(/=s\d+-/, `=s${px}-`);
 
   function title(e) {
     const t = String(e.title || "").replace(/^\[(픽업|예측)\]\s*/, "");
@@ -125,7 +154,7 @@
 
   function chip(g) {
     const m = meta(g);
-    const img = m && m.avatar ? `<img src="${esc(m.avatar)}" alt="" loading="lazy">` : "";
+    const img = m && m.avatar ? `<img src="${esc(small(m.avatar))}" alt="" loading="lazy">` : "";
     return `<span class="game-chip">${img}<span>${esc(short(g))}</span></span>`;
   }
 
@@ -138,11 +167,15 @@
     if (opt.wide && im.wide && (im.short || im.src)) im = { yt: im.wide };
     if (im.yt) {
       const id = esc(im.yt);
-      const src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+      // 작은 카드에 1280px 그림을 받으면 첫 화면이 3.5MB 가 된다. 넓은 칸과 쇼츠(가운데만
+      // 잘라 써서 해상도가 필요)만 큰 그림을 쓴다. sddefault 는 위아래 띠가 있는 4:3 이라
+      // 16:9 칸에 채우면 띠만 잘린다.
+      const src = `https://i.ytimg.com/vi/${id}/${opt.wide || im.short ? "maxresdefault" : "sddefault"}.jpg`;
+      const low = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
       const fb = `this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'`;
       // 쇼츠는 세로 영상이라 썸네일 가운데만 그림이다. 같은 그림을 흐리게 깔고
       // 가운데 세로 부분만 잘라 세운다.
-      if (im.short) return `<img class="backdrop" src="${src}" alt="" loading="lazy" onerror="${fb}">
+      if (im.short) return `<img class="backdrop" src="${low}" alt="" loading="lazy">
         <img class="portrait" src="${src}" alt="" loading="lazy" onerror="${fb}">`;
       return `<img class="cover" loading="lazy" alt="" src="${src}" onerror="${fb}">`;
     }
@@ -160,9 +193,10 @@
   }
 
   function link(e) {
-    const m = meta(e.game);
+    const m = meta(e.game), im = e.image || {};
     // 콜라보·행사는 주소 대신 수집기가 찾은 공지 글(image.page)이 있을 수 있다.
-    return e.url || (e.image && e.image.page) || (m && m.channel) || "#";
+    // 공지 주소가 없으면 그 캐릭터 영상으로. 채널 첫 화면으로 보내면 다시 찾아야 한다.
+    return e.url || im.page || (im.yt && `https://www.youtube.com/watch?v=${im.yt}`) || (m && m.channel) || "#";
   }
 
   const TYPE_LABEL = { banner: "픽업", broadcast: "방송", event: "행사" };
@@ -215,7 +249,7 @@
   function launchCard(e, i = 0) {
     const w = launchWhen(e);
     const m = meta(e.game);
-    const img = m && m.avatar ? `<img src="${esc(m.avatar)}" alt="" style="width:30px;height:30px;border-radius:50%">` : "";
+    const img = m && m.avatar ? `<img src="${esc(small(m.avatar))}" alt="" style="width:30px;height:30px;border-radius:50%">` : "";
     return `<div class="launch reveal${w.tbd ? " tbd" : ""}" style="--i:${i};${gvar(e.game)}">
       <div style="display:flex;gap:10px;align-items:center">${img}<div class="n">${esc(e.game)}</div></div>
       <div class="d"><span>${esc(w.sub || "출시")}</span><b>${esc(w.text)}</b></div></div>`;
@@ -226,12 +260,12 @@
     const live = D.events.filter(e => e.type === "banner" && gamesOf(e).includes(g) && isLive(e)).length;
     const next = D.events.filter(e => e.type === "banner" && gamesOf(e).includes(g) && isUpcoming(e)).length;
     const art = m.banner ? `style="background-image:url('${esc(m.banner)}')"` : "";
-    const av = m.avatar ? `<img src="${esc(m.avatar)}" alt="" loading="lazy">` : "";
+    const av = m.avatar ? `<img src="${esc(small(m.avatar))}" alt="" loading="lazy">` : "";
     const href = m.key ? `game.html?g=${encodeURIComponent(m.key)}` : `schedule.html`;
-    return `<a class="game-tile reveal" href="${href}" style="--i:${i};${gvar(g)}">
+    return `<div class="tile">${m.key ? pinButton(g) : ""}<a class="game-tile reveal" href="${href}" style="--i:${i};${gvar(g)}">
       <div class="art" ${art}></div>
       <div class="info">${av}<div><div class="name">${esc(g)}</div>
-      <div class="count">진행 중 ${live} · 예정 ${next}</div></div></div></a>`;
+      <div class="count">진행 중 ${live} · 예정 ${next}</div></div></div></a></div>`;
   }
 
   // ---------- 티켓 (콜라보·행사) ----------
@@ -383,11 +417,6 @@
     });
   }
 
-  const store = {
-    get(k, d) { try { const v = localStorage.getItem("gsched-v2:" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set(k, v) { try { localStorage.setItem("gsched-v2:" + k, JSON.stringify(v)); } catch (e) {} },
-  };
-
   // 내비게이션: 조금이라도 내리면 바탕과 아래 선을 깐다.
   const nav = document.querySelector(".nav");
   if (nav) {
@@ -397,5 +426,5 @@
   }
 
   window.App = { D, load, gvar, gcolor, ticket, bindTickets, bindHolo, apertureFallback, media, HOLO, timing, isLive, isUpcoming, card, feature, row, launchCard, gameTile,
-    title, gamesOf, short, meta, chip, esc, reveal, footer, dateLabel, shortDate, dayIndex, parts, store, MISC };
+    pins, pinned, mineFirst, pinButton, link, small, title, gamesOf, short, meta, chip, esc, reveal, footer, dateLabel, shortDate, dayIndex, parts, store, MISC };
 })();
