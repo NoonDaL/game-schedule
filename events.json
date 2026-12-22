@@ -812,7 +812,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00"
+    "updated_at": "2026-12-22T00:19:56.712083+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1015,7 +1015,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1029,7 +1029,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1046,7 +1046,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1063,7 +1063,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1080,7 +1080,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1769,7 +1769,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00"
+    "updated_at": "2026-12-22T00:19:56.712083+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2472,7 +2472,7 @@
     "url": "https://www.youtube.com/watch?v=DviYKt0k60U",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2925,7 +2925,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00"
+    "updated_at": "2026-12-22T00:19:56.712083+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2990,7 +2990,7 @@
     "end": "2027-01-12T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "니샤",
       "일로이"
@@ -3012,7 +3012,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3038,7 +3038,7 @@
     "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
     "url_kind": "쇼케이스",
     "source": "cycle",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3062,7 +3062,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3190,7 +3190,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3601,7 +3601,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3622,7 +3622,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3659,7 +3659,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-21T14:50:23.638255+00:00",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
     "chars": [
       "베릴"
     ],
@@ -3682,5 +3682,47 @@
     "url_kind": "쇼케이스",
     "source": "youtube",
     "updated_at": "2026-12-20T04:38:30.301192+00:00"
+  },
+  "wuwa-pred-2027-02-02@gameschedule": {
+    "uid": "wuwa-pred-2027-02-02@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "banner",
+    "title": "[예측] 픽업 배너 (Phase 1, 방송 확정 전)",
+    "version_name": null,
+    "start": "2027-02-01T15:00:00+00:00",
+    "end": "2027-02-22T15:00:00+00:00",
+    "url": null,
+    "url_kind": null,
+    "source": "cycle",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "start_confirmed": false,
+    "end_confirmed": false,
+    "confirmed": false,
+    "predicted": true,
+    "date_evidence": {
+      "method": "cycle",
+      "url": null
+    }
+  },
+  "wuwa-pred-2027-02-23@gameschedule": {
+    "uid": "wuwa-pred-2027-02-23@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "banner",
+    "title": "[예측] 픽업 배너 (Phase 2, 방송 확정 전)",
+    "version_name": null,
+    "start": "2027-02-22T15:00:00+00:00",
+    "end": "2027-03-15T15:00:00+00:00",
+    "url": null,
+    "url_kind": null,
+    "source": "cycle",
+    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "start_confirmed": false,
+    "end_confirmed": false,
+    "confirmed": false,
+    "predicted": true,
+    "date_evidence": {
+      "method": "cycle",
+      "url": null
+    }
   }
 }
