@@ -57,6 +57,7 @@
       .filter(g => !known.includes(g) && g !== MISC).sort();
     D.base = known.concat(extra).concat(D.events.some(e => e.game === MISC) ? [MISC] : []);
     sortGames();
+    document.dispatchEvent(new CustomEvent("data"));
     return D;
   }
 
@@ -115,7 +116,7 @@
     if (isUpcoming(e, now)) {
       const dd = dayIndex(e.s) - dayIndex(now);
       const head = dd <= 0 ? "오늘 시작" : dd === 1 ? "내일 시작" : `D-${dd}`;
-      return { text: head, sub: `${dateLabel(e.s)} 시작`, hot: dd <= 1 };
+      return { text: head, sub: `${when(e, "start")} 시작`, hot: dd <= 1 };
     }
     if (e.e && e.e > now) {
       if (e.type === "broadcast") return { text: "방송 중", sub: dateLabel(e.s), hot: true };
@@ -123,7 +124,7 @@
       const dd = dayIndex(e.e) - dayIndex(now);
       const text = ms < DAY ? (ms < 3600e3 ? "곧 마감" : `${Math.floor(ms / 3600e3)}시간 남음`)
         : dd === 1 ? "내일 마감" : `${dd}일 남음`;
-      return { text, sub: `${dateLabel(e.e)} 마감`, hot: ms < 3 * DAY };
+      return { text, sub: `${when(e, "end")} 마감`, hot: ms < 3 * DAY };
     }
     return { text: "종료", sub: e.e ? `${dateLabel(e.e)} 종료` : dateLabel(e.s), hot: false };
   }
@@ -192,6 +193,22 @@
     return `<div class="blank"><i class="ph ${icon}" aria-hidden="true"></i></div>`;
   }
 
+  // 일정을 누르면 상세 창(sheet.js)이 열린다. 주소는 그대로 두어 새 탭 열기(Ctrl·가운데 단추)와
+  // 스크립트가 없는 경우에도 갈 곳이 있다. 여러 일정이 한 줄이면 uid 를 모두 적는다.
+  function at(...es) {
+    return `href="${esc(link(es[0]))}" target="_blank" rel="noopener" data-e="${esc(es.map(e => e.uid).join(" "))}" aria-haspopup="dialog"`;
+  }
+
+  // 추정으로 채운 시각인가. 수동은 guess 로 적고, 공식 가이드처럼 날짜만 아는 것은 *_confirmed 가 false 다.
+  function guessed(e, side) {
+    return !e.predicted && ((e.guess || []).includes(side) || e[`${side}_confirmed`] === false);
+  }
+  // '12.23 (수) 12:00쯤'. 시각이 안 나오는 날짜(0시)에는 붙이지 않는다.
+  function when(e, side) {
+    const d = side === "start" ? e.s : e.e, t = dateLabel(d);
+    return t + (guessed(e, side) && t !== dateLabel(d, false) ? "쯤" : "");
+  }
+
   function link(e) {
     const m = meta(e.game), im = e.image || {};
     // 콜라보·행사는 주소 대신 수집기가 찾은 공지 글(image.page)이 있을 수 있다.
@@ -212,7 +229,7 @@
     const t = timing(e);
     const ver = e.version_name ? `<div class="card-sub">${esc(e.version_name)}</div>` : "";
     const range = e.type === "event" && e.e ? `<div class="card-sub">${shortDate(e.s)} - ${shortDate(e.e)}</div>` : "";
-    return `<a class="card reveal${e.new_char ? " holo" : ""}" href="${esc(link(e))}" target="_blank" rel="noopener" style="--i:${opt.i || 0};${gvar(e.game)}">
+    return `<a class="card reveal${e.new_char ? " holo" : ""}" ${at(e)} style="--i:${opt.i || 0};${gvar(e.game)}">
       <div class="media">${media(e, opt)}${e.new_char ? HOLO : ""}</div>
       <div class="card-body">
         <div class="meta">${chip(e.game)}<span class="dd${t.hot ? " hot" : ""}">${esc(t.text)}</span></div>
@@ -224,7 +241,7 @@
 
   function feature(e) {
     const t = timing(e);
-    return `<a class="card feature reveal${e.new_char ? " holo" : ""}" href="${esc(link(e))}" target="_blank" rel="noopener" style="${gvar(e.game)}">
+    return `<a class="card feature reveal${e.new_char ? " holo" : ""}" ${at(e)} style="${gvar(e.game)}">
       <div class="media">${media(e, { wide: true })}<div class="scrim"></div>${e.new_char ? HOLO : ""}</div>
       <div class="over">
         <div>${chip(e.game)}</div>
@@ -240,7 +257,7 @@
     const date = e.type === "event" && e.e
       ? `<b>${shortDate(e.s)}</b>${shortDate(e.e)} 까지`
       : `<b>${p.month}.${p.day}</b>${p.weekday} ${p.hour}:${p.minute}`;
-    return `<a class="row reveal" href="${esc(link(e))}" target="_blank" rel="noopener" style="--i:${i};${gvar(e.game)}">
+    return `<a class="row reveal" ${at(e)} style="--i:${i};${gvar(e.game)}">
       <div class="media">${media(e)}</div>
       <div><div class="t">${esc(title(e))}</div><div class="s"><span class="g">${esc(short(e.game))}</span> · <span class="dd${t.hot ? " hot" : ""}">${esc(t.text)}</span></div></div>
       <div class="date">${date}</div></a>`;
@@ -250,9 +267,9 @@
     const w = launchWhen(e);
     const m = meta(e.game);
     const img = m && m.avatar ? `<img src="${esc(small(m.avatar))}" alt="" style="width:30px;height:30px;border-radius:50%">` : "";
-    return `<div class="launch reveal${w.tbd ? " tbd" : ""}" style="--i:${i};${gvar(e.game)}">
+    return `<button type="button" data-e="${esc(e.uid)}" aria-haspopup="dialog" class="launch reveal${w.tbd ? " tbd" : ""}" style="--i:${i};${gvar(e.game)}">
       <div style="display:flex;gap:10px;align-items:center">${img}<div class="n">${esc(e.game)}</div></div>
-      <div class="d"><span>${esc(w.sub || "출시")}</span><b>${esc(w.text)}</b></div></div>`;
+      <div class="d"><span>${esc(w.sub || "출시")}</span><b>${esc(w.text)}</b></div></button>`;
   }
 
   function gameTile(g, i = 0) {
@@ -281,11 +298,11 @@
     const cap = left > 0 ? (live ? "일 남음" : "일 뒤 시작") : (live ? "마감" : "시작");
     // 공지 대표 그림이 있으면 티켓 위쪽에 사진처럼 붙인다.
     const shot = e.image && e.image.src
-      ? `<a class="shot" href="${esc(link(e))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(e.image.src)}" alt="" loading="lazy"></a>` : "";
+      ? `<a class="shot" ${at(e)} tabindex="-1" aria-hidden="true"><img src="${esc(e.image.src)}" alt="" loading="lazy"></a>` : "";
     return `<div class="ticket reveal${shot ? " has-shot" : ""}" style="--i:${i};${gvar(e.game)}">
       <div class="main">${shot}
         <div class="line"><span>${kind} · ${esc(short(e.game))}</span><b>${live ? "진행 중" : esc(t.text)}</b></div>
-        <div class="tt"><a href="${esc(link(e))}" target="_blank" rel="noopener">${esc(title(e))}</a></div>
+        <div class="tt"><a ${at(e)}>${esc(title(e))}</a></div>
         <div class="grid4">
           <div><small>시작</small><span>${esc(dateLabel(e.s, false))}</span></div>
           <div><small>종료</small><span>${e.e ? esc(dateLabel(e.e, false)) : "미정"}</span></div>
@@ -400,9 +417,9 @@
         const t = parts(m.at), g = meta(m.game), hm = `${t.hour}:${t.minute}`;
         const hot = m.verb === "마감" && d - today <= 1, pred = m.list.every(e => e.predicted);
         const av = g && g.avatar ? `<img src="${esc(small(g.avatar))}" alt="">` : `<i class="ph ph-calendar-blank" aria-hidden="true"></i>`;
-        return `<li><a href="${esc(link(m.list[0]))}" target="_blank" rel="noopener" style="${gvar(m.game)}">
+        return `<li><a ${at(...m.list)} style="${gvar(m.game)}">
           <time datetime="${m.at.toISOString()}">${hm === "00:00" ? "" : hm}</time>${av}
-          <span class="w"><b>${esc(m.list.map(title).join(" / "))}</b><small>${esc(short(m.game))}${pred ? " · 예측" : ""}</small></span>
+          <span class="w"><b>${esc(m.list.map(title).join(" / "))}</b><small>${esc(short(m.game))}${pred ? " · 예측" : m.list.some(e => guessed(e, m.verb === "마감" ? "end" : "start")) && hm !== "00:00" ? " · 시각 추정" : ""}</small></span>
           <span class="v${hot ? " hot" : ""}">${m.verb}</span></a></li>`; }).join("")}</ul></section>`;
     }).join("");
     return { html, shown: list.length, more: Math.max(0, near.length - list.length) };
@@ -437,5 +454,5 @@
   }
 
   window.App = { D, load, gvar, gcolor, ticket, bindTickets, bindHolo, openArt, moments, agenda, media, HOLO, timing, isLive, isUpcoming, card, feature, row, launchCard, gameTile,
-    pins, pinned, mineFirst, pinButton, link, small, title, gamesOf, short, meta, chip, esc, reveal, footer, dateLabel, shortDate, dayIndex, parts, store, MISC };
+    pins, pinned, mineFirst, pinButton, link, at, guessed, when, small, title, gamesOf, short, meta, chip, esc, reveal, footer, dateLabel, shortDate, dayIndex, parts, store, MISC };
 })();

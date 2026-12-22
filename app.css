@@ -749,3 +749,54 @@ footer.site {
 .tile > .pin { position: absolute; top: 8px; right: 8px; z-index: 2; background: rgba(10, 10, 14, .55); color: #fff; }
 .tile > .pin[aria-pressed="true"] { color: #ff9a68; }
 @media (max-width: 700px) { .tl-closing { display: block; } .tl-closing ul { display: grid; margin-top: 8px; } }
+
+/* ======================================================================
+   상세 창 (sheet.js). PC 는 오른쪽에서, 휴대폰은 아래에서 나온다.
+   ====================================================================== */
+button.launch { text-align: left; width: 100%; }
+.sheet { border: 0; padding: 0; margin: 0 0 0 auto; width: min(480px, 100vw); height: 100dvh; max-width: none; max-height: none; background: var(--bg-2); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; box-shadow: -30px 0 80px rgba(0, 0, 0, .4); }
+.sheet::backdrop { background: rgba(6, 6, 9, .6); }
+.sheet-in { position: relative; --g-ink: var(--g, var(--ink-2)); }
+.sheet .media { aspect-ratio: 16 / 9; border-radius: 0; }
+.sheet-x { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 18px; color: #fff; background: rgba(10, 10, 14, .62); }
+.sheet-x:hover { background: rgba(10, 10, 14, .85); }
+.sheet-body { padding: 24px 28px 40px; display: grid; gap: 14px; justify-items: start; }
+.sheet-body > * { max-width: 100%; }
+.sheet-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; width: 100%; }
+.sheet h2 { font-size: 30px; font-weight: 800; letter-spacing: -.04em; line-height: 1.15; }
+.sheet-ver { color: var(--ink-2); font-size: 15px; margin-top: -8px; }
+.sheet-bar { width: 100%; height: 4px; border-radius: 4px; background: var(--line-2); overflow: hidden; }
+.sheet-bar i { display: block; height: 100%; border-radius: 4px; background: var(--g, var(--accent)); }
+.sheet dl { width: 100%; }
+.sheet dl > div { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.sheet dl > div:last-child { border-bottom: 1px solid var(--line); }
+.sheet dt { color: var(--ink-2); font-size: 14px; }
+.sheet dd { font-weight: 620; font-variant-numeric: tabular-nums; }
+.sheet dd small { font-weight: 500; font-size: 13.5px; color: var(--ink-2); margin-left: 4px; }
+.sheet dd .why { display: block; margin: 3px 0 0; line-height: 1.45; }
+.sheet .st.soft { text-decoration: underline dotted; text-underline-offset: 4px; }
+.sheet-text { font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+.sheet-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.sheet-next { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-items: baseline; text-align: left; width: 100%; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 6px; }
+.sheet-next small { grid-column: 1 / -1; font-size: 13px; color: var(--ink-2); }
+.sheet-next b { font-size: 16px; letter-spacing: -.02em; }
+.sheet-next span { font-size: 14px; color: var(--ink-2); }
+.sheet-next:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.sheet-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.sheet-tabs button { min-height: 36px; padding: 6px 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
+.sheet-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: transparent; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sheet-in { --g-ink: color-mix(in srgb, var(--g) 48%, #000); } }
+@media (max-width: 700px) {
+  .sheet { width: 100vw; height: auto; max-height: 90dvh; margin: auto 0 0; border-radius: 22px 22px 0 0; }
+  .sheet-body { padding: 20px 20px 32px; }
+  .sheet h2 { font-size: 26px; }
+  html:has(.sheet[open]) { overflow: hidden; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sheet[open] { animation: sheet-side .42s var(--ease); }
+  .sheet[open]::backdrop { animation: sheet-dim .3s ease-out; }
+  @media (max-width: 700px) { .sheet[open] { animation-name: sheet-up; } }
+}
+@keyframes sheet-side { from { transform: translateX(60px); opacity: 0; } }
+@keyframes sheet-up { from { transform: translateY(80px); opacity: 0; } }
+@keyframes sheet-dim { from { opacity: 0; } }

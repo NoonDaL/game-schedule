@@ -47,11 +47,11 @@
     const { e } = it, t = A.timing(e), name = A.title(e);
     const point = isPoint(e);
     const cls = ["bar", point && "point", e.predicted && "pred", e.new_char && "new", it.cut && "cut", it.more && "more", it.tight && (it.cut ? "tight" : "spill")].filter(Boolean).join(" ");
-    const when = point ? A.dateLabel(e.s) : `${A.dateLabel(e.s)} ~ ${A.dateLabel(e.e)}`;
+    const when = point ? A.when(e, "start") : `${A.when(e, "start")} ~ ${A.when(e, "end")}`;
     const im = e.image && e.image.yt ? `<img src="https://i.ytimg.com/vi/${A.esc(e.image.yt)}/mqdefault.jpg" alt="" loading="lazy">` : "";
     const tags = [e.new_char && "신규", e.predicted && "예측"].filter(Boolean).join(", ");
     const tail = point ? A.shortDate(e.s) : A.isLive(e) ? t.text : `${A.shortDate(e.s)} 시작`;
-    return `<a class="${cls}" href="${A.esc(A.link(e))}" target="_blank" rel="noopener"
+    return `<a class="${cls}" ${A.at(e)}
       style="left:${pct(it.s, r)};${point ? "" : `width:${pct(it.w, r)};`}--lane:${it.lane}"
       title="${A.esc(`${name}\n${when}${tags ? `\n${tags}` : ""}`)}"
       aria-label="${A.esc(`${A.short(e.game)} ${name}, ${when}${tags ? `, ${tags}` : ""}`)}"><span class="in">${im}<b>${A.esc(name)}</b><small class="${t.hot ? "hot" : ""}">${A.esc(tail)}</small></span></a>`;
@@ -88,7 +88,7 @@
     const now = A.D.now;
     const list = events.filter(e => e.type === "banner" && A.isLive(e, now) && e.e && e.e - now < 3 * DAY).sort((a, b) => a.e - b.e);
     if (!list.length) return "";
-    return `<div class="tl-closing"><h2>마감 임박</h2><ul>${list.map(e => `<li style="${A.gvar(e.game)}"><a href="${A.esc(A.link(e))}" target="_blank" rel="noopener"><em>${A.esc(A.short(e.game))}</em> ${A.esc(A.title(e))} <b>${A.esc(A.timing(e).text)}</b></a></li>`).join("")}</ul></div>`;
+    return `<div class="tl-closing"><h2>마감 임박</h2><ul>${list.map(e => `<li style="${A.gvar(e.game)}"><a ${A.at(e)}><em>${A.esc(A.short(e.game))}</em> ${A.esc(A.title(e))} <b>${A.esc(A.timing(e).text)}</b></a></li>`).join("")}</ul></div>`;
   }
 
   function render(root, events) {

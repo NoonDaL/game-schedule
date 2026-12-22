@@ -1,27 +1,29 @@
 {
-  "checked_at": "2026-12-22T00:19:56.712083+00:00",
+  "checked_at": "2026-12-22T13:37:05.917141+00:00",
   "counts": {
     "banner": 71,
     "release": 16,
     "event": 22,
-    "upcoming": 10,
+    "upcoming": 9,
     "hint": 61,
     "window": 3,
     "broadcast": 20,
-    "version": 13,
+    "version": 14,
     "collab": 1,
     "launch": 7
   },
   "warnings": [
-    "명일방주: 엔드필드: 앞으로 16일치만 남음 (기준 21일) — manual.json 으로 메워야 할 수 있음",
-    "아주르 프로밀리아: 앞으로 14일치만 남음 (기준 21일) — manual.json 으로 메워야 할 수 있음"
+    "명일방주: 엔드필드: 앞으로 15일치만 남음 (기준 21일) — manual.json 으로 메워야 할 수 있음",
+    "젠레스 존 제로: 앞으로 21일치만 남음 (기준 21일) — manual.json 으로 메워야 할 수 있음",
+    "아주르 프로밀리아: 앞으로 13일치만 남음 (기준 21일) — manual.json 으로 메워야 할 수 있음",
+    "수동 항목이 자동과 겹쳐 쓰이지 않음 (manual.json 에서 지워도 됨): 이환 12-23 [픽업] 니샤, 일로이"
   ],
   "sources": {
     "wuwa:youtube": {
       "game": "명조: 워더링 웨이브",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 24,
       "missing": []
@@ -29,8 +31,8 @@
     "hsr:youtube": {
       "game": "붕괴: 스타레일",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 20,
       "missing": []
@@ -38,8 +40,8 @@
     "ihwan:youtube": {
       "game": "이환",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 25,
       "missing": []
@@ -47,8 +49,8 @@
     "endfield:youtube": {
       "game": "명일방주: 엔드필드",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 6,
       "missing": []
@@ -56,17 +58,17 @@
     "genshin:youtube": {
       "game": "원신",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
-      "count": 4,
+      "count": 2,
       "missing": []
     },
     "zzz:youtube": {
       "game": "젠레스 존 제로",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 3,
       "missing": []
@@ -74,8 +76,8 @@
     "re1999:youtube": {
       "game": "리버스: 1999",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 11,
       "missing": []
@@ -83,8 +85,8 @@
     "hsr:hoyolab": {
       "game": "붕괴: 스타레일",
       "source": "hoyolab",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 5,
       "missing": []
@@ -92,8 +94,8 @@
     "genshin:hoyolab": {
       "game": "원신",
       "source": "hoyolab",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -101,8 +103,8 @@
     "zzz:hoyolab": {
       "game": "젠레스 존 제로",
       "source": "hoyolab",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -110,17 +112,17 @@
     "wuwa:official": {
       "game": "명조: 워더링 웨이브",
       "source": "official",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
-      "count": 2,
+      "count": 3,
       "missing": []
     },
     "ihwan:official": {
       "game": "이환",
       "source": "official",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 4,
       "missing": []
@@ -128,8 +130,8 @@
     "endfield:official": {
       "game": "명일방주: 엔드필드",
       "source": "official",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 8,
       "missing": []
@@ -137,8 +139,8 @@
     "pgr:youtube": {
       "game": "퍼니싱: 그레이 레이븐",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 6,
       "missing": []
@@ -146,8 +148,8 @@
     "pgr:official": {
       "game": "퍼니싱: 그레이 레이븐",
       "source": "official",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -155,8 +157,8 @@
     "azur:youtube": {
       "game": "아주르 프로밀리아",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -164,8 +166,8 @@
     "silver:youtube": {
       "game": "실버 팰리스",
       "source": "youtube",
-      "attempted_at": "2026-12-22T00:19:56.712083+00:00",
-      "last_success_at": "2026-12-22T00:19:56.712083+00:00",
+      "attempted_at": "2026-12-22T13:37:05.917141+00:00",
+      "last_success_at": "2026-12-22T13:37:05.917141+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -173,8 +175,8 @@
   },
   "coverage": {
     "기타": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "리버스: 1999": {
       "confirmed_until": "2027-01-27T19:59:00+00:00",
@@ -186,31 +188,31 @@
     },
     "명조: 워더링 웨이브": {
       "confirmed_until": "2027-02-01T03:59:00+00:00",
-      "including_estimates_until": "2027-03-15T15:00:00+00:00"
+      "including_estimates_until": "2027-03-16T03:00:00+00:00"
     },
     "무한대": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "붕괴: 넥서스 아니마": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "붕괴: 스타레일": {
       "confirmed_until": "2026-12-22T14:00:00+00:00",
       "including_estimates_until": "2026-12-22T14:00:00+00:00"
     },
     "쁘띠플래닛": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "실버 팰리스": {
       "confirmed_until": "2027-01-24T14:59:59+00:00",
       "including_estimates_until": "2027-02-15T14:59:59+00:00"
     },
     "아스트라에 오라티오": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "아주르 프로밀리아": {
       "confirmed_until": "2027-01-04T19:59:00+00:00",
@@ -221,8 +223,8 @@
       "including_estimates_until": "2027-01-26T06:59:00+00:00"
     },
     "이터널 리턴": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "이환": {
       "confirmed_until": "2026-12-22T21:59:00+00:00",
@@ -233,16 +235,16 @@
       "including_estimates_until": "2027-01-12T06:59:59+00:00"
     },
     "파레이돌리아": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     },
     "퍼니싱: 그레이 레이븐": {
       "confirmed_until": "2027-01-27T20:00:00+00:00",
       "including_estimates_until": "2027-01-27T20:00:00+00:00"
     },
     "호요랜드": {
-      "confirmed_until": "2026-12-22T00:19:56.712083+00:00",
-      "including_estimates_until": "2026-12-22T00:19:56.712083+00:00"
+      "confirmed_until": "2026-12-22T13:37:05.917141+00:00",
+      "including_estimates_until": "2026-12-22T13:37:05.917141+00:00"
     }
   }
 }

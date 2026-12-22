@@ -574,18 +574,6 @@
       "https://nte.perfectworld.com/kr/article/news/gamenews/20260908/263945.html"
     ]
   },
-  "ihwan-up-hOPONN3Ynqk@gameschedule": {
-    "uid": "ihwan-up-hOPONN3Ynqk@gameschedule",
-    "game": "이환",
-    "type": "upcoming",
-    "title": "아카네 린",
-    "start": "2026-08-24T03:00:27Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=hOPONN3Ynqk",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-09-11T03:37:25.018350+00:00"
-  },
   "wuwa-hint-Y1Ep8Zr56u4@gameschedule": {
     "uid": "wuwa-hint-Y1Ep8Zr56u4@gameschedule",
     "game": "명조: 워더링 웨이브",
@@ -812,7 +800,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00"
+    "updated_at": "2026-12-22T13:37:05.917141+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1015,7 +1003,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1029,7 +1017,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1046,7 +1034,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1063,7 +1051,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1080,7 +1068,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1769,7 +1757,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00"
+    "updated_at": "2026-12-22T13:37:05.917141+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2399,8 +2387,10 @@
     "end": "2026-12-31T14:59:59+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-20T14:40:14.440531+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "note": "전국 8개 매장 콜라보 인형 (배추닭, 스티칭 키보 3종). 프리뷰 방송(11-20) 콜라보 일정 화면 기준.",
+    "detail": "전국 8개 매장에서 콜라보 인형 3종(배추닭, 스티칭 키보 등)을 만날 수 있습니다.",
+    "basis": "공식 프리뷰 방송 (11.20)",
     "confirmed": true,
     "image": {
       "src": "https://dszw1qtcnsa5e.cloudfront.net/community/20261210/77866f9c-7f0f-498b-bfe5-788bbc4a69b3/%EC%A7%B1%EC%98%A4%EB%9D%BD%EC%8B%A4%EC%BD%9C%EB%9D%BC%EB%B3%B4%EB%A9%94%EC%9D%B8.jpg",
@@ -2416,8 +2406,10 @@
     "end": "2027-02-19T14:59:59+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-20T14:40:14.440531+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "note": "제휴 메뉴 구매 시 굿즈·쿠폰. 프리뷰 방송(11-20) 콜라보 일정 화면 기준.",
+    "detail": "제휴 메뉴를 주문하면 굿즈와 쿠폰을 받을 수 있습니다.",
+    "basis": "공식 프리뷰 방송 (11.20)",
     "confirmed": true
   },
   "wuwa-up-Nhq1-GPogDg@gameschedule": {
@@ -2444,43 +2436,31 @@
     "source": "youtube",
     "updated_at": "2026-11-21T06:47:49.727373+00:00"
   },
-  "manual-2e45214d@gameschedule": {
-    "uid": "manual-2e45214d@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "release",
-    "title": "안나",
-    "start": "2026-12-21T15:00:00+00:00",
-    "end": "2027-01-14T01:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-11T12:58:23.552614+00:00",
-    "chars": [
-      "안나"
-    ],
-    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 후반부(루시엘) 01-14 시작 (사용자 확인, 12-11 프리뷰 방송). 1부 종료 시각은 미공개라 3.6·3.7 전례(10:59)를 따랐다. 버전 이름은 공식 X(12-11 방송 후) 기준. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다.",
-    "version": null,
-    "version_name": "저물어 가는 고향, 아물지 않은 상처"
-  },
   "wuwa-pred-2026-12-22@gameschedule": {
     "uid": "wuwa-pred-2026-12-22@gameschedule",
     "game": "명조: 워더링 웨이브",
     "type": "banner",
     "title": "[픽업] 안나",
     "version_name": "저물어 가는 고향, 아물지 않은 상처",
-    "start": "2026-12-21T15:00:00+00:00",
+    "start": "2026-12-22T03:00:00+00:00",
     "end": "2027-01-14T01:59:00+00:00",
-    "url": "https://www.youtube.com/watch?v=DviYKt0k60U",
-    "url_kind": "쇼케이스",
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
+    "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
     "predicted": false,
     "date_evidence": {
       "method": "explicit_window",
-      "url": "https://www.youtube.com/watch?v=DviYKt0k60U"
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
     },
+    "detail": "4.0 버전 전반 픽업입니다. 후반은 1월 14일 루시엘로 이어집니다.",
+    "basis": "공식 공지 (12.22)와 프리뷰 방송 (12.11)",
+    "guess": [
+      "end"
+    ],
     "new_char": true,
     "image": {
       "yt": "GRsT64gha6s"
@@ -2515,11 +2495,16 @@
     "end": "2027-01-04T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-11-21T13:00:35.228985+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "미나모토 치요"
     ],
     "note": "두 번째 픽업 「월하가인」. 12월 17일 업데이트 후 ~ 2027년 1월 5일 4:59. 시작은 앞 배너 종료(04:59) 직후로 잡았다 — 실제는 점검 후. 프리뷰 방송(11-20) 화면 기준.",
+    "detail": "두 번째 픽업 「월하가인」입니다. 12월 17일 업데이트가 끝난 뒤 시작합니다.",
+    "basis": "공식 프리뷰 방송 (11.20)",
+    "guess": [
+      "start"
+    ],
     "confirmed": true,
     "new_char": true,
     "image": {
@@ -2605,10 +2590,7 @@
       "genshin-banner-245@gameschedule"
     ],
     "evidence_urls": [],
-    "url_kind": null,
-    "image": {
-      "yt": "l2PSQ1qCCqw"
-    }
+    "url_kind": null
   },
   "re1999-hint-i7Qe1FpG-MI@gameschedule": {
     "uid": "re1999-hint-i7Qe1FpG-MI@gameschedule",
@@ -2870,11 +2852,13 @@
     "end": "2027-02-17T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "페르히타"
     ],
     "note": "4.1 전반기. reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다. 공식 쇼케이스가 올라오면 정식 이름으로 자동으로 바뀐다.",
+    "detail": "4.1 버전 전반으로 예상하는 픽업입니다. 이름은 정식 번역이 아니라 바뀔 수 있습니다.",
+    "basis": "비공식 한국 서버 일정표",
     "predicted": true
   },
   "wuwa-YyHHxH4TY3c@gameschedule": {
@@ -2925,7 +2909,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00"
+    "updated_at": "2026-12-22T13:37:05.917141+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2976,32 +2960,10 @@
       "니샤",
       "앨리"
     ],
-    "url": "https://www.youtube.com/watch?v=MlASQ4OZV7w",
+    "url": "https://www.youtube.com/watch?v=yTMrtue0x_Y",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-20T11:55:04.820494+00:00"
-  },
-  "manual-66ef0306@gameschedule": {
-    "uid": "manual-66ef0306@gameschedule",
-    "game": "이환",
-    "type": "banner",
-    "title": "[픽업] 니샤, 일로이",
-    "start": "2026-12-23T03:00:00+00:00",
-    "end": "2027-01-12T21:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
-    "chars": [
-      "니샤",
-      "일로이"
-    ],
-    "note": "전반: 니샤 한정 「다양체 이론」 + 일로이 복각 「생명선」. 1.6 「인형의 아름다운 소원」 프리뷰 방송(12-09) 공개. 인벤 총정리 기준. '버전 업데이트 후' 시작은 지난 공식 배너 7건이 모두 12:00 이라 12:00 으로 뒀다. 공지가 나오면 자동이 대체한다.",
-    "confirmed": true,
-    "version_name": "인형의 아름다운 소원",
-    "new_char": true,
-    "image": {
-      "yt": "DtDmeDVSBdc"
-    }
+    "updated_at": "2026-12-22T13:34:04.189226+00:00"
   },
   "manual-bbf0ba13@gameschedule": {
     "uid": "manual-bbf0ba13@gameschedule",
@@ -3012,12 +2974,17 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "앨리",
       "잔홍"
     ],
     "note": "후반: 앨리 한정 「인형에 관한 역설」 + 잔홍 복각 「현혹의 그림자」. 1.6 「인형의 아름다운 소원」 프리뷰 방송(12-09) 공개. 인벤 총정리 기준. '버전 업데이트 후' 시작은 지난 공식 배너 7건이 모두 12:00 이라 12:00 으로 뒀다. 공지가 나오면 자동이 대체한다.",
+    "detail": "앨리 한정 「인형에 관한 역설」과 잔홍 복각 「현혹의 그림자」입니다.",
+    "basis": "공식 프리뷰 방송 (12.9)",
+    "guess": [
+      "start"
+    ],
     "confirmed": true,
     "version_name": "인형의 아름다운 소원",
     "new_char": true,
@@ -3034,18 +3001,18 @@
     "title": "[예측] 루시엘",
     "version_name": "저물어 가는 고향, 아물지 않은 상처",
     "start": "2027-01-14T02:00:00+00:00",
-    "end": "2027-02-01T15:00:00+00:00",
-    "url": "https://www.youtube.com/watch?v=tiew3-YmxDg",
-    "url_kind": "쇼케이스",
+    "end": "2027-02-02T03:00:00+00:00",
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
+    "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
     "predicted": true,
     "date_evidence": {
       "method": "cycle",
-      "url": "https://www.youtube.com/watch?v=tiew3-YmxDg"
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
     },
     "new_char": true,
     "image": {
@@ -3062,12 +3029,14 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "니콜",
       "바르카"
     ],
     "note": "7.3 후반 복각(공식). 후반 시작일은 공식 미공개 — 국내 커뮤니티 일정표 '1월 5일(화) 오후 7시'와 전례로 맞춘 예측. 해외 정리는 1/5~1/6 으로 갈린다. 시각은 7.0~7.2 HoYoLAB 공식 배너 전례(전반 수 12:00 ~ 화 18:59, 후반 화 19:00 ~ 화 15:59). HoYoLAB 이 열리면 자동이 대체한다.",
+    "detail": "7.3 버전 후반 복각입니다. 캐릭터는 공식 발표됐고, 날짜는 이전 버전 일정에 맞춘 예상입니다.",
+    "basis": "공식 발표(캐릭터), 이전 버전 일정(날짜)",
     "predicted": true,
     "version_name": "그녀가 사랑한 세상",
     "image": {
@@ -3181,28 +3150,6 @@
       "yt": "2GCE286miGs"
     }
   },
-  "manual-bf5860e7@gameschedule": {
-    "uid": "manual-bf5860e7@gameschedule",
-    "game": "명조: 워더링 웨이브",
-    "type": "banner",
-    "title": "[픽업] 루시, 레베카",
-    "start": "2026-12-21T15:00:00+00:00",
-    "end": "2027-02-01T03:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
-    "chars": [
-      "루시",
-      "레베카"
-    ],
-    "parallel": true,
-    "note": "『사이버펑크: 엣지러너』 콜라보 튜닝 복각: 「달 위를 거니는 꿈」 루시, 「잿불 속 다시 깨어난 분노」 레베카 (무기 2종 별도). 4.0 업데이트 후 ~ 02-01 12:59. 공식 라운지 이미지 기준 (사용자 제공). 안나·루시엘 페이즈와 나란히 돈다.",
-    "confirmed": true,
-    "version_name": "저물어 가는 고향, 아물지 않은 상처",
-    "image": {
-      "yt": "FOum33_Rewo"
-    }
-  },
   "manual-99a9b887@gameschedule": {
     "uid": "manual-99a9b887@gameschedule",
     "game": "명일방주: 엔드필드",
@@ -3212,11 +3159,13 @@
     "end": "2027-01-10T09:00:00+00:00",
     "url": "https://x.com/AKEndfieldKR/status/2130957702369358270",
     "source": "manual",
-    "updated_at": "2026-12-11T13:38:59.251462+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "image": {
       "src": "img/endfield-1st-festival.webp"
     },
     "note": "「집결! 1st 프로토콜 온라인」. 킨텍스 제2전시장 10A홀, 양일 10:00~18:00. 티켓 12-21(월) 19:00 티켓링크 예매 시작(1일권 25,000원, ID당 하루 2매). 공식 X 상세 공지(12-10) 기준.",
+    "detail": "「집결! 1st 프로토콜 온라인」. 일산 킨텍스 제2전시장 10A홀에서 이틀 모두 10:00~18:00에 열립니다. 티켓은 티켓링크에서 판매하며, 1일권 25,000원이고 ID당 하루 2매까지 살 수 있습니다.",
+    "basis": "공식 X 공지 (12.10)",
     "confirmed": true
   },
   "manual-20555a9b@gameschedule": {
@@ -3256,11 +3205,13 @@
     "end": "2027-01-14T14:59:00+00:00",
     "url": "https://x.com/SilverPalace_KO/status/2131340548279763324",
     "source": "manual",
-    "updated_at": "2026-12-11T14:43:20.069679+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "image": {
       "src": "img/silverpalace-pcbang.webp"
     },
     "note": "실버 팰리스 × 피카 PC방. 거점 매장 레드포스PC 아레나 신논현점(강남대로 468 지층): 캐릭터 생성·15레벨 인증, 1시간 플레이 인증, 포토이즘 SNS 인증, 콜라보 메뉴(치킨 텐더+제로 콜라 세트). 일반 매장 10곳은 콜라보 음료 1,000원 할인만. 굿즈 한정 수량. 공식 X(12-11) 기준.",
+    "detail": "피카 PC방 콜라보입니다. 거점 매장은 레드포스PC 아레나 신논현점이며 캐릭터 생성, 1시간 플레이, SNS 인증 이벤트와 콜라보 메뉴가 있습니다. 일반 매장 10곳에서는 콜라보 음료를 1,000원 할인합니다. 굿즈는 수량이 정해져 있습니다.",
+    "basis": "공식 X 공지 (12.11)",
     "confirmed": true
   },
   "ihwan-off-263607-나나리@gameschedule": {
@@ -3303,11 +3254,13 @@
     "end": "2027-01-10T12:30:00+00:00",
     "url": "https://x.com/WW_KR_Official/status/2131715688884510940",
     "source": "manual",
-    "updated_at": "2026-12-12T13:22:48.130137+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "image": {
       "src": "img/ddingjo-ajit-gangnam.webp"
     },
     "note": "부제 「끝과 시작이 만나는 곳」. 강남구 강남대로 422(역삼동) 레드버튼 컬쳐스테이지 2층. 매일 10:00~21:30 (01-01 은 23:00 까지). 카페 회차 1회 10:00~12:00·2회 12:30~14:30(5,000원), 연극 회차 「다녀올게」 3회 15:30~18:00·4회 19:00~21:30(소파 25,000·이동형 21,000·고정형 17,000원). 예매 수수료 1,000원, 방문일별 카페·연극 각 최대 2매. 테마: 1차 안나 12-24~12-31, 2차 루시엘 01-01~01-10. 01-01 연극 3회차에 「띵조 어워즈 2026」. 공식 운영 안내 이미지(사용자 제공)·공식 X(12-12) 기준.",
+    "detail": "「끝과 시작이 만나는 곳」. 강남대로 422 레드버튼 컬쳐스테이지 2층에서 매일 10:00~21:30에 운영합니다. 카페 회차는 5,000원, 연극 「다녀올게」 회차는 17,000~25,000원입니다. 1차 안나 테마는 12월 31일까지, 2차 루시엘 테마는 1월 1일부터입니다.",
+    "basis": "공식 X 공지 (12.12)와 운영 안내",
     "confirmed": true
   },
   "endfield-hint-P12glnFO7mY@gameschedule": {
@@ -3345,9 +3298,11 @@
     "end": null,
     "url": "https://www.ticketlink.co.kr/product/67659",
     "source": "manual",
-    "updated_at": "2026-12-15T12:26:19.172759+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "url_kind": "예매",
     "note": "티켓링크. 2차 테마(루시엘, 01-01~01-10 방문분) 예매 12-23 20:00 ~ 01-09 23:59. 예매 링크는 공식 X(12-15), 기간은 공식 운영 안내 이미지 기준.",
+    "detail": "띵조 아지트 2차 테마(루시엘, 1월 1일~10일 방문)의 예매입니다. 1월 9일 23:59까지 티켓링크에서 살 수 있습니다.",
+    "basis": "공식 X 공지 (12.15)와 운영 안내",
     "confirmed": true
   },
   "pgr-off-5940-2026-12-17@gameschedule": {
@@ -3386,11 +3341,16 @@
     "end": "2027-01-04T02:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "신데렐라"
     ],
     "note": "「개미의 복수」 한정 공연. 12-14 12:00 오픈 ~ 01-04 11:59 (교체 시각은 픽업 일정 사이트 기준). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "detail": "「개미의 복수」 한정 공연입니다.",
+    "basis": "공식 X 버전 일정표 (12.12)",
+    "guess": [
+      "end"
+    ],
     "confirmed": true,
     "new_char": true,
     "image": {
@@ -3406,11 +3366,17 @@
     "end": "2027-01-24T14:59:59+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "붉은 장미"
     ],
     "note": "「핏빛 성상에 피어난 장미」 한정 공연. 01-04 시작, 1.0 버전 끝(01-24)까지. 01-25 는 1.1 「지난날의 소망과 첫눈」과 「황혼의 샛별」(분젠). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "detail": "「핏빛 성상에 피어난 장미」 한정 공연입니다. 1.0 버전이 끝날 때까지 진행합니다.",
+    "basis": "공식 X 버전 일정표 (12.12)",
+    "guess": [
+      "start",
+      "end"
+    ],
     "confirmed": true,
     "image": {
       "yt": "MFTvOU4qnyM",
@@ -3426,11 +3392,13 @@
     "end": "2027-02-15T14:59:59+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-15T12:39:01.873457+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "분젠"
     ],
     "note": "「황혼의 샛별」 한정 공연, 1.1 「지난날의 소망과 첫눈」(01-25~). 시작일은 공식 일정표, 종료는 3주로 짐작한 예측. 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
+    "detail": "「황혼의 샛별」 한정 공연입니다. 시작일은 공식 일정표에 있고, 종료일은 3주로 예상한 날짜입니다.",
+    "basis": "공식 X 버전 일정표 (12.12)",
     "predicted": true
   },
   "manual-ffed740f@gameschedule": {
@@ -3601,11 +3569,13 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
     "note": "4.0 버전 전체. 순례 한정 모집 「변함없는 자의 항해」, 12-17 업데이트 후 ~ 01-28 04:59 (공식 앱스토어 이벤트 안내). 처음엔 미래시 의역 '헌츠원 릴리아' 로 넣었다가 정식 이름으로 고쳤다.",
+    "detail": "순례 한정 모집 「변함없는 자의 항해」입니다. 4.0 버전 내내 진행합니다.",
+    "basis": "공식 앱스토어 이벤트 안내",
     "confirmed": true,
     "version_name": "문지기는 누구인가?",
     "new_char": true,
@@ -3622,11 +3592,16 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "드레이크"
     ],
     "note": "4.0 후반기. 릴리아와 겹쳐 진행. 날짜는 reverse1999-simulator.com 미래시(한국 서버), 이름은 보도자료(12-11)로 확인. 시각은 공식 모집 공지 전례(05:00 교체).",
+    "detail": "4.0 버전 후반 픽업입니다. 릴리아 픽업과 함께 진행합니다. 날짜는 아직 공식 발표 전입니다.",
+    "basis": "이름은 보도자료 (12.11), 날짜는 비공식 한국 서버 일정표",
+    "guess": [
+      "start"
+    ],
     "confirmed": true,
     "version_name": "문지기는 누구인가?",
     "image": {
@@ -3643,11 +3618,13 @@
     "end": "2027-03-03T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-19T15:07:40.571468+00:00",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
     "chars": [
       "에블린"
     ],
     "note": "4.1 후반기(2주). reverse1999-simulator.com 미래시(한국 서버) 기준. 두 달 뒤 일정이고 이름이 의역이라 예측으로 넣었다. 공식 쇼케이스가 올라오면 정식 이름으로 자동으로 바뀐다.",
+    "detail": "4.1 버전 후반으로 예상하는 픽업입니다. 이름은 정식 번역이 아니라 바뀔 수 있습니다.",
+    "basis": "비공식 한국 서버 일정표",
     "predicted": true
   },
   "manual-ea4a0ab6@gameschedule": {
@@ -3659,12 +3636,14 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "chars": [
       "베릴"
     ],
     "parallel": true,
     "note": "순례 한정 복각 모집 「운명도 관객이 필요하다」. 공식 X(12-18) 기준. 릴리아와 나란히 돈다.",
+    "detail": "순례 한정 복각 모집 「운명도 관객이 필요하다」입니다. 릴리아 픽업과 함께 진행합니다.",
+    "basis": "공식 X 공지 (12.18)",
     "confirmed": true,
     "version_name": "문지기는 누구인가?",
     "image": {
@@ -3689,19 +3668,19 @@
     "type": "banner",
     "title": "[예측] 픽업 배너 (Phase 1, 방송 확정 전)",
     "version_name": null,
-    "start": "2027-02-01T15:00:00+00:00",
-    "end": "2027-02-22T15:00:00+00:00",
-    "url": null,
-    "url_kind": null,
+    "start": "2027-02-02T03:00:00+00:00",
+    "end": "2027-02-23T03:00:00+00:00",
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
+    "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
     "predicted": true,
     "date_evidence": {
       "method": "cycle",
-      "url": null
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
     }
   },
   "wuwa-pred-2027-02-23@gameschedule": {
@@ -3710,19 +3689,115 @@
     "type": "banner",
     "title": "[예측] 픽업 배너 (Phase 2, 방송 확정 전)",
     "version_name": null,
-    "start": "2027-02-22T15:00:00+00:00",
-    "end": "2027-03-15T15:00:00+00:00",
-    "url": null,
-    "url_kind": null,
+    "start": "2027-02-23T03:00:00+00:00",
+    "end": "2027-03-16T03:00:00+00:00",
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
+    "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T00:19:56.712083+00:00",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
     "predicted": true,
     "date_evidence": {
       "method": "cycle",
-      "url": null
+      "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066"
+    }
+  },
+  "wuwa-vnotice-6066@gameschedule": {
+    "uid": "wuwa-vnotice-6066@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "version",
+    "version": "4.0",
+    "version_name": "저물어 가는 고향, 아물지 않은 상처",
+    "title": "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내",
+    "start": "2026-12-22T01:00:00+00:00",
+    "end": null,
+    "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00"
+  },
+  "ihwan-off-265738-니샤@gameschedule": {
+    "uid": "ihwan-off-265738-니샤@gameschedule",
+    "game": "이환",
+    "type": "banner",
+    "title": "[픽업] 니샤, 일로이",
+    "version_name": "인형의 아름다운 소원",
+    "board": "다양체 이론",
+    "start": "2026-12-23T03:00:00+00:00",
+    "end": "2027-01-12T21:59:00+00:00",
+    "chars": [
+      "니샤",
+      "일로이"
+    ],
+    "confirmed": true,
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T13:34:04.189226+00:00",
+    "evidence_uids": [
+      "ihwan-off-265738-니샤@gameschedule",
+      "ihwan-off-265738-일로이@gameschedule"
+    ],
+    "evidence_urls": [
+      "https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html"
+    ],
+    "new_char": true,
+    "image": {
+      "yt": "DtDmeDVSBdc"
+    }
+  },
+  "manual-23cf3786@gameschedule": {
+    "uid": "manual-23cf3786@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "release",
+    "title": "안나",
+    "start": "2026-12-22T03:00:00+00:00",
+    "end": "2027-01-14T01:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
+    "chars": [
+      "안나"
+    ],
+    "note": "4.0 시작일 확정 (사용자 확인). 1부 안나. 후반부(루시엘) 01-14 시작 (사용자 확인, 12-11 프리뷰 방송). 1부 종료 시각은 미공개라 3.6·3.7 전례(10:59)를 따랐다. 버전 이름은 공식 X(12-11 방송 후) 기준. 버전명·정확한 시각은 공식 공지가 나오면 자동이 대체한다. 시작 12:00 은 4.0 업데이트 안내(6066)의 점검 05:00~12:00 기준.",
+    "detail": "4.0 버전 전반 픽업입니다. 후반은 1월 14일 루시엘로 이어집니다.",
+    "basis": "공식 공지 (12.22)와 프리뷰 방송 (12.11)",
+    "guess": [
+      "end"
+    ],
+    "version": null,
+    "version_name": "저물어 가는 고향, 아물지 않은 상처"
+  },
+  "manual-ab861823@gameschedule": {
+    "uid": "manual-ab861823@gameschedule",
+    "game": "명조: 워더링 웨이브",
+    "type": "banner",
+    "title": "[픽업] 루시, 레베카",
+    "start": "2026-12-22T03:00:00+00:00",
+    "end": "2027-02-01T03:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-22T13:37:05.917141+00:00",
+    "chars": [
+      "루시",
+      "레베카"
+    ],
+    "parallel": true,
+    "note": "『사이버펑크: 엣지러너』 콜라보 튜닝 복각: 「달 위를 거니는 꿈」 루시, 「잿불 속 다시 깨어난 분노」 레베카 (무기 2종 별도). 4.0 업데이트 후 ~ 02-01 12:59. 공식 라운지 이미지 기준 (사용자 제공). 안나·루시엘 페이즈와 나란히 돈다. 시작 12:00 은 4.0 업데이트 안내(6066)의 점검 종료 기준.",
+    "detail": "『사이버펑크: 엣지러너』 콜라보 복각입니다. 루시 「달 위를 거니는 꿈」과 레베카 「잿불 속 다시 깨어난 분노」가 4.0 업데이트 뒤 안나, 루시엘 픽업과 함께 진행됩니다.",
+    "basis": "공식 공지 (12.22)와 라운지 안내 이미지",
+    "confirmed": true,
+    "version_name": "저물어 가는 고향, 아물지 않은 상처",
+    "image": {
+      "yt": "FOum33_Rewo"
     }
   }
 }
