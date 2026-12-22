@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="app.css?v=29">
+<link rel="stylesheet" href="app.css?v=30">
 </head>
 <body>
 
@@ -79,15 +79,18 @@
   </div>
 </footer>
 
-<script src="app.js?v=29"></script>
-<script src="sheet.js?v=29"></script>
-<script src="timeline.js?v=29"></script>
+<script src="app.js?v=30"></script>
+<script src="sheet.js?v=30"></script>
+<script src="timeline.js?v=30"></script>
 <script>
 (async () => {
   const A = App, D = await A.load();
   const now = D.now;
+  // 단추는 수집하는 게임만. 이터널 리턴·호요랜드·기타 는 가끔 있는 행사라 단추를 두지 않는다.
+  // 그 행사는 게임을 따로 고르지 않았을 때 보인다.
+  const picks = () => D.order.filter(A.meta);
   const st = {
-    off: new Set(A.store.get("off", [])),          // 끈 게임 (기본은 전부 켬)
+    off: new Set([].concat(A.store.get("off", [])).filter(A.meta)),   // 끈 게임 (기본은 전부 켬)
     type: A.store.get("type", "all"),
     pred: A.store.get("pred", true),
     view: A.store.get("view", "timeline"),         // 기본은 타임라인
@@ -95,12 +98,13 @@
     q: new URLSearchParams(location.search).get("q") || "",
   };
   const qs = new URLSearchParams(location.search).get("g");
-  if (qs) { const only = D.order.find(g => (A.meta(g) || {}).key === qs); if (only) { st.off = new Set(D.order.filter(g => g !== only)); st.mine = false; } }
+  if (qs) { const only = picks().find(g => A.meta(g).key === qs); if (only) { st.off = new Set(picks().filter(g => g !== only)); st.mine = false; } }
+  if (st.off.size >= picks().length) st.off.clear();   // 예전에 '기타' 만 켜 둔 상태로 저장됐을 때
   const qv = new URLSearchParams(location.search).get("view");
   if (qv === "timeline" || qv === "cards") st.view = qv;
 
   const chips = document.getElementById("game-chips");
-  const drawChips = () => { chips.innerHTML = D.order.map(g => {
+  const drawChips = () => { chips.innerHTML = picks().map(g => {
     const m = A.meta(g);
     const img = m && m.avatar ? `<img src="${A.esc(A.small(m.avatar))}" alt="">` : "";
     return `<button type="button" class="chip${img ? "" : " text"}" data-g="${A.esc(g)}" aria-pressed="${!st.off.has(g)}">${img}${A.esc(A.short(g))}</button>`;
@@ -111,9 +115,9 @@
     const g = b.dataset.g;
     // 전부 켜진 상태에서 누르면 '그 게임만', 그 밖엔 켜고 끄기.
     // '내 게임만' 을 켠 채로 누르면 그 상태를 풀고 고른 게임만 남긴다.
-    if (st.mine || !st.off.size) { st.mine = false; A.store.set("mine", false); st.off = new Set(D.order.filter(x => x !== g)); }
+    if (st.mine || !st.off.size) { st.mine = false; A.store.set("mine", false); st.off = new Set(picks().filter(x => x !== g)); }
     else if (st.off.has(g)) st.off.delete(g); else st.off.add(g);
-    if (st.off.size === D.order.length) st.off.clear();
+    if (st.off.size === picks().length) st.off.clear();
     A.store.set("off", [...st.off]); sync(); render();
   });
   document.getElementById("types").addEventListener("click", ev => {
@@ -139,7 +143,7 @@
   q.value = st.q;
   q.addEventListener("input", () => { st.q = q.value.trim(); render(); });
 
-  const on = g => st.mine ? A.pins.has(g) : !st.off.has(g);
+  const on = g => st.mine ? A.pins.has(g) : A.meta(g) ? !st.off.has(g) : !st.off.size;
   function sync() {
     chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", String(on(b.dataset.g))));
     document.querySelectorAll("#views button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === st.view)));

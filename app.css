@@ -324,8 +324,12 @@ section.block { padding: 72px 0 8px; }
   -webkit-backdrop-filter: blur(16px);
   display: grid; gap: 10px;
 }
-.chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
-.chips::-webkit-scrollbar { display: none; }
+/* 마우스로는 옆으로 넘기기 어렵다. 줄을 바꿔 다 보여 주고, 손가락으로 미는 좁은 화면에서만 한 줄로 둔다. */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 700px) and (pointer: coarse) {
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+}
 .chip {
   display: inline-flex; align-items: center; gap: 8px; flex: none;
   height: 38px; padding: 0 14px 0 6px;
@@ -336,6 +340,10 @@ section.block { padding: 72px 0 8px; }
 }
 .chip img { width: 26px; height: 26px; border-radius: 50%; }
 .chip.text { padding: 0 14px; }
+@media (min-width: 701px) {   /* 1400px 화면에서 14개가 한 줄에 들어가게 */
+  .chip { gap: 6px; padding: 0 11px 0 5px; font-size: 13.5px; }
+  .chip img { width: 25px; height: 25px; }
+}
 .chip[aria-pressed="false"] { opacity: .45; }
 .chip[aria-pressed="true"] { color: var(--ink); background: var(--line); }
 .filter-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
