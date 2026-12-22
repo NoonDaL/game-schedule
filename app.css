@@ -363,8 +363,8 @@ section.block { padding: 72px 0 8px; }
 
 /* ---------- 일정 페이지 ---------- */
 .page-head { padding-top: 116px; padding-bottom: 8px; position: relative; isolation: isolate; }
-/* 빛은 화면 너비까지만. 바깥으로 넘기면 페이지가 가로로 넓어져 모바일에서 상단 바가 잘렸다. */
-.page-head::before { content: ""; position: absolute; inset: -20% calc((100% - 100vw) / 2) 0; z-index: -1; background: radial-gradient(40% 70% at 15% 20%, var(--glow-1), transparent 70%), radial-gradient(35% 60% at 80% 0%, var(--glow-3), transparent 70%); filter: blur(24px); opacity: .7; }
+/* 빛은 화면 너비까지만 (9px 은 100vw 에 든 스크롤바 몫). 바깥으로 넘기면 페이지가 가로로 넓어져 모바일에서 상단 바가 잘렸다. */
+.page-head::before { content: ""; position: absolute; inset: -20% calc((100% - 100vw) / 2 + 9px) 0; z-index: -1; background: radial-gradient(40% 70% at 15% 20%, var(--glow-1), transparent 70%), radial-gradient(35% 60% at 80% 0%, var(--glow-3), transparent 70%); filter: blur(24px); opacity: .7; }
 .page-head h1 { font-size: clamp(36px, 4.6vw, 60px); letter-spacing: -.045em; font-weight: 800; line-height: 1.05; }
 .page-head p { color: var(--ink-2); margin-top: 12px; font-size: 16.5px; }
 
