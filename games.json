@@ -563,6 +563,56 @@
     },
     "versions": {}
   },
+  "스텔라 소라": {
+    "key": "stella",
+    "avatar": "https://yt3.ggpht.com/3xfU4a7JYxR-hlHTYQ15n397qce4G7NGACvu-zoiSenfY5QIYMTUxGufJSqO5D3mG1Cl3H-qUtA=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/b1Qs3KMifQRyoZILR4B7hFQt2fG6-mU2cCfIsB-fyJZcY7r9zGJLfCgwdChr2n6p8Icujte6qw=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "channel": "https://www.youtube.com/channel/UCiGaN1cLXHfwGk-MBniIwng",
+    "chars": {
+      "토나": {
+        "first": "2026-12-22T09:00:00+00:00",
+        "yt": "XAz5leUJOdA"
+      },
+      "카에데": {
+        "first": "2026-12-04T09:00:00+00:00",
+        "yt": "rEriEAjPS0c"
+      },
+      "스구하": {
+        "first": "2026-11-13T09:00:00+00:00"
+      },
+      "호타루": {
+        "first": "2026-10-27T04:00:00+00:00"
+      },
+      "엘리": {
+        "first": "2026-09-29T09:00:00+00:00"
+      },
+      "스파클": {
+        "first": "2027-01-05T04:00:00+00:00",
+        "yt": "hVv_AqtUWqU"
+      },
+      "샤통": {
+        "first": "2026-12-04T09:00:00+00:00",
+        "yt": "NpRH2qJmUi0"
+      },
+      "레이스": {
+        "first": "2026-11-17T04:00:00+00:00"
+      },
+      "세이나(기원)": {
+        "first": "2026-10-20T09:00:00+00:00"
+      },
+      "피렌": {
+        "first": "2026-10-06T04:00:00+00:00"
+      },
+      "나즈나(이브)": {
+        "first": "2026-12-22T09:00:00+00:00",
+        "yt": "QubElwJS__o"
+      },
+      "라루(이브)": {
+        "first": "2026-12-22T09:00:00+00:00"
+      }
+    },
+    "versions": {}
+  },
   "블루 아카이브": {
     "key": "ba",
     "avatar": "https://yt3.ggpht.com/vq2rCPAzPlwqyFfOdNRSm_MEBgevGf1aYhumoPUkEGhuFQldy33e9i53yi2CGRBgdz2xToCe=s800-c-k-c0x00ffffff-no-rj",

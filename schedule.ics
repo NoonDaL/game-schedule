@@ -1,8 +1,8 @@
 BEGIN:VCALENDAR
 X-WR-CALNAME:게임 일정
 NAME:게임 일정
-X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 블루 아카이브 픽업/방송 (일부 추정 포함)
-DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 블루 아카이브 픽업/방송 (일부 추정 포함)
+X-WR-CALDESC:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 스텔라 소라 · 블루 아카이브 픽업/방송 (일부 추정 포함)
+DESCRIPTION:명조: 워더링 웨이브 · 붕괴: 스타레일 · 이환 · 명일방주: 엔드필드 · 원신 · 젠레스 존 제로 · 리버스: 1999 · 퍼니싱: 그레이 레이븐 · 아주르 프로밀리아 · 실버 팰리스 · 승리의 여신: 니케 · 스텔라 소라 · 블루 아카이브 픽업/방송 (일부 추정 포함)
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 VERSION:2.0
@@ -115,6 +115,42 @@ DTEND:20270303T195900Z
 DTSTART:20270217T200000Z
 SUMMARY:[리버스: 1999] [예측] 에블린
 UID:manual-969d396d@gameschedule
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카에데 종료 2일 전
+TRIGGER:P2W1DT17H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:카에데 종료 3시간 전
+TRIGGER:P2W3DT14H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/StellaSora/board/detail/8535401
+DTEND:20261222T025900Z
+DTSTART:20261204T090000Z
+SUMMARY:[스텔라 소라] [픽업] 카에데
+UID:stella-off-20261204-카에데@gameschedule
+URL:https://game.naver.com/lounge/StellaSora/board/detail/8535401
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:나즈나(이브)\, 라루(이브) 종료 2일 전
+TRIGGER:P2W4DT17H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:나즈나(이브)\, 라루(이브) 종료 3시간 전
+TRIGGER:P2W6DT14H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/StellaSora/board/detail/8609956
+DTEND:20270112T025900Z
+DTSTART:20261222T090000Z
+SUMMARY:[스텔라 소라] [픽업] 나즈나(이브)\, 라루(이브)
+UID:stella-off-20261222-나즈나이브@gameschedule
+URL:https://game.naver.com/lounge/StellaSora/board/detail/8609956
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -262,6 +298,24 @@ DTEND:20270126T065900Z
 DTSTART:20270105T100000Z
 SUMMARY:[원신] [예측] 니콜\, 바르카
 UID:manual-b0f92e10@gameschedule
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:토나 종료 2일 전
+TRIGGER:P1W4DT17H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:토나 종료 3시간 전
+TRIGGER:P1W6DT14H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/StellaSora/board/detail/8610003
+DTEND:20270105T025900Z
+DTSTART:20261222T090000Z
+SUMMARY:[스텔라 소라] [픽업] 토나
+UID:stella-off-20261222-토나@gameschedule
+URL:https://game.naver.com/lounge/StellaSora/board/detail/8610003
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -496,6 +550,24 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:스파클 종료 2일 전
+TRIGGER:P1W4DT22H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:스파클 종료 3시간 전
+TRIGGER:P1W6DT19H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/StellaSora/board/detail/8607030
+DTEND:20270119T025900Z
+DTSTART:20270105T040000Z
+SUMMARY:[스텔라 소라] [픽업] 스파클
+UID:stella-off-20270105-스파클@gameschedule
+URL:https://game.naver.com/lounge/StellaSora/board/detail/8607030
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:처갓집양념치킨 콜라보 종료 2일 전
 TRIGGER:P3W6DT23H59M59S
 END:VALARM
@@ -572,6 +644,24 @@ DTSTART:20270202T030000Z
 SUMMARY:[명조: 워더링 웨이브] [예측] 픽업 배너 (Phase 1\, 방송 확정 전)
 UID:wuwa-pred-2027-02-02@gameschedule
 URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:샤통 종료 2일 전
+TRIGGER:P1W4DT10H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:샤통 종료 3시간 전
+TRIGGER:P1W6DT7H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/StellaSora/board/detail/8538026
+DTEND:20261217T195900Z
+DTSTART:20261204T090000Z
+SUMMARY:[스텔라 소라] [픽업] 샤통
+UID:stella-off-20261204-샤통@gameschedule
+URL:https://game.naver.com/lounge/StellaSora/board/detail/8538026
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM

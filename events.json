@@ -800,7 +800,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00"
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1003,7 +1003,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1017,7 +1017,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1034,7 +1034,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1051,7 +1051,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1068,7 +1068,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1758,7 +1758,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00"
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2449,7 +2449,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2866,7 +2866,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00"
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2931,7 +2931,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2962,7 +2962,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2986,7 +2986,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3475,7 +3475,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3498,7 +3498,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3542,7 +3542,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "베릴"
     ],
@@ -3692,7 +3692,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -5003,6 +5003,295 @@
     "new_char": true,
     "image": {
       "yt": "Ixbs-rYUAxE"
+    }
+  },
+  "stella-off-20261222-토나@gameschedule": {
+    "uid": "stella-off-20261222-토나@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 토나",
+    "version_name": null,
+    "chars": [
+      "토나"
+    ],
+    "rerun": true,
+    "start": "2026-12-22T09:00:00+00:00",
+    "end": "2027-01-05T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8610003",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "image": {
+      "yt": "XAz5leUJOdA"
+    }
+  },
+  "stella-off-20261204-카에데@gameschedule": {
+    "uid": "stella-off-20261204-카에데@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 카에데",
+    "version_name": null,
+    "chars": [
+      "카에데"
+    ],
+    "rerun": false,
+    "start": "2026-12-04T09:00:00+00:00",
+    "end": "2026-12-22T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8535401",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "new_char": true,
+    "image": {
+      "yt": "rEriEAjPS0c"
+    }
+  },
+  "stella-off-20261113-스구하@gameschedule": {
+    "uid": "stella-off-20261113-스구하@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 스구하",
+    "version_name": null,
+    "chars": [
+      "스구하"
+    ],
+    "rerun": false,
+    "start": "2026-11-13T09:00:00+00:00",
+    "end": "2026-12-04T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8443496",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20261027-호타루@gameschedule": {
+    "uid": "stella-off-20261027-호타루@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 호타루",
+    "version_name": null,
+    "chars": [
+      "호타루"
+    ],
+    "rerun": true,
+    "start": "2026-10-27T04:00:00+00:00",
+    "end": "2026-11-17T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8368212",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20260929-엘리@gameschedule": {
+    "uid": "stella-off-20260929-엘리@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 엘리",
+    "version_name": null,
+    "chars": [
+      "엘리"
+    ],
+    "rerun": false,
+    "start": "2026-09-29T09:00:00+00:00",
+    "end": "2026-10-20T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8248562",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20270105-스파클@gameschedule": {
+    "uid": "stella-off-20270105-스파클@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 스파클",
+    "version_name": null,
+    "chars": [
+      "스파클"
+    ],
+    "rerun": true,
+    "start": "2027-01-05T04:00:00+00:00",
+    "end": "2027-01-19T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8607030",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "image": {
+      "yt": "hVv_AqtUWqU"
+    }
+  },
+  "stella-off-20261204-샤통@gameschedule": {
+    "uid": "stella-off-20261204-샤통@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 샤통",
+    "version_name": null,
+    "chars": [
+      "샤통"
+    ],
+    "rerun": true,
+    "start": "2026-12-04T09:00:00+00:00",
+    "end": "2026-12-17T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8538026",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "image": {
+      "yt": "NpRH2qJmUi0"
+    }
+  },
+  "stella-off-20261117-레이스@gameschedule": {
+    "uid": "stella-off-20261117-레이스@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 레이스",
+    "version_name": null,
+    "chars": [
+      "레이스"
+    ],
+    "rerun": true,
+    "start": "2026-11-17T04:00:00+00:00",
+    "end": "2026-12-01T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8466368",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20261020-세이나기원@gameschedule": {
+    "uid": "stella-off-20261020-세이나기원@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 세이나(기원)",
+    "version_name": null,
+    "chars": [
+      "세이나(기원)"
+    ],
+    "rerun": false,
+    "start": "2026-10-20T09:00:00+00:00",
+    "end": "2026-11-10T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8340717",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20261006-피렌@gameschedule": {
+    "uid": "stella-off-20261006-피렌@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 피렌",
+    "version_name": null,
+    "chars": [
+      "피렌"
+    ],
+    "rerun": true,
+    "start": "2026-10-06T04:00:00+00:00",
+    "end": "2026-10-27T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8284591",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+  },
+  "stella-off-20261222-나즈나이브@gameschedule": {
+    "uid": "stella-off-20261222-나즈나이브@gameschedule",
+    "game": "스텔라 소라",
+    "type": "banner",
+    "title": "[픽업] 나즈나(이브), 라루(이브)",
+    "version_name": null,
+    "chars": [
+      "나즈나(이브)",
+      "라루(이브)"
+    ],
+    "rerun": false,
+    "start": "2026-12-22T09:00:00+00:00",
+    "end": "2027-01-12T02:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/StellaSora/board/detail/8609956",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "evidence_uids": [
+      "stella-off-20261222-나즈나이브@gameschedule",
+      "stella-off-20261222-라루이브@gameschedule"
+    ],
+    "evidence_urls": [
+      "https://game.naver.com/lounge/StellaSora/board/detail/8609956"
+    ],
+    "new_char": true,
+    "image": {
+      "yt": "QubElwJS__o"
     }
   }
 }
