@@ -21,11 +21,11 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="app.css?v=22">
+<link rel="stylesheet" href="app.css?v=23">
 </head>
 <body>
 
-<nav class="nav over-hero" aria-label="주 메뉴">
+<nav class="nav" aria-label="주 메뉴">
   <a class="brand" href="index.html"><img class="brand-mark" src="favicon.svg" alt="" width="28" height="28">게임 일정</a>
   <div class="nav-links">
     <a href="index.html" aria-current="page">홈</a>
@@ -37,31 +37,27 @@
 </nav>
 
 <main>
-  <section class="aperture" aria-label="대표 픽업">
-    <div class="ap-stick" data-shader>
-      <a class="ap-window" id="ap-window" href="schedule.html" aria-label="대표 픽업 자세히"><div class="media"></div><div class="ap-scrim"></div></a>
-      <h1 class="ap-title"><span class="w1">픽업</span><span class="w2">일정</span></h1>
-      <div class="ap-intro">
-        <div class="hero-stats" id="stats" aria-live="polite">
-          <div class="stat"><b>-</b><span>진행 중</span></div>
-          <div class="stat"><b>-</b><span>이번 주 시작</span></div>
-          <div class="stat"><b>-</b><span>마감 임박</span></div>
-        </div>
-        <div class="hero-cta">
-          <a class="btn btn-main" href="schedule.html">전체 일정 <i class="ph ph-arrow-right"></i></a>
-          <a class="btn btn-ghost" href="#subscribe">캘린더 구독</a>
-        </div>
+  <section class="top" data-shader aria-label="오늘 일정">
+    <div class="wrap top-grid">
+      <a class="lead" id="art" href="schedule.html" target="_blank" rel="noopener">
+        <div class="media"></div><div class="art-scrim"></div>
+        <h1 class="art-title"><span class="w1">픽업</span> <span class="w2">일정</span></h1>
+        <div class="art-cap" id="art-cap"></div>
+      </a>
+      <div class="agenda">
+        <p class="ag-date" id="ag-date"></p>
+        <div id="agenda"></div>
+        <a class="more" id="ag-more" href="schedule.html">전체 일정 <i class="ph ph-arrow-right"></i></a>
       </div>
-      <div class="ap-caption" id="ap-caption"></div>
     </div>
   </section>
 
   <nav class="bubbles" aria-label="게임 바로가기"><div class="wrap bubble-row" id="bubbles"></div></nav>
 
-  <section class="block" id="stack-sec">
+  <section class="block" id="fresh-sec">
     <div class="wrap">
       <div class="block-head"><h2>신규 픽업</h2></div>
-      <div class="stack" id="stack"></div>
+      <div class="fan" id="fresh"></div>
     </div>
   </section>
 
@@ -125,8 +121,8 @@
   </div>
 </footer>
 
-<script src="app.js?v=22"></script>
-<script src="fx.js?v=22" defer></script>
+<script src="app.js?v=23"></script>
+<script src="fx.js?v=23" defer></script>
 <script>
 (async () => {
   const A = App, D = await A.load();
@@ -142,38 +138,41 @@
   const wide = e => e.image && ((e.image.yt && !e.image.short) || e.image.wide);
   const latest = list => list.slice().sort((a, b) => b.s - a.s)[0];
   const fresh = live.filter(e => e.new_char);
-  const hero = latest(fresh.filter(wide)) || latest(fresh) || latest(live.filter(wide)) || live[0] || next[0];
+  // 별표한 게임에 신규가 있으면 그중에서 고른다.
+  const pool = fresh.some(A.pinned) ? fresh.filter(A.pinned) : fresh;
+  const hero = latest(pool.filter(wide)) || latest(pool) || latest(live.filter(wide)) || live[0] || next[0];
   if (hero) {
-    const win = document.getElementById("ap-window");
-    win.href = A.link(hero);
-    win.target = "_blank"; win.rel = "noopener";
-    win.querySelector(".media").innerHTML = A.media(hero, { wide: true });
-    const t = A.timing(hero);
-    const cap = document.getElementById("ap-caption");
-    cap.setAttribute("style", A.gvar(hero.game));
-    cap.innerHTML = `${A.chip(hero.game)}
+    const art = document.getElementById("art"), t = A.timing(hero);
+    art.href = A.link(hero);
+    art.setAttribute("style", A.gvar(hero.game));
+    art.querySelector(".media").innerHTML = A.media(hero, { wide: true }).replaceAll('loading="lazy"', 'fetchpriority="high"');
+    document.getElementById("art-cap").innerHTML = `${A.chip(hero.game)}
       <div class="card-title">${A.esc(A.title(hero))}</div>
-      <div class="sub"><span>${A.esc(hero.version_name || t.sub)}</span>
-        <span class="dd${t.hot ? " hot" : ""}">${A.esc(t.text)}</span></div>
-      <a class="btn btn-main btn-sm" href="${A.esc(A.link(hero))}" target="_blank" rel="noopener">자세히 <i class="ph ph-arrow-up-right"></i></a>`;
+      <div class="sub"><span>${A.esc(hero.version_name || t.sub)}</span><span class="dd${t.hot ? " hot" : ""}">${A.esc(t.text)}</span></div>`;
+    A.openArt(art);
   }
 
-  const weekEnd = A.dayIndex(now) + 7;
-  const stats = [live.length, next.filter(e => A.dayIndex(e.s) < weekEnd).length,
-                 live.filter(e => e.e - now < 3 * 86400000).length];
-  document.querySelectorAll("#stats .stat b").forEach((b, i) => b.textContent = stats[i]);
+  const today = A.parts(now), ag = A.agenda();
+  const dow = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", weekday: "long" }).format(now);
+  document.getElementById("ag-date").innerHTML = `${today.month}월 ${today.day}일 <span>${dow}</span>`;
+  document.getElementById("agenda").innerHTML = ag.html || `<p class="ag-none">예정된 일정이 없습니다.</p>`;
+  if (ag.more) document.getElementById("ag-more").firstChild.textContent = `${ag.more}건 더 보기 `;
 
-  // 신규 픽업: 진행 중인 신규 캐릭터 배너를 최근 열린 순으로 쌓는다. 둘 미만이면 쌓을 게 없다.
-  const stackItems = live.filter(e => e !== hero && e.new_char).sort((a, b) => A.mineFirst(a, b) || b.s - a.s).slice(0, 4);
-  const stackEl = document.getElementById("stack");
-  if (stackItems.length >= 2) {
-    stackEl.innerHTML = stackItems.map((e, i) => {
-      const next = i + 1 < stackItems.length ? `--next: --s${i + 2};` : "";
-      return `<div class="stack-item" style="--n:${i}; view-timeline-name: --s${i + 1}; ${next}">${A.feature(e)}</div>`;
-    }).join("");
+  // 신규 픽업: 대표 그림에 나온 것을 뺀 진행 중 신규. 한 줄에 세우고, 올린 것이 펼쳐진다.
+  // 예전에는 한 장씩 겹쳐 쌓아 네 화면을 차지했다.
+  const freshItems = live.filter(e => e !== hero && e.new_char).sort((a, b) => A.mineFirst(a, b) || b.s - a.s).slice(0, 5);
+  const fan = document.getElementById("fresh");
+  if (freshItems.length >= 2) {
+    fan.innerHTML = freshItems.map(A.feature).join("");
+    fan.firstElementChild.classList.add("open");
+    const open = ev => {
+      const c = ev.target.closest(".card"); if (!c || c.classList.contains("open")) return;
+      fan.querySelector(".open").classList.remove("open"); c.classList.add("open");
+    };
+    fan.addEventListener("pointerover", open); fan.addEventListener("focusin", open);
   } else {
-    document.getElementById("stack-sec").hidden = true;
-    stackItems.length = 0;
+    document.getElementById("fresh-sec").hidden = true;
+    freshItems.length = 0;
   }
 
   // 게임 버블: 게임마다 진행 중 픽업 수를 배지로. 별표를 바꾸면 순서가 바뀐다.
@@ -187,7 +186,7 @@
   bubbles();
   document.addEventListener("pins", bubbles);
 
-  const rail = live.filter(e => e !== hero && !stackItems.includes(e)).sort(A.mineFirst);
+  const rail = live.filter(e => e !== hero && !freshItems.includes(e)).sort(A.mineFirst);
   document.getElementById("live-count").textContent = live.length ? `${live.length}개` : "";
   document.getElementById("live").innerHTML = rail.map((e, i) => A.card(e, { i })).join("")
     || `<div class="empty">진행 중인 다른 픽업이 없습니다.</div>`;
@@ -216,7 +215,6 @@
   if (!offline.length) document.getElementById("offline-sec").hidden = true;
   A.bindTickets();
   A.bindHolo();
-  A.apertureFallback();
 
   document.getElementById("game-list").innerHTML =
     D.order.filter(g => g !== A.MISC && A.meta(g)).map((g, i) => A.gameTile(g, i)).join("");
@@ -231,7 +229,7 @@
   A.reveal();
 
   // 다른 페이지에서 index.html#games 처럼 들어오면, 브라우저는 내용이 채워지기 전에 위치를 잡아
-  // 엉뚱한 곳에 멈춘다. 다 그린 뒤 그 칸으로 다시 옮긴다. (대표 창은 지나쳤으니 바로 열린 상태로 접힌다)
+  // 엉뚱한 곳에 멈춘다. 다 그린 뒤 그 칸으로 다시 옮긴다.
   const goHash = () => {
     let t = null;
     try { t = location.hash && document.querySelector(decodeURIComponent(location.hash)); } catch (e) {}

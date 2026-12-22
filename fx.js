@@ -3,7 +3,7 @@
    (도메인 워핑 fbm 노이즈 + 그레인). 의존성 없음.
    - 화면 밖이거나 탭이 숨겨지면 멈춘다 (배터리·발열).
    - 움직임 줄이기 설정이면 한 장면만 그리고 멈춘다.
-   - WebGL 이 없으면 아무것도 안 한다. CSS 빛 번짐(.hero::before)이 그대로 남는다. */
+   - WebGL 이 없으면 아무것도 안 한다. 바탕색만 보인다. */
 (() => {
   "use strict";
   const host = document.querySelector("[data-shader]");

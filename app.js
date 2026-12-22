@@ -354,47 +354,58 @@
     }, { passive: true });
   }
 
-  // 대표 창 진행도 --p. 내릴 때만 커지고 올려도 줄지 않는다 (다시 닫힐 이유가 없다).
-  // 다 열리면 .opened 로 남은 스크롤 길이를 접고, 줄어든 만큼 스크롤 위치를 당겨 화면이 튀지 않게 한다.
-  // 프레임마다 한 번만 계산한다.
-  function apertureFallback() {
-    const sec = document.querySelector(".aperture"), stick = sec && sec.querySelector(".ap-stick");
-    if (!stick) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let max = 0, queued = false, done = false;
-    const finish = () => {
-      done = true;
-      const before = sec.offsetHeight;
-      sec.classList.add("opened");
-      const shrink = before - sec.offsetHeight;
-      if (shrink > 0 && scrollY > 0) window.scrollTo({ top: Math.max(0, scrollY - shrink), behavior: "instant" });
-      removeEventListener("scroll", onScroll);
-      removeEventListener("resize", update);
-    };
-    const update = () => {
-      queued = false;
-      if (done) return;
-      const r = sec.getBoundingClientRect();
-      const span = r.height - innerHeight;
-      const p = span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 1;
-      if (p <= max) return;
-      max = p;
-      stick.style.setProperty("--p", max.toFixed(4));
-      if (max >= 1) finish();
-    };
-    const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
-    // 같은 페이지 안 바로가기(#games 등): 부드럽게 내려가는 도중에 창이 접히면 이동이 중간에 끊긴다.
-    // 누르는 순간 먼저 열어 접어 두고, 바뀐 배치에서 이동하게 한다.
-    document.addEventListener("click", ev => {
-      const a = ev.target.closest && ev.target.closest('a[href*="#"]');
-      if (done || !a || a.pathname !== location.pathname || !a.hash) return;
-      stick.style.setProperty("--p", "1");
-      finish();
-    }, true);
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", update);
-    // 다른 페이지에서 #칸 으로 들어왔으면 대표 창은 이미 지나친 것. 열린 채로 시작한다.
-    if (location.hash) { stick.style.setProperty("--p", "1"); finish(); } else update();
+  // 대표 그림 여는 연출. 접속(탭)마다 한 번, 그림이 온 뒤에 시작한다.
+  // 예전에는 스크롤로 열어서 일정이 첫 화면에 없었다. 이제 일정은 처음부터 옆에 있다.
+  function openArt(el) {
+    let seen = false;
+    try { seen = sessionStorage.getItem("gsched-open") === "1"; sessionStorage.setItem("gsched-open", "1"); } catch (e) {}
+    if (seen || location.hash || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const img = el.querySelector(".media img:last-of-type");
+    const go = () => { el.classList.remove("closed"); el.classList.add("opening"); };
+    el.classList.add("closed");
+    if (!img || img.complete) { requestAnimationFrame(go); return; }
+    const t = setTimeout(go, 1500);          // 그림이 늦어도 창은 연다
+    img.addEventListener("load", () => { clearTimeout(t); go(); }, { once: true });
+  }
+
+  // ---------- 오늘·내일 목록 ----------
+  // 마감·시작·방송을 시각 순으로 늘어놓는다. 같은 게임이 같은 시각에 여럿이면 한 줄로 묶는다
+  // (스타레일은 배너 둘이 한꺼번에 바뀐다).
+  function moments(now = D.now) {
+    const out = [];
+    for (const e of D.events) {
+      if (e.type === "launch") { if ((e.date_precision || "day") === "day" && dayIndex(e.s) >= dayIndex(now)) out.push({ at: e.s, verb: "출시", e }); continue; }
+      if (e.s > now) out.push({ at: e.s, verb: e.type === "broadcast" ? "방송" : "시작", e });
+      else if (e.type !== "broadcast" && e.e && e.e > now) out.push({ at: e.e, verb: "마감", e });
+    }
+    const by = new Map();
+    for (const m of out) {
+      const k = [m.at.getTime(), m.verb, m.e.game].join("|");
+      if (by.has(k)) by.get(k).list.push(m.e); else by.set(k, { at: m.at, verb: m.verb, game: m.e.game, list: [m.e] });
+    }
+    return [...by.values()].sort((a, b) => a.at - b.at || (pins.has(b.game) - pins.has(a.game)));
+  }
+
+  // 사흘 치를 보여주되, 한가한 때에도 넷은 채우고 바쁜 때에도 max 줄을 넘지 않는다.
+  function agenda(max = 7) {
+    const all = moments(), today = dayIndex(D.now);
+    const near = all.filter(m => dayIndex(m.at) - today < 3);
+    const list = (near.length >= 4 ? near : all.slice(0, 4)).slice(0, max);
+    const days = new Map();
+    for (const m of list) { const d = dayIndex(m.at); if (!days.has(d)) days.set(d, []); days.get(d).push(m); }
+    const html = [...days].map(([d, ms]) => {
+      const p = parts(ms[0].at), date = `${p.month}.${p.day} (${p.weekday})`;
+      const name = d === today ? "오늘" : d === today + 1 ? "내일" : date;
+      return `<section class="ag-day"><h2>${name}${name === date ? "" : `<small>${date}</small>`}</h2><ul>${ms.map(m => {
+        const t = parts(m.at), g = meta(m.game), hm = `${t.hour}:${t.minute}`;
+        const hot = m.verb === "마감" && d - today <= 1, pred = m.list.every(e => e.predicted);
+        const av = g && g.avatar ? `<img src="${esc(small(g.avatar))}" alt="">` : `<i class="ph ph-calendar-blank" aria-hidden="true"></i>`;
+        return `<li><a href="${esc(link(m.list[0]))}" target="_blank" rel="noopener" style="${gvar(m.game)}">
+          <time datetime="${m.at.toISOString()}">${hm === "00:00" ? "" : hm}</time>${av}
+          <span class="w"><b>${esc(m.list.map(title).join(" / "))}</b><small>${esc(short(m.game))}${pred ? " · 예측" : ""}</small></span>
+          <span class="v${hot ? " hot" : ""}">${m.verb}</span></a></li>`; }).join("")}</ul></section>`;
+    }).join("");
+    return { html, shown: list.length, more: Math.max(0, near.length - list.length) };
   }
 
   // ---------- 공용 ----------
@@ -425,6 +436,6 @@
     navScroll();
   }
 
-  window.App = { D, load, gvar, gcolor, ticket, bindTickets, bindHolo, apertureFallback, media, HOLO, timing, isLive, isUpcoming, card, feature, row, launchCard, gameTile,
+  window.App = { D, load, gvar, gcolor, ticket, bindTickets, bindHolo, openArt, moments, agenda, media, HOLO, timing, isLive, isUpcoming, card, feature, row, launchCard, gameTile,
     pins, pinned, mineFirst, pinButton, link, small, title, gamesOf, short, meta, chip, esc, reveal, footer, dateLabel, shortDate, dayIndex, parts, store, MISC };
 })();
