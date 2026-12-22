@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:명조: 워더링 웨이브 일정
+NAME:명조: 워더링 웨이브 일정
+X-WR-CALDESC:명조: 워더링 웨이브 픽업/방송/행사 (일부 추정 포함)
+DESCRIPTION:명조: 워더링 웨이브 픽업/방송/행사 (일부 추정 포함)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+DTEND:20270316T030000Z
+DTSTART:20270223T030000Z
+SUMMARY:[명조: 워더링 웨이브] [예측] 픽업 배너 (Phase 2\, 방송 확정 전)
+UID:wuwa-pred-2027-02-23@gameschedule
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://www.ticketlink.co.kr/product/67659
+DTEND:20261223T123000Z
+DTSTART:20261223T110000Z
+SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 2차(루시엘) 티켓 예매
+UID:manual-2d3a2360@gameschedule
+URL:https://www.ticketlink.co.kr/product/67659
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://www.ticketlink.co.kr/product/67659
+DTEND:20261217T123000Z
+DTSTART:20261217T110000Z
+SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 1차(안나) 티켓 예매
+UID:manual-36c9ce09@gameschedule
+URL:https://www.ticketlink.co.kr/product/67659
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:루시\, 레베카 종료 2일 전
+TRIGGER:P5W4DT59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:루시\, 레베카 종료 3시간 전
+TRIGGER:P5W5DT21H59M
+END:VALARM
+DTEND:20270201T035900Z
+DTSTART:20261222T030000Z
+SUMMARY:[명조: 워더링 웨이브] [픽업] 루시\, 레베카
+UID:manual-ab861823@gameschedule
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:띵조 아지트 in 강남 종료 2일 전
+TRIGGER:P2W1DT11H30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:띵조 아지트 in 강남 종료 3시간 전
+TRIGGER:P2W3DT8H30M
+END:VALARM
+DESCRIPTION:https://x.com/WW_KR_Official/status/2131715688884510940
+DTEND:20270110T123000Z
+DTSTART:20261224T010000Z
+SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 in 강남
+UID:manual-33ade419@gameschedule
+URL:https://x.com/WW_KR_Official/status/2131715688884510940
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+DTEND:20270202T030000Z
+DTSTART:20270114T020000Z
+SUMMARY:[명조: 워더링 웨이브] [예측] 루시엘
+UID:wuwa-pred-2027-01-14@gameschedule
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안나 종료 2일 전
+TRIGGER:P2W6DT22H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안나 종료 3시간 전
+TRIGGER:P3W1DT19H59M
+END:VALARM
+DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+DTEND:20270114T015900Z
+DTSTART:20261222T030000Z
+SUMMARY:[명조: 워더링 웨이브] [픽업] 안나
+UID:wuwa-pred-2026-12-22@gameschedule
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+DTEND:20270223T030000Z
+DTSTART:20270202T030000Z
+SUMMARY:[명조: 워더링 웨이브] [예측] 픽업 배너 (Phase 1\, 방송 확정 전)
+UID:wuwa-pred-2027-02-02@gameschedule
+URL:https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
+END:VEVENT
+END:VCALENDAR

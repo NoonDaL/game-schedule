@@ -435,12 +435,40 @@
     els.forEach(el => io.observe(el));
   }
 
-  function footer() {
+  // 캘린더 구독: 전체 또는 게임 하나를 고른다. 구독한 캘린더는 일정이 바뀌면 함께 바뀐다.
+  // 정적 사이트라 '고른 게임 여럿을 한 캘린더로' 는 못 한다. 게임마다 따로 구독한다.
+  function subscribe(first) {
+    const el = document.querySelector("#subscribe .ics");
+    if (!el || !Object.keys(D.games).length) return;      // 데이터를 못 읽으면 html 에 적힌 전체 주소가 남는다
+    const list = [["", "전체"]].concat(D.order.filter(meta).map(g => [meta(g).key, short(g)]));
+    let key = first && meta(first) ? meta(first).key : "";
+    const draw = () => {
+      const url = new URL(key ? `ics/${key}.ics` : "schedule.ics", location.href.split("#")[0]).href;
+      const cal = url.replace(/^https?:/, "webcal:");
+      el.innerHTML = `<h2>캘린더 구독</h2>
+        <p>일정이 바뀌면 캘린더에도 반영됩니다. 여러 게임을 보려면 게임마다 구독해 주세요.</p>
+        <div class="pick" role="group" aria-label="구독할 게임">${list.map(([k, n]) => `<button type="button" data-cal="${esc(k)}" aria-pressed="${k === key}">${esc(n)}</button>`).join("")}</div>
+        <div class="sub-act"><a class="btn btn-main btn-sm" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(cal)}" target="_blank" rel="noopener">구글 캘린더</a>
+          <a class="btn btn-ghost btn-sm" href="${esc(cal)}">애플·아웃룩</a>
+          <button class="btn btn-ghost btn-sm" id="copy-ics" type="button" data-url="${esc(url)}">주소 복사</button></div>
+        <code>${esc(url.replace(/^https?:\/\//, ""))}</code>`;
+    };
+    draw();
+    el.addEventListener("click", ev => {
+      const b = ev.target.closest("[data-cal]");
+      if (b) { key = b.dataset.cal; draw(); el.querySelector(`[data-cal="${key}"]`).focus({ preventScroll: true }); }
+    });
+  }
+
+  function footer(game) {
+    subscribe(game);
     const el = document.getElementById("updated");
     if (el && D.status && D.status.checked_at) el.textContent = `${dateLabel(new Date(D.status.checked_at))} 갱신`;
-    const btn = document.getElementById("copy-ics");
-    if (btn) btn.addEventListener("click", async () => {
-      const url = new URL("schedule.ics", location.href).href;
+    const box = document.getElementById("subscribe");
+    if (box) box.addEventListener("click", async ev => {
+      const btn = ev.target.closest("#copy-ics");
+      if (!btn) return;
+      const url = btn.dataset.url || new URL("schedule.ics", location.href).href;
       try { await navigator.clipboard.writeText(url); btn.textContent = "복사했습니다"; } catch (e) { prompt("캘린더 주소", url); }
     });
   }

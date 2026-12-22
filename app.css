@@ -380,10 +380,15 @@ footer.site {
   border-top: 1px solid var(--line);
   color: var(--ink-3); font-size: 14px;
 }
-.foot { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
-.foot .ics { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.foot { display: flex; justify-content: space-between; gap: 32px 24px; flex-wrap: wrap; align-items: end; }
+.foot .ics { display: grid; gap: 14px; justify-items: start; min-width: 0; max-width: 760px; }
+.foot .ics h2 { font-size: 24px; font-weight: 760; letter-spacing: -.03em; color: var(--ink); }
+.foot .ics p { color: var(--ink-2); font-size: 14.5px; margin-top: -8px; }
+.sub-act { display: flex; flex-wrap: wrap; gap: 8px; }
+.sub-act .btn { color: var(--ink); }
+.sub-act .btn-main { color: var(--bg); }
 .foot code { font-family: var(--mono); font-size: 12.5px; padding: 8px 12px; border-radius: var(--r-pill); background: var(--surface); border: 1px solid var(--line); color: var(--ink-2); }
-.foot a:hover { color: var(--ink); }
+.foot a:not(.btn):hover { color: var(--ink); }
 
 /* ---------- 등장 모션: 섹션이 들어올 때 한 번. 정보 위계를 위해 위에서부터 차례로. ---------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -782,9 +787,9 @@ button.launch { text-align: left; width: 100%; }
 .sheet-next b { font-size: 16px; letter-spacing: -.02em; }
 .sheet-next span { font-size: 14px; color: var(--ink-2); }
 .sheet-next:hover b { text-decoration: underline; text-underline-offset: 4px; }
-.sheet-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
-.sheet-tabs button { min-height: 36px; padding: 6px 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
-.sheet-tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: transparent; }
+.sheet-tabs, .pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.sheet-tabs button, .pick button { min-height: 36px; padding: 6px 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
+.sheet-tabs button[aria-pressed="true"], .pick button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: transparent; }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sheet-in { --g-ink: color-mix(in srgb, var(--g) 48%, #000); } }
 @media (max-width: 700px) {
   .sheet { width: 100vw; height: auto; max-height: 90dvh; margin: auto 0 0; border-radius: 22px 22px 0 0; }

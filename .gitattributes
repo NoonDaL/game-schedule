@@ -11,6 +11,7 @@ status.json merge=keepours
 # 커밋/체크아웃 과정에서 LF 로 바뀌거나 \r\r\n 이 되어 규격을 벗어난다.
 # -text = 줄바꿈을 건드리지 말고 바이트 그대로 두라는 뜻.
 schedule.ics -text
+ics/*.ics -text
 
 # events.json 은 여기 넣지 않는다.
 # 한쪽에만 있는 상태(수동 확정 배너 등)가 들어있어서, 통째로 한쪽을 버리면
