@@ -800,7 +800,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00"
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1003,7 +1003,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1017,7 +1017,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1034,7 +1034,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1051,7 +1051,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1068,7 +1068,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1758,7 +1758,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00"
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2449,7 +2449,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2472,13 +2472,13 @@
     "uid": "endfield-hint-90b2uemZI2k@gameschedule",
     "game": "명일방주: 엔드필드",
     "type": "hint",
-    "title": "케르​",
+    "title": "케르",
     "start": "2026-11-22T10:00:19Z",
     "end": null,
     "url": "https://www.youtube.com/watch?v=90b2uemZI2k",
     "url_kind": "쇼케이스",
     "source": "youtube",
-    "updated_at": "2026-11-22T19:24:27.737344+00:00"
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
   },
   "endfield-hint-zC1T7jlhPpQ@gameschedule": {
     "uid": "endfield-hint-zC1T7jlhPpQ@gameschedule",
@@ -2866,7 +2866,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00"
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2931,7 +2931,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2962,7 +2962,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2986,7 +2986,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3475,7 +3475,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3498,7 +3498,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3542,7 +3542,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "베릴"
     ],
@@ -3692,7 +3692,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3815,6 +3815,301 @@
     "new_char": true,
     "image": {
       "yt": "w9uXd-Ih3tg"
+    }
+  },
+  "nikke-hint-CVidzzXcVbk@gameschedule": {
+    "uid": "nikke-hint-CVidzzXcVbk@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "벨로타 : 펌킨 위치",
+    "start": "2026-10-03T03:30:26Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=CVidzzXcVbk",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-oONfvqA0Xtk@gameschedule": {
+    "uid": "nikke-hint-oONfvqA0Xtk@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "키리 : 블라인드 루돌프",
+    "start": "2026-11-29T09:00:35Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=oONfvqA0Xtk",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-Lhm5kDWfs4w@gameschedule": {
+    "uid": "nikke-hint-Lhm5kDWfs4w@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "스카이",
+    "start": "2026-11-15T02:00:10Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=Lhm5kDWfs4w",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-jjNHCrHEf0E@gameschedule": {
+    "uid": "nikke-hint-jjNHCrHEf0E@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "홍련 : 신살",
+    "start": "2026-10-26T07:40:41Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=jjNHCrHEf0E",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-JTbaXUc1Hws@gameschedule": {
+    "uid": "nikke-hint-JTbaXUc1Hws@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "마리안 : 퀸",
+    "start": "2026-10-25T02:00:21Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=JTbaXUc1Hws",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-Ansipbb7iS8@gameschedule": {
+    "uid": "nikke-hint-Ansipbb7iS8@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "브래디 : 산타 슈톨렌",
+    "start": "2026-11-29T02:00:22Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=Ansipbb7iS8",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-60xMNkuO0Yw@gameschedule": {
+    "uid": "nikke-hint-60xMNkuO0Yw@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "라푼젤 : 생츄어리",
+    "start": "2026-10-25T03:30:31Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=60xMNkuO0Yw",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-49QtFJIWmFE@gameschedule": {
+    "uid": "nikke-hint-49QtFJIWmFE@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "길티 : 마이티 바니",
+    "start": "2026-09-13T02:00:32Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=49QtFJIWmFE",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-hint-V5Rg3qn5Tyg@gameschedule": {
+    "uid": "nikke-hint-V5Rg3qn5Tyg@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "hint",
+    "title": "신 : 스위프트 바니",
+    "start": "2026-09-13T09:00:32Z",
+    "end": null,
+    "url": "https://www.youtube.com/watch?v=V5Rg3qn5Tyg",
+    "url_kind": "쇼케이스",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-pAbIma0Xr-Y@gameschedule": {
+    "uid": "nikke-pAbIma0Xr-Y@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "broadcast",
+    "title": "새해 기념 특별 방송 | 승리의 여신 : 니케",
+    "start": "2026-12-27T09:30:00Z",
+    "url": "https://www.youtube.com/watch?v=pAbIma0Xr-Y",
+    "source": "youtube",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
+    "image": {
+      "yt": "pAbIma0Xr-Y"
+    }
+  },
+  "nikke-off-20261029-마리안퀸@gameschedule": {
+    "uid": "nikke-off-20261029-마리안퀸@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 마리안 : 퀸, 그레이브, 나유타, 신데렐라",
+    "version_name": null,
+    "chars": [
+      "마리안 : 퀸",
+      "그레이브",
+      "나유타",
+      "신데렐라"
+    ],
+    "rerun": false,
+    "start": "2026-10-28T22:00:00+00:00",
+    "end": "2026-11-18T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8369216",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
+    "evidence_uids": [
+      "nikke-off-20261029-그레이브@gameschedule",
+      "nikke-off-20261029-나유타@gameschedule",
+      "nikke-off-20261029-마리안퀸@gameschedule",
+      "nikke-off-20261029-신데렐라@gameschedule"
+    ],
+    "evidence_urls": [
+      "https://game.naver.com/lounge/nikke/board/detail/8369216"
+    ]
+  },
+  "nikke-off-20261105-홍련신살@gameschedule": {
+    "uid": "nikke-off-20261105-홍련신살@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 홍련 : 신살",
+    "version_name": null,
+    "chars": [
+      "홍련 : 신살"
+    ],
+    "rerun": false,
+    "start": "2026-11-04T20:00:00+00:00",
+    "end": "2026-11-25T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8369216",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-off-20261119-스카이@gameschedule": {
+    "uid": "nikke-off-20261119-스카이@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 스카이",
+    "version_name": null,
+    "chars": [
+      "스카이"
+    ],
+    "rerun": false,
+    "start": "2026-11-19T06:00:00+00:00",
+    "end": "2026-12-02T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8471158",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-off-20261008-벨로타펌킨위치@gameschedule": {
+    "uid": "nikke-off-20261008-벨로타펌킨위치@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 벨로타 : 펌킨 위치",
+    "version_name": null,
+    "chars": [
+      "벨로타 : 펌킨 위치"
+    ],
+    "rerun": false,
+    "start": "2026-10-08T06:00:00+00:00",
+    "end": "2026-10-28T14:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8289927",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00"
+  },
+  "nikke-off-20261203-브래디산타슈톨렌@gameschedule": {
+    "uid": "nikke-off-20261203-브래디산타슈톨렌@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 브래디 : 산타 슈톨렌, 디젤 : 윈터 스위츠, 브리드 : 사일런트 트랙",
+    "version_name": null,
+    "chars": [
+      "브래디 : 산타 슈톨렌",
+      "디젤 : 윈터 스위츠",
+      "브리드 : 사일런트 트랙"
+    ],
+    "rerun": false,
+    "start": "2026-12-03T09:00:00+00:00",
+    "end": "2026-12-23T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8527225",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
+    "evidence_uids": [
+      "nikke-off-20261203-디젤윈터스위츠@gameschedule",
+      "nikke-off-20261203-브래디산타슈톨렌@gameschedule",
+      "nikke-off-20261203-브리드사일런트트랙@gameschedule"
+    ],
+    "evidence_urls": [
+      "https://game.naver.com/lounge/nikke/board/detail/8527225"
+    ],
+    "new_char": true,
+    "image": {
+      "yt": "wQQ5kS5sJik"
+    }
+  },
+  "nikke-off-20261210-키리블라인드루돌프@gameschedule": {
+    "uid": "nikke-off-20261210-키리블라인드루돌프@gameschedule",
+    "game": "승리의 여신: 니케",
+    "type": "banner",
+    "title": "[픽업] 키리 : 블라인드 루돌프",
+    "version_name": null,
+    "chars": [
+      "키리 : 블라인드 루돌프"
+    ],
+    "rerun": false,
+    "start": "2026-12-09T20:00:00+00:00",
+    "end": "2026-12-31T14:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://game.naver.com/lounge/nikke/board/detail/8527225",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:53:10.875163+00:00",
+    "new_char": true,
+    "image": {
+      "yt": "5TNvcxf6k4w"
     }
   }
 }

@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:승리의 여신: 니케 일정
+NAME:승리의 여신: 니케 일정
+X-WR-CALDESC:승리의 여신: 니케 픽업/방송/행사 (일부 추정 포함)
+DESCRIPTION:승리의 여신: 니케 픽업/방송/행사 (일부 추정 포함)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:승리의 여신: 니케 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/watch?v=pAbIma0Xr-Y
+DTEND:20261227T110000Z
+DTSTART:20261227T093000Z
+SUMMARY:[승리의 여신: 니케] 새해 기념 특별 방송 | 승리의 여신 : 니케
+UID:nikke-pAbIma0Xr-Y@gameschedule
+URL:https://www.youtube.com/watch?v=pAbIma0Xr-Y
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙 종료 2일 전
+TRIGGER:P2W4DT10H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙 종료 3시간 전
+TRIGGER:P2W6DT7H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/nikke/board/detail/8527225
+DTEND:20261223T195900Z
+DTSTART:20261203T090000Z
+SUMMARY:[승리의 여신: 니케] [픽업] 브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙
+UID:nikke-off-20261203-브래디산타슈톨렌@gameschedule
+URL:https://game.naver.com/lounge/nikke/board/detail/8527225
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:키리 : 블라인드 루돌프 종료 2일 전
+TRIGGER:P2W5DT18H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:키리 : 블라인드 루돌프 종료 3시간 전
+TRIGGER:P3WT15H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/nikke/board/detail/8527225
+DTEND:20261231T145900Z
+DTSTART:20261209T200000Z
+SUMMARY:[승리의 여신: 니케] [픽업] 키리 : 블라인드 루돌프
+UID:nikke-off-20261210-키리블라인드루돌프@gameschedule
+URL:https://game.naver.com/lounge/nikke/board/detail/8527225
+END:VEVENT
+END:VCALENDAR
