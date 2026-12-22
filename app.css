@@ -503,7 +503,7 @@ footer.site {
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) .card, :root:not([data-theme="dark"]) .game-tile,
   :root:not([data-theme="dark"]) .launch, :root:not([data-theme="dark"]) .row {
-    --g-ink: color-mix(in srgb, var(--g) 48%, #000);
+    --g-ink: color-mix(in srgb, var(--g) 45%, #000);
   }
 }
 .launch { --g-ink: var(--g); }
@@ -747,7 +747,7 @@ footer.site {
 .tl-closing a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .tl-closing em { font-style: normal; font-weight: 700; color: var(--g-ink, var(--g, var(--ink-2))); }
 .tl-closing li { --g-ink: var(--g); }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .tl-closing li { --g-ink: color-mix(in srgb, var(--g) 48%, #000); } }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .tl-closing li { --g-ink: color-mix(in srgb, var(--g) 45%, #000); } }
 .tl-closing b { color: var(--accent-text); font-weight: 700; margin-left: 2px; }
 .filters.flat { position: static; }
 .tile { position: relative; }
@@ -790,7 +790,7 @@ button.launch { text-align: left; width: 100%; }
 .sheet-tabs, .pick { display: flex; flex-wrap: wrap; gap: 6px; }
 .sheet-tabs button, .pick button { min-height: 36px; padding: 6px 14px; border-radius: var(--r-pill); border: 1px solid var(--line-2); font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
 .sheet-tabs button[aria-pressed="true"], .pick button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: transparent; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sheet-in { --g-ink: color-mix(in srgb, var(--g) 48%, #000); } }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sheet-in { --g-ink: color-mix(in srgb, var(--g) 45%, #000); } }
 @media (max-width: 700px) {
   .sheet { width: 100vw; height: auto; max-height: 90dvh; margin: auto 0 0; border-radius: 22px 22px 0 0; }
   .sheet-body { padding: 20px 20px 32px; }

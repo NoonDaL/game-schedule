@@ -800,7 +800,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1003,7 +1003,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1017,7 +1017,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1034,7 +1034,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1051,7 +1051,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1068,7 +1068,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1370,7 +1370,8 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5572",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-09-30T05:13:57.500208+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "open": "2026-09-30T03:00:00+00:00"
   },
   "wuwa-hint-7dxIizEBZaQ@gameschedule": {
     "uid": "wuwa-hint-7dxIizEBZaQ@gameschedule",
@@ -1757,7 +1758,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2241,7 +2242,8 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/5784",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-11-12T13:45:31.830401+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "open": "2026-11-12T03:00:00+00:00"
   },
   "hsr-hint-Klb3jMm4pvo@gameschedule": {
     "uid": "hsr-hint-Klb3jMm4pvo@gameschedule",
@@ -2447,7 +2449,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2464,51 +2466,6 @@
     "new_char": true,
     "image": {
       "yt": "GRsT64gha6s"
-    }
-  },
-  "manual-46fffe0d@gameschedule": {
-    "uid": "manual-46fffe0d@gameschedule",
-    "game": "아주르 프로밀리아",
-    "type": "banner",
-    "title": "[픽업] 도산소옥",
-    "start": "2026-11-25T15:00:00+00:00",
-    "end": "2026-12-16T19:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-11-21T13:00:35.228985+00:00",
-    "chars": [
-      "도산소옥"
-    ],
-    "note": "첫 픽업 「꽃의 언약」. 11월 26일 오픈 후 ~ 12월 17일 4:59. 정식 출시 프리뷰 방송(11-20) 화면 기준. 오픈 시각은 미공개라 날짜만.",
-    "confirmed": true,
-    "new_char": true,
-    "image": {
-      "yt": "7s3xlYqrBC0"
-    }
-  },
-  "manual-b5f3f555@gameschedule": {
-    "uid": "manual-b5f3f555@gameschedule",
-    "game": "아주르 프로밀리아",
-    "type": "banner",
-    "title": "[픽업] 미나모토 치요",
-    "start": "2026-12-16T20:00:00+00:00",
-    "end": "2027-01-04T19:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-22T13:34:04.189226+00:00",
-    "chars": [
-      "미나모토 치요"
-    ],
-    "note": "두 번째 픽업 「월하가인」. 12월 17일 업데이트 후 ~ 2027년 1월 5일 4:59. 시작은 앞 배너 종료(04:59) 직후로 잡았다 — 실제는 점검 후. 프리뷰 방송(11-20) 화면 기준.",
-    "detail": "두 번째 픽업 「월하가인」입니다. 12월 17일 업데이트가 끝난 뒤 시작합니다.",
-    "basis": "공식 프리뷰 방송 (11.20)",
-    "guess": [
-      "start"
-    ],
-    "confirmed": true,
-    "new_char": true,
-    "image": {
-      "yt": "ILQRvNYb5E4"
     }
   },
   "endfield-hint-90b2uemZI2k@gameschedule": {
@@ -2909,7 +2866,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2974,7 +2931,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -3005,7 +2962,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -3029,7 +2986,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3332,57 +3289,6 @@
       "yt": "oALeDyL9OuA"
     }
   },
-  "manual-17f4241f@gameschedule": {
-    "uid": "manual-17f4241f@gameschedule",
-    "game": "실버 팰리스",
-    "type": "banner",
-    "title": "[픽업] 신데렐라",
-    "start": "2026-12-14T03:00:00+00:00",
-    "end": "2027-01-04T02:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-22T13:34:04.189226+00:00",
-    "chars": [
-      "신데렐라"
-    ],
-    "note": "「개미의 복수」 한정 공연. 12-14 12:00 오픈 ~ 01-04 11:59 (교체 시각은 픽업 일정 사이트 기준). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
-    "detail": "「개미의 복수」 한정 공연입니다.",
-    "basis": "공식 X 버전 일정표 (12.12)",
-    "guess": [
-      "end"
-    ],
-    "confirmed": true,
-    "new_char": true,
-    "image": {
-      "yt": "w9uXd-Ih3tg"
-    }
-  },
-  "manual-90d02150@gameschedule": {
-    "uid": "manual-90d02150@gameschedule",
-    "game": "실버 팰리스",
-    "type": "banner",
-    "title": "[픽업] 붉은 장미",
-    "start": "2027-01-04T03:00:00+00:00",
-    "end": "2027-01-24T14:59:59+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-22T13:34:04.189226+00:00",
-    "chars": [
-      "붉은 장미"
-    ],
-    "note": "「핏빛 성상에 피어난 장미」 한정 공연. 01-04 시작, 1.0 버전 끝(01-24)까지. 01-25 는 1.1 「지난날의 소망과 첫눈」과 「황혼의 샛별」(분젠). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준.",
-    "detail": "「핏빛 성상에 피어난 장미」 한정 공연입니다. 1.0 버전이 끝날 때까지 진행합니다.",
-    "basis": "공식 X 버전 일정표 (12.12)",
-    "guess": [
-      "start",
-      "end"
-    ],
-    "confirmed": true,
-    "image": {
-      "yt": "MFTvOU4qnyM",
-      "short": true
-    }
-  },
   "manual-79dcc852@gameschedule": {
     "uid": "manual-79dcc852@gameschedule",
     "game": "실버 팰리스",
@@ -3569,7 +3475,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3592,7 +3498,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3636,7 +3542,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "베릴"
     ],
@@ -3716,7 +3622,8 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-12-22T13:34:04.189226+00:00"
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "open": "2026-12-22T03:00:00+00:00"
   },
   "ihwan-off-265738-니샤@gameschedule": {
     "uid": "ihwan-off-265738-니샤@gameschedule",
@@ -3785,7 +3692,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T13:48:38.466143+00:00",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3798,6 +3705,116 @@
     "version_name": "저물어 가는 고향, 아물지 않은 상처",
     "image": {
       "yt": "FOum33_Rewo"
+    }
+  },
+  "manual-411dc51b@gameschedule": {
+    "uid": "manual-411dc51b@gameschedule",
+    "game": "실버 팰리스",
+    "type": "banner",
+    "title": "[픽업] 붉은 장미",
+    "start": "2027-01-04T04:00:00+00:00",
+    "end": "2027-01-24T21:59:00+00:00",
+    "url": null,
+    "source": "manual",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "chars": [
+      "붉은 장미"
+    ],
+    "note": "「핏빛 성상에 피어난 장미」 한정 공연. 01-04 시작, 1.0 버전 끝(01-24)까지. 01-25 는 1.1 「지난날의 소망과 첫눈」과 「황혼의 샛별」(분젠). 공식 X 버전 일정표(12-12, 게임와이 12-13 기사로 확인) 기준. 시각은 신데렐라 공지의 종료(01-04 11:59:59 서버 시간=UTC+8)와 1.0 이벤트 종료(01-25 06:59:59 KST)에 맞췄다 (2026-12-22).",
+    "detail": "「핏빛 성상에 피어난 장미」 한정 공연입니다. 1.0 버전이 끝날 때까지 진행합니다.",
+    "basis": "공식 버전 일정표 (12.12)와 신데렐라 픽업 공지",
+    "guess": [
+      "start",
+      "end"
+    ],
+    "confirmed": true,
+    "image": {
+      "yt": "MFTvOU4qnyM",
+      "short": true
+    }
+  },
+  "azur-off-20261217-월하가인@gameschedule": {
+    "uid": "azur-off-20261217-월하가인@gameschedule",
+    "game": "아주르 프로밀리아",
+    "type": "banner",
+    "title": "[픽업] 미나모토 치요",
+    "version_name": null,
+    "board": "월하가인",
+    "chars": [
+      "미나모토 치요"
+    ],
+    "start": "2026-12-17T02:40:00+00:00",
+    "end": "2027-01-04T19:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://azurpromilia.nexon.com/news/event/3606290",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "new_char": true,
+    "image": {
+      "yt": "ILQRvNYb5E4"
+    }
+  },
+  "azur-off-20261126-꽃의 언약@gameschedule": {
+    "uid": "azur-off-20261126-꽃의 언약@gameschedule",
+    "game": "아주르 프로밀리아",
+    "type": "banner",
+    "title": "[픽업] 도산소옥",
+    "version_name": null,
+    "board": "꽃의 언약",
+    "chars": [
+      "도산소옥"
+    ],
+    "start": "2026-11-25T15:00:00+00:00",
+    "end": "2026-12-16T19:59:00+00:00",
+    "start_confirmed": false,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://azurpromilia.nexon.com/news/event/3586178",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "new_char": true,
+    "image": {
+      "yt": "7s3xlYqrBC0"
+    }
+  },
+  "silver-off-258@gameschedule": {
+    "uid": "silver-off-258@gameschedule",
+    "game": "실버 팰리스",
+    "type": "banner",
+    "title": "[픽업] 신데렐라",
+    "version_name": null,
+    "board": "개미의 복수",
+    "chars": [
+      "신데렐라"
+    ],
+    "start": "2026-12-14T03:00:00+00:00",
+    "end": "2027-01-04T03:59:00+00:00",
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "confirmed": true,
+    "predicted": false,
+    "date_evidence": {
+      "method": "notice_period"
+    },
+    "url": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=258",
+    "url_kind": "공지",
+    "source": "official",
+    "updated_at": "2026-12-22T14:22:54.096203+00:00",
+    "new_char": true,
+    "image": {
+      "yt": "w9uXd-Ih3tg"
     }
   }
 }
