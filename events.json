@@ -800,7 +800,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+    "updated_at": "2026-12-22T17:00:04.618497+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -1003,7 +1003,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -1017,7 +1017,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "에버에코"
     ],
@@ -1034,7 +1034,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1051,7 +1051,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1068,7 +1068,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1758,7 +1758,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+    "updated_at": "2026-12-22T17:00:04.618497+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2449,7 +2449,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2866,7 +2866,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00"
+    "updated_at": "2026-12-22T17:00:04.618497+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2931,7 +2931,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2962,7 +2962,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2986,7 +2986,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3253,11 +3253,11 @@
     "title": "띵조 아지트 2차(루시엘) 티켓 예매",
     "start": "2026-12-23T11:00:00+00:00",
     "end": null,
-    "url": "https://www.ticketlink.co.kr/product/67659",
+    "url": "https://www.ticketlink.co.kr/product/67819",
     "source": "manual",
-    "updated_at": "2026-12-22T13:34:04.189226+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "url_kind": "예매",
-    "note": "티켓링크. 2차 테마(루시엘, 01-01~01-10 방문분) 예매 12-23 20:00 ~ 01-09 23:59. 예매 링크는 공식 X(12-15), 기간은 공식 운영 안내 이미지 기준.",
+    "note": "티켓링크. 2차 테마(루시엘, 01-01~01-10 방문분) 예매 12-23 20:00 ~ 01-09 23:59. 예매 링크는 2차 상품 주소(사용자 제공 12-23, 1차는 67659), 기간은 공식 운영 안내 이미지 기준.",
     "detail": "띵조 아지트 2차 테마(루시엘, 1월 1일~10일 방문)의 예매입니다. 1월 9일 23:59까지 티켓링크에서 살 수 있습니다.",
     "basis": "공식 X 공지 (12.15)와 운영 안내",
     "confirmed": true
@@ -3475,7 +3475,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3498,7 +3498,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3542,7 +3542,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "베릴"
     ],
@@ -3692,7 +3692,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-22T15:52:11.119671+00:00",
+    "updated_at": "2026-12-22T17:00:04.618497+00:00",
     "chars": [
       "루시",
       "레베카"
