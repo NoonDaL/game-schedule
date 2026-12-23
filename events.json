@@ -62,21 +62,6 @@
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
   },
-  "hsr-rel-2026-08-25@gameschedule": {
-    "uid": "hsr-rel-2026-08-25@gameschedule",
-    "game": "붕괴: 스타레일",
-    "type": "release",
-    "version": "4.5",
-    "version_name": "천성에 던진 승부수",
-    "title": "4.5 버전 출시",
-    "start": "2026-08-25T15:00:00+00:00",
-    "end": null,
-    "chars": [],
-    "url": "https://www.youtube.com/watch?v=P6GC-HP4lHo",
-    "url_kind": "공지",
-    "source": "youtube",
-    "updated_at": "2026-08-19T17:27:28.463071+00:00"
-  },
   "genshin-banner-222@gameschedule": {
     "uid": "genshin-banner-222@gameschedule",
     "game": "원신",
@@ -168,18 +153,6 @@
     "start": "2026-08-20T15:00:00+00:00",
     "end": "2026-09-17T14:59:59+00:00",
     "url": "https://game.naver.com/lounge/WutheringWaves/board/detail/8047518",
-    "source": "manual",
-    "updated_at": "2026-08-24T16:28:22.482202+00:00",
-    "confirmed": true
-  },
-  "manual-a24f63c1@gameschedule": {
-    "uid": "manual-a24f63c1@gameschedule",
-    "game": "이환",
-    "type": "event",
-    "title": "PC방캉스",
-    "start": "2026-08-20T15:00:00+00:00",
-    "end": "2026-08-25T14:59:59+00:00",
-    "url": "https://x.com/NTE_KO/status/2087494304990151022",
     "source": "manual",
     "updated_at": "2026-08-24T16:28:22.482202+00:00",
     "confirmed": true
@@ -762,7 +735,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00"
+    "updated_at": "2026-12-23T23:28:23.239612+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -965,7 +938,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -979,7 +952,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "에버에코"
     ],
@@ -996,7 +969,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -1013,7 +986,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1030,17 +1003,13 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "나르키소스"
     ],
     "note": "3.9 후반기. reverse1999-simulator.com 미래시(한국 서버) 기준.",
     "confirmed": true,
-    "version_name": "다시 타올라라, 황금빛 바다여!",
-    "new_char": true,
-    "image": {
-      "yt": "i7Qe1FpG-MI"
-    }
+    "version_name": "다시 타올라라, 황금빛 바다여!"
   },
   "manual-555fbf8f@gameschedule": {
     "uid": "manual-555fbf8f@gameschedule",
@@ -1720,7 +1689,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00"
+    "updated_at": "2026-12-23T23:28:23.239612+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -1977,11 +1946,7 @@
     "url": "https://pgr.kurogames.com/kr/news/5681",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-11-03T13:58:32.535860+00:00",
-    "new_char": true,
-    "image": {
-      "yt": "gjeMrTWlZS8"
-    }
+    "updated_at": "2026-11-03T13:58:32.535860+00:00"
   },
   "hsr-hint-hcwRWe0UyKI@gameschedule": {
     "uid": "hsr-hint-hcwRWe0UyKI@gameschedule",
@@ -2411,7 +2376,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2825,7 +2790,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00"
+    "updated_at": "2026-12-23T23:28:23.239612+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2890,7 +2855,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2921,7 +2886,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2945,7 +2910,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3434,7 +3399,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3457,7 +3422,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3501,7 +3466,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "베릴"
     ],
@@ -3651,7 +3616,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-23T14:16:54.528453+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3742,11 +3707,7 @@
     "url": "https://azurpromilia.nexon.com/news/event/3586178",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-12-22T14:22:54.096203+00:00",
-    "new_char": true,
-    "image": {
-      "yt": "7s3xlYqrBC0"
-    }
+    "updated_at": "2026-12-22T14:22:54.096203+00:00"
   },
   "silver-off-258@gameschedule": {
     "uid": "silver-off-258@gameschedule",
@@ -4491,14 +4452,14 @@
     "game": "블루 아카이브 (일본)",
     "type": "banner",
     "char_images": {
-      "イクミ": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/12/21/J7yd9xfX.png",
-      "マミ": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/12/21/ZLHfIRac.png"
+      "이쿠미": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/12/21/J7yd9xfX.png",
+      "마미": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/12/21/ZLHfIRac.png"
     },
-    "title": "[픽업] イクミ, マミ",
+    "title": "[픽업] 이쿠미, 마미",
     "version_name": null,
     "chars": [
-      "イクミ",
-      "マミ"
+      "이쿠미",
+      "마미"
     ],
     "rerun": false,
     "start": "2026-12-23T12:00:00+00:00",
@@ -4513,7 +4474,7 @@
     "url": "https://bluearchive.jp/news/newsJump/723",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-12-22T15:33:42.173098+00:00",
+    "updated_at": "2026-12-23T23:28:23.239612+00:00",
     "evidence_uids": [
       "bajp-off-723-イクミ@gameschedule",
       "bajp-off-723-マミ@gameschedule"

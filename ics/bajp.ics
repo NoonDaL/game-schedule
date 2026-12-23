@@ -10,18 +10,18 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:イクミ\, マミ 종료 2일 전
+DESCRIPTION:이쿠미\, 마미 종료 2일 전
 TRIGGER:P1W4DT13H59M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:イクミ\, マミ 종료 3시간 전
+DESCRIPTION:이쿠미\, 마미 종료 3시간 전
 TRIGGER:P1W6DT10H59M
 END:VALARM
 DESCRIPTION:https://bluearchive.jp/news/newsJump/723
 DTEND:20270106T015900Z
 DTSTART:20261223T120000Z
-SUMMARY:[블루 아카이브 (일본)] [픽업] イクミ\, マミ
+SUMMARY:[블루 아카이브 (일본)] [픽업] 이쿠미\, 마미
 UID:bajp-off-723-イクミ@gameschedule
 URL:https://bluearchive.jp/news/newsJump/723
 END:VEVENT
