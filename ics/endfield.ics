@@ -10,27 +10,6 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:엔드필드 1주년 페스티벌 종료 3시간 전
-TRIGGER:P1DT5H
-END:VALARM
-DESCRIPTION:https://x.com/AKEndfieldKR/status/2130957702369358270
-DTEND:20270110T090000Z
-DTSTART:20270109T010000Z
-SUMMARY:[명일방주: 엔드필드] 엔드필드 1주년 페스티벌
-UID:manual-99a9b887@gameschedule
-URL:https://x.com/AKEndfieldKR/status/2130957702369358270
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67585
-DTEND:20261221T113000Z
-DTSTART:20261221T100000Z
-SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
-UID:manual-20555a9b@gameschedule
-URL:https://www.ticketlink.co.kr/product/67585
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:로시 종료 2일 전
 TRIGGER:P2W5DT18H
 END:VALARM
@@ -47,22 +26,12 @@ UID:endfield-off-0740-2@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
 END:VEVENT
 BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:질베르타 종료 2일 전
-TRIGGER:P2W4DT23H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:질베르타 종료 3시간 전
-TRIGGER:P2W6DT20H59M
-END:VALARM
-DESCRIPTION:https://endfield.gryphline.com/ko-kr/news/0740
-DTEND:20261216T035900Z
-DTSTART:20261125T040000Z
-SUMMARY:[명일방주: 엔드필드] [픽업] 질베르타
-UID:endfield-off-0740-1@gameschedule
-URL:https://endfield.gryphline.com/ko-kr/news/0740
+DESCRIPTION:https://www.ticketlink.co.kr/product/67585
+DTEND:20261221T113000Z
+DTSTART:20261221T100000Z
+SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
+UID:manual-20555a9b@gameschedule
+URL:https://www.ticketlink.co.kr/product/67585
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -81,5 +50,18 @@ DTSTART:20261125T040000Z
 SUMMARY:[명일방주: 엔드필드] [픽업] 케르
 UID:endfield-off-0740-0@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:엔드필드 1주년 페스티벌 종료 3시간 전
+TRIGGER:P1DT5H
+END:VALARM
+DESCRIPTION:https://x.com/AKEndfieldKR/status/2130957702369358270
+DTEND:20270110T090000Z
+DTSTART:20270109T010000Z
+SUMMARY:[명일방주: 엔드필드] 엔드필드 1주년 페스티벌
+UID:manual-99a9b887@gameschedule
+URL:https://x.com/AKEndfieldKR/status/2130957702369358270
 END:VEVENT
 END:VCALENDAR
