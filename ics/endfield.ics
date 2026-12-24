@@ -10,6 +10,40 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:엔드필드 1주년 페스티벌 종료 3시간 전
+TRIGGER:P1DT5H
+END:VALARM
+DESCRIPTION:https://x.com/AKEndfieldKR/status/2130957702369358270
+DTEND:20270110T090000Z
+DTSTART:20270109T010000Z
+SUMMARY:[명일방주: 엔드필드] 엔드필드 1주년 페스티벌
+UID:manual-99a9b887@gameschedule
+URL:https://x.com/AKEndfieldKR/status/2130957702369358270
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:명일방주: 엔드필드 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/watch?v=P0Ah6vRZ9vM
+DTEND:20261229T130000Z
+DTSTART:20261229T113000Z
+SUMMARY:[명일방주: 엔드필드] 「명일방주: 엔드필드」 기념의 축제 & 2.0버전 미리보기 특별 방송이 12월 29일 저녁 20:30(KST)에 방송됩니다.
+UID:endfield-P0Ah6vRZ9vM@gameschedule
+URL:https://www.youtube.com/watch?v=P0Ah6vRZ9vM
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://www.ticketlink.co.kr/product/67585
+DTEND:20261221T113000Z
+DTSTART:20261221T100000Z
+SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
+UID:manual-20555a9b@gameschedule
+URL:https://www.ticketlink.co.kr/product/67585
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:로시 종료 2일 전
 TRIGGER:P2W5DT18H
 END:VALARM
@@ -24,14 +58,6 @@ DTSTART:20261216T040000Z
 SUMMARY:[명일방주: 엔드필드] [픽업] 로시
 UID:endfield-off-0740-2@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67585
-DTEND:20261221T113000Z
-DTSTART:20261221T100000Z
-SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
-UID:manual-20555a9b@gameschedule
-URL:https://www.ticketlink.co.kr/product/67585
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -50,18 +76,5 @@ DTSTART:20261125T040000Z
 SUMMARY:[명일방주: 엔드필드] [픽업] 케르
 UID:endfield-off-0740-0@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:엔드필드 1주년 페스티벌 종료 3시간 전
-TRIGGER:P1DT5H
-END:VALARM
-DESCRIPTION:https://x.com/AKEndfieldKR/status/2130957702369358270
-DTEND:20270110T090000Z
-DTSTART:20270109T010000Z
-SUMMARY:[명일방주: 엔드필드] 엔드필드 1주년 페스티벌
-UID:manual-99a9b887@gameschedule
-URL:https://x.com/AKEndfieldKR/status/2130957702369358270
 END:VEVENT
 END:VCALENDAR

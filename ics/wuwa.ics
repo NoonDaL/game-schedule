@@ -24,14 +24,6 @@ UID:manual-2d3a2360@gameschedule
 URL:https://www.ticketlink.co.kr/product/67819
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67659
-DTEND:20261217T123000Z
-DTSTART:20261217T110000Z
-SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 1차(안나) 티켓 예매
-UID:manual-36c9ce09@gameschedule
-URL:https://www.ticketlink.co.kr/product/67659
-END:VEVENT
-BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:루시\, 레베카 종료 2일 전

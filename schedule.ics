@@ -384,6 +384,19 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:명일방주: 엔드필드 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/watch?v=P0Ah6vRZ9vM
+DTEND:20261229T130000Z
+DTSTART:20261229T113000Z
+SUMMARY:[명일방주: 엔드필드] 「명일방주: 엔드필드」 기념의 축제 & 2.0버전 미리보기 특별 방송이 12월 29일 저녁 20:30(KST)에 방송됩니다.
+UID:endfield-P0Ah6vRZ9vM@gameschedule
+URL:https://www.youtube.com/watch?v=P0Ah6vRZ9vM
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:미나모토 치요 종료 2일 전
 TRIGGER:P2W2DT17H19M
 END:VALARM
@@ -450,14 +463,6 @@ DTEND:20270112T065959Z
 DTSTART:20261202T030000Z
 SUMMARY:[젠레스 존 제로] [픽업] 태양을 가져온 자\, 로빈
 UID:zzz-banner-a74ed485c2@gameschedule
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67659
-DTEND:20261217T123000Z
-DTSTART:20261217T110000Z
-SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 1차(안나) 티켓 예매
-UID:manual-36c9ce09@gameschedule
-URL:https://www.ticketlink.co.kr/product/67659
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
