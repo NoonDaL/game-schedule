@@ -67,4 +67,12 @@ SUMMARY:[블루 아카이브] [픽업] 카스미(수영복)\, 모에(수영복)\
 UID:ba-off-20261222-카스미수영복@gameschedule
 URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3598952
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://bluearchive.jp/news/newsJump/704
+DTEND:20270223T015900Z
+DTSTART:20270209T020000Z
+SUMMARY:[블루 아카이브] [예측] 히후미(레이싱)\, 아즈사(레이싱)
+UID:ba-fc-20261028-14@gameschedule
+URL:https://bluearchive.jp/news/newsJump/704
+END:VEVENT
 END:VCALENDAR

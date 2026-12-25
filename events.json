@@ -207,18 +207,6 @@
     "source": "youtube",
     "updated_at": "2026-08-31T04:00:31.829981+00:00"
   },
-  "hsr-hint-myWibUuSe4M@gameschedule": {
-    "uid": "hsr-hint-myWibUuSe4M@gameschedule",
-    "game": "붕괴: 스타레일",
-    "type": "hint",
-    "title": "로빈·서머레토",
-    "start": "2026-08-27T12:00:33Z",
-    "end": null,
-    "url": "https://www.youtube.com/watch?v=myWibUuSe4M",
-    "url_kind": "쇼케이스",
-    "source": "youtube",
-    "updated_at": "2026-08-31T04:00:31.829981+00:00"
-  },
   "endfield-hint-Q0df04ut_R0@gameschedule": {
     "uid": "endfield-hint-Q0df04ut_R0@gameschedule",
     "game": "명일방주: 엔드필드",
@@ -735,7 +723,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00"
+    "updated_at": "2026-12-25T18:57:25.784002+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -938,7 +926,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -952,7 +940,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "에버에코"
     ],
@@ -969,7 +957,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -986,7 +974,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "헤도네"
     ],
@@ -1003,7 +991,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1689,7 +1677,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00"
+    "updated_at": "2026-12-25T18:57:25.784002+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2376,7 +2364,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2790,7 +2778,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00"
+    "updated_at": "2026-12-25T18:57:25.784002+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2855,7 +2843,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2886,7 +2874,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2910,7 +2898,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3399,7 +3387,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3422,7 +3410,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3466,7 +3454,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "베릴"
     ],
@@ -3616,7 +3604,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-25T12:55:36.813564+00:00",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -5303,5 +5291,40 @@
     "detail": "애니메이트 홍대점, 잠실롯데점, 수원점(AK플라자), 부산점(삼정타워)에서 열리며 온라인샵도 함께 진행합니다. 예약 없이 방문할 수 있습니다. 이환 굿즈를 15,000원어치 살 때마다 특전 카드(총 8종) 1장을 무작위로 드립니다.",
     "basis": "애니메이트 홍대점 공식 X (9.17)",
     "confirmed": true
+  },
+  "ba-fc-20261028-14@gameschedule": {
+    "uid": "ba-fc-20261028-14@gameschedule",
+    "game": "블루 아카이브",
+    "type": "banner",
+    "title": "[예측] 히후미(레이싱), 아즈사(레이싱)",
+    "version_name": null,
+    "chars": [
+      "히후미(레이싱)",
+      "아즈사(레이싱)"
+    ],
+    "rerun": false,
+    "start": "2027-02-09T02:00:00+00:00",
+    "end": "2027-02-23T01:59:00+00:00",
+    "url": "https://bluearchive.jp/news/newsJump/704",
+    "url_kind": "일본 공지",
+    "basis": "일본 서버 픽업(10월 28일 시작)에 최근 두 서버의 차이 104일을 더한 날짜",
+    "source": "forecast",
+    "updated_at": "2026-12-25T18:57:25.784002+00:00",
+    "char_images": {
+      "히후미(레이싱)": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/10/26/DuU7HLlZ.png",
+      "아즈사(레이싱)": "https://webusstatic.yo-star.com/bluearchive_jp_web/mainsite/upload/news/2026/10/26/pt8CHnt4.png"
+    },
+    "start_confirmed": false,
+    "end_confirmed": false,
+    "confirmed": false,
+    "predicted": true,
+    "date_evidence": {
+      "method": "jp_server_lag",
+      "url": "https://bluearchive.jp/news/newsJump/704"
+    },
+    "new_char": true,
+    "image": {
+      "yt": "SG_5bpx7JfI"
+    }
   }
 }
