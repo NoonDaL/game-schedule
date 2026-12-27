@@ -612,11 +612,11 @@ footer.site {
    행사를 기차표로. 오른쪽 그루터기를 끌어 뜯으면 날아가고 다시 인쇄된다.
    종이 색은 다크 화면에서도 표가 표처럼 보이게 밝게 두고, 띠·그루터기에 게임 색을 쓴다.
    ====================================================================== */
-.tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 30px 22px; align-items: start; }
+.tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 600px), 1fr)); gap: 30px 22px; }
 .ticket {
   --paper: #f2efe8; --paper-ink: #1d1c22; --paper-2: #6b6872;
   --tg: var(--g, var(--accent));
-  position: relative;
+  position: relative; container: ticket / inline-size;
   display: grid; grid-template-columns: minmax(0, 1fr) 132px;
   color: var(--paper-ink);
   filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .35));
@@ -624,16 +624,22 @@ footer.site {
 }
 .ticket .main {
   background: var(--paper); border-radius: 14px 0 0 14px; padding: 18px 22px 20px 26px;
-  position: relative; display: grid; gap: 12px; min-width: 0;
+  position: relative; display: grid; gap: 12px; min-width: 0; align-content: center;
   box-shadow: inset 6px 0 0 color-mix(in srgb, var(--tg) 85%, #000);
 }
-/* 공지 대표 그림: 티켓 윗부분에 사진처럼. 절취선 오른쪽(stub)은 그대로 종이. */
-.ticket .shot { display: block; margin: -18px -22px 2px -26px; border-radius: 14px 0 0 0; overflow: hidden; aspect-ratio: 2.4 / 1; background: color-mix(in srgb, var(--tg) 30%, var(--paper)); }
+/* 공지 대표 그림: 종이 안쪽에 붙인 사진. 왼쪽 색 띠와 절취선에 닿지 않게 여백을 둔다.
+   넓은 티켓은 글 오른쪽에 놓아 그림이 없는 티켓과 높이가 같고, 좁은 티켓(휴대폰)은 글 위에 놓는다. */
+.ticket .shot { display: block; margin: -6px -10px 2px -8px; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9; background: color-mix(in srgb, var(--tg) 30%, var(--paper)); }
+@container ticket (min-width: 600px) {
+  .ticket.has-shot .main { --sw: clamp(186px, 33cqi, 220px); padding-right: calc(var(--sw) + 28px); }
+  .ticket .shot { position: absolute; top: 12px; right: 12px; bottom: 12px; width: var(--sw); margin: 0; aspect-ratio: auto; }
+  .ticket.has-shot .grid4 { column-gap: 18px; }
+}
 .ticket .shot img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; display: block; transition: transform .6s var(--ease); }
 .ticket .shot:hover img { transform: scale(1.04); }
 @media (prefers-reduced-motion: reduce) { .ticket .shot img { transition: none; } }
 .ticket .line { display: flex; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; color: var(--paper-2); }
-.ticket .line b { color: color-mix(in srgb, var(--tg) 70%, #000); font-weight: 700; }
+.ticket .line b { white-space: nowrap; color: color-mix(in srgb, var(--tg) 70%, #000); font-weight: 700; }
 .ticket .tt { font-size: 26px; font-weight: 800; letter-spacing: -.04em; line-height: 1.1; }
 .ticket .tt a { color: inherit; }
 .ticket .tt a:hover { text-decoration: underline; text-underline-offset: 4px; }

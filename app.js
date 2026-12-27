@@ -299,7 +299,7 @@
     // 0일 남음·0일 뒤 시작 대신 '오늘 마감'·'오늘 시작'.
     const big = left > 0 ? left : "오늘";
     const cap = left > 0 ? (live ? "일 남음" : "일 뒤 시작") : (live ? "마감" : "시작");
-    // 공지 대표 그림이 있으면 티켓 위쪽에 사진처럼 붙인다.
+    // 공지 대표 그림이 있으면 티켓 안쪽에 사진처럼 붙인다.
     const shot = e.image && e.image.src
       ? `<a class="shot" ${at(e)} tabindex="-1" aria-hidden="true"><img src="${esc(e.image.src)}" alt="" loading="lazy"></a>` : "";
     return `<div class="ticket reveal${shot ? " has-shot" : ""}" style="--i:${i};${gvar(e.game)}">
