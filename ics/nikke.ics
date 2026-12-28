@@ -56,4 +56,22 @@ SUMMARY:[승리의 여신: 니케] [픽업] 키리 : 블라인드 루돌프
 UID:nikke-off-20261210-키리블라인드루돌프@gameschedule
 URL:https://game.naver.com/lounge/nikke/board/detail/8527225
 END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:도로시 : 갓데스 종료 2일 전
+TRIGGER:P2W5DT4H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:도로시 : 갓데스 종료 3시간 전
+TRIGGER:P3WT1H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/nikke/board/detail/8635323
+DTEND:20270121T195900Z
+DTSTART:20261231T150000Z
+SUMMARY:[승리의 여신: 니케] [픽업] 도로시 : 갓데스
+UID:nikke-off-20270101-도로시갓데스@gameschedule
+URL:https://game.naver.com/lounge/nikke/board/detail/8635323
+END:VEVENT
 END:VCALENDAR

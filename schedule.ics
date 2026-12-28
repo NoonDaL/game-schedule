@@ -124,6 +124,24 @@ UID:manual-33ade419@gameschedule
 URL:https://x.com/WW_KR_Official/status/2131715688884510940
 END:VEVENT
 BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:도로시 : 갓데스 종료 2일 전
+TRIGGER:P2W5DT4H59M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:도로시 : 갓데스 종료 3시간 전
+TRIGGER:P3WT1H59M
+END:VALARM
+DESCRIPTION:https://game.naver.com/lounge/nikke/board/detail/8635323
+DTEND:20270121T195900Z
+DTSTART:20261231T150000Z
+SUMMARY:[승리의 여신: 니케] [픽업] 도로시 : 갓데스
+UID:nikke-off-20270101-도로시갓데스@gameschedule
+URL:https://game.naver.com/lounge/nikke/board/detail/8635323
+END:VEVENT
+BEGIN:VEVENT
 DTEND:20270303T195900Z
 DTSTART:20270217T200000Z
 SUMMARY:[리버스: 1999] [예측] 에블린
@@ -700,14 +718,6 @@ DTSTART:20261223T110000Z
 SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 2차(루시엘) 티켓 예매
 UID:manual-2d3a2360@gameschedule
 URL:https://www.ticketlink.co.kr/product/67819
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67585
-DTEND:20261221T113000Z
-DTSTART:20261221T100000Z
-SUMMARY:[명일방주: 엔드필드] 1주년 페스티벌 티켓 예매
-UID:manual-20555a9b@gameschedule
-URL:https://www.ticketlink.co.kr/product/67585
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
