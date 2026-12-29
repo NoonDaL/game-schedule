@@ -367,6 +367,12 @@ UID:endfield-brief-special_2_0_1@gameschedule
 URL:https://endfield.gryphline.com/version_briefing/latest
 END:VEVENT
 BEGIN:VEVENT
+DTEND:20270125T195900Z
+DTSTART:20270104T200000Z
+SUMMARY:[아주르 프로밀리아] [예측] 정향
+UID:manual-ae186f4f@gameschedule
+END:VEVENT
+BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:PC방 테마매장 이벤트 종료 2일 전
