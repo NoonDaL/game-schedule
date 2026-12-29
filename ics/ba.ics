@@ -24,24 +24,6 @@ UID:ba-fc-20260923-14@gameschedule
 URL:https://bluearchive.jp/news/newsJump/693
 END:VEVENT
 BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:코코로\, 코토네 종료 2일 전
-TRIGGER:P1W4DT18H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:코코로\, 코토네 종료 3시간 전
-TRIGGER:P1W6DT15H59M
-END:VALARM
-DESCRIPTION:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
-DTEND:20261222T015900Z
-DTSTART:20261208T070000Z
-SUMMARY:[블루 아카이브] [픽업] 코코로\, 코토네
-UID:ba-off-20261208-코코로@gameschedule
-URL:https://forum.nexon.com/bluearchive/board_view?board=1076&thread=3586314
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://bluearchive.jp/news/newsJump/696
 DTEND:20270202T015900Z
 DTSTART:20270119T020000Z
