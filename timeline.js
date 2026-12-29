@@ -7,7 +7,7 @@
   const BEFORE = 1;         // 오늘 앞에 보여줄 날 수
   const TIGHT_DAYS = 5;     // 이보다 짧은 막대에는 이름이 안 들어간다
   const SHORT_DAYS = 9;     // 이보다 짧으면(블루 아카이브의 7일 픽업, 곧 끝나는 픽업) 날짜를 빼고 이름만 쓴다
-  const POINT_DAYS = 9;     // 끝이 없는 일정(방송·예매 시작) 이름표가 차지하는 폭
+  const POINT_DAYS = 9;     // 끝이 없는 일정(방송·예매 시작) 이름표가 차지하는 폭. 이보다 넓게 그리면 같은 줄의 다음 막대를 덮는다
 
   const midnight = i => new Date(i * DAY - 9 * 3600e3);          // KST 날짜 번호 → 그날 0시
   const isPoint = e => !e.e || e.type === "broadcast";
@@ -53,7 +53,7 @@
     const tags = [e.new_char && "신규", e.predicted && "예측"].filter(Boolean).join(", ");
     const tail = point ? A.shortDate(e.s) : A.isLive(e) ? t.text : `${A.shortDate(e.s)} 시작`;
     return `<a class="${cls}" ${A.at(e)}
-      style="left:${pct(it.s, r)};${point ? "" : `width:${pct(it.w, r)};`}--lane:${it.lane}"
+      style="left:${pct(it.s, r)};${point ? `max-width:min(260px, ${pct(POINT_DAYS, r)});` : `width:${pct(it.w, r)};`}--lane:${it.lane}"
       title="${A.esc(`${name}\n${when}${tags ? `\n${tags}` : ""}`)}"
       aria-label="${A.esc(`${A.short(e.game)} ${name}, ${when}${tags ? `, ${tags}` : ""}`)}"><span class="in">${im}<b>${A.esc(name)}</b><small class="${t.hot ? "hot" : ""}">${A.esc(tail)}</small></span></a>`;
   }
