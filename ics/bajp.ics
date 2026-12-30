@@ -25,22 +25,4 @@ SUMMARY:[블루 아카이브 (일본)] [픽업] 이쿠미\, 마미
 UID:bajp-off-723-イクミ@gameschedule
 URL:https://bluearchive.jp/news/newsJump/723
 END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:시미코(매지컬)\, 우이\, 스즈미(매지컬)\, 츠쿠요\, 레이사(매지컬) 종료 2일 전
-TRIGGER:P1W4DT17H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:시미코(매지컬)\, 우이\, 스즈미(매지컬)\, 츠쿠요\, 레이사(매지컬) 종료 3시간 전
-TRIGGER:P1W6DT14H59M
-END:VALARM
-DESCRIPTION:https://bluearchive.jp/news/newsJump/719
-DTEND:20261223T015900Z
-DTSTART:20261209T080000Z
-SUMMARY:[블루 아카이브 (일본)] [픽업] 시미코(매지컬)\, 우이\, 스즈미(매지컬)\, 츠쿠요\, 레이사(매지컬)
-UID:bajp-off-719-シミコマジカル@gameschedule
-URL:https://bluearchive.jp/news/newsJump/719
-END:VEVENT
 END:VCALENDAR
