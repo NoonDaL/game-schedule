@@ -393,20 +393,15 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:케르 종료 2일 전
-TRIGGER:P3W4DT23H59M
+DESCRIPTION:아주르 프로밀리아 방송 30분 전
+TRIGGER:-PT30M
 END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:케르 종료 3시간 전
-TRIGGER:P3W6DT20H59M
-END:VALARM
-DESCRIPTION:https://endfield.gryphline.com/ko-kr/news/0740
-DTEND:20261223T035900Z
-DTSTART:20261125T040000Z
-SUMMARY:[명일방주: 엔드필드] [픽업] 케르
-UID:endfield-off-0740-0@gameschedule
-URL:https://endfield.gryphline.com/ko-kr/news/0740
+DESCRIPTION:https://azurpromilia.nexon.com/news/notice/3613998
+DTEND:20270104T113000Z
+DTSTART:20270104T100000Z
+SUMMARY:[아주르 프로밀리아] 1.1 버전 한일 동시 생방송
+UID:manual-8eb805e5@gameschedule
+URL:https://azurpromilia.nexon.com/news/notice/3613998
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -423,19 +418,6 @@ DTEND:20270121T065959Z
 DTSTART:20270101T040000Z
 SUMMARY:[젠레스 존 제로] [픽업] 카프카
 UID:zzz-banner-e856da614d@gameschedule
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:아주르 프로밀리아 방송 30분 전
-TRIGGER:-PT30M
-END:VALARM
-DESCRIPTION:https://azurpromilia.nexon.com/news/notice/3613998
-DTEND:20270104T113000Z
-DTSTART:20270104T100000Z
-SUMMARY:[아주르 프로밀리아] 1.1 버전 한일 동시 생방송
-UID:manual-8eb805e5@gameschedule
-URL:https://azurpromilia.nexon.com/news/notice/3613998
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -697,6 +679,19 @@ DTEND:20270215T145959Z
 DTSTART:20270124T150000Z
 SUMMARY:[실버 팰리스] [예측] 분젠
 UID:manual-79dcc852@gameschedule
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:원신 방송 30분 전
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.youtube.com/watch?v=UMBscyHucDE
+DTEND:20261231T133000Z
+DTSTART:20261231T120000Z
+SUMMARY:[원신] 원신｜2026 특별 라디오
+UID:genshin-UMBscyHucDE@gameschedule
+URL:https://www.youtube.com/watch?v=UMBscyHucDE
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://www.ticketlink.co.kr/product/67819

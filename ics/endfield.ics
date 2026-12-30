@@ -105,22 +105,4 @@ SUMMARY:[명일방주: 엔드필드] [픽업] 로시
 UID:endfield-off-0740-2@gameschedule
 URL:https://endfield.gryphline.com/ko-kr/news/0740
 END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:케르 종료 2일 전
-TRIGGER:P3W4DT23H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:케르 종료 3시간 전
-TRIGGER:P3W6DT20H59M
-END:VALARM
-DESCRIPTION:https://endfield.gryphline.com/ko-kr/news/0740
-DTEND:20261223T035900Z
-DTSTART:20261125T040000Z
-SUMMARY:[명일방주: 엔드필드] [픽업] 케르
-UID:endfield-off-0740-0@gameschedule
-URL:https://endfield.gryphline.com/ko-kr/news/0740
-END:VEVENT
 END:VCALENDAR

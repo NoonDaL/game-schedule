@@ -62,26 +62,6 @@
     "source": "youtube",
     "updated_at": "2026-08-19T17:27:28.463071+00:00"
   },
-  "genshin-banner-222@gameschedule": {
-    "uid": "genshin-banner-222@gameschedule",
-    "game": "원신",
-    "type": "banner",
-    "title": "[픽업] 오데트, 아를레키노",
-    "chars": [
-      "오데트",
-      "아를레키노"
-    ],
-    "confirmed": true,
-    "rerun": false,
-    "version": "7.0",
-    "version_name": "신이 사랑하지 않은 설국",
-    "start": "2026-08-11T23:00:00+00:00",
-    "end": "2026-09-01T09:59:00+00:00",
-    "url": null,
-    "source": "hoyolab",
-    "updated_at": "2026-09-01T04:46:16.527679+00:00",
-    "url_kind": null
-  },
   "zzz-banner-e4ca466d83@gameschedule": {
     "uid": "zzz-banner-e4ca466d83@gameschedule",
     "game": "젠레스 존 제로",
@@ -675,7 +655,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00"
+    "updated_at": "2026-12-30T12:12:03.406613+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -878,7 +858,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -892,7 +872,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "에버에코"
     ],
@@ -909,7 +889,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -926,7 +906,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "헤도네"
     ],
@@ -943,7 +923,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1629,7 +1609,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00"
+    "updated_at": "2026-12-30T12:12:03.406613+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2309,7 +2289,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2465,11 +2445,7 @@
     "url": "https://endfield.gryphline.com/ko-kr/news/0740",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-11-25T08:05:16.733287+00:00",
-    "new_char": true,
-    "image": {
-      "yt": "zC1T7jlhPpQ"
-    }
+    "updated_at": "2026-11-25T08:05:16.733287+00:00"
   },
   "endfield-off-0740-2@gameschedule": {
     "uid": "endfield-off-0740-2@gameschedule",
@@ -2719,7 +2695,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00"
+    "updated_at": "2026-12-30T12:12:03.406613+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2784,7 +2760,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2815,7 +2791,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2839,7 +2815,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3328,7 +3304,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3351,7 +3327,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3395,7 +3371,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "베릴"
     ],
@@ -3545,7 +3521,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T02:58:09.126061+00:00",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -5304,8 +5280,7 @@
     "updated_at": "2026-12-28T19:24:18.256800+00:00",
     "new_char": true,
     "image": {
-      "yt": "WQJ5SnSX6Lc",
-      "short": true
+      "yt": "GM4HaJFobUo"
     }
   },
   "endfield-brief-special_2_0_2@gameschedule": {
@@ -5435,5 +5410,18 @@
       "end"
     ],
     "predicted": true
+  },
+  "genshin-UMBscyHucDE@gameschedule": {
+    "uid": "genshin-UMBscyHucDE@gameschedule",
+    "game": "원신",
+    "type": "broadcast",
+    "title": "원신｜2026 특별 라디오",
+    "start": "2026-12-31T12:00:00Z",
+    "url": "https://www.youtube.com/watch?v=UMBscyHucDE",
+    "source": "youtube",
+    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "image": {
+      "yt": "UMBscyHucDE"
+    }
   }
 }
