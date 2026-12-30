@@ -655,7 +655,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00"
+    "updated_at": "2026-12-30T23:30:30.724024+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -858,7 +858,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -872,7 +872,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "에버에코"
     ],
@@ -889,7 +889,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -906,7 +906,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "헤도네"
     ],
@@ -923,7 +923,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1609,7 +1609,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00"
+    "updated_at": "2026-12-30T23:30:30.724024+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2289,7 +2289,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2695,7 +2695,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00"
+    "updated_at": "2026-12-30T23:30:30.724024+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2760,7 +2760,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2791,7 +2791,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2815,7 +2815,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3304,7 +3304,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3327,7 +3327,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3371,7 +3371,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "베릴"
     ],
@@ -3521,7 +3521,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-30T12:12:03.406613+00:00",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3903,11 +3903,7 @@
     ],
     "evidence_urls": [
       "https://game.naver.com/lounge/nikke/board/detail/8527225"
-    ],
-    "new_char": true,
-    "image": {
-      "yt": "wQQ5kS5sJik"
-    }
+    ]
   },
   "nikke-off-20261210-키리블라인드루돌프@gameschedule": {
     "uid": "nikke-off-20261210-키리블라인드루돌프@gameschedule",
@@ -5422,6 +5418,38 @@
     "updated_at": "2026-12-30T12:12:03.406613+00:00",
     "image": {
       "yt": "UMBscyHucDE"
+    }
+  },
+  "zzz-banner-f2bb29bcf8@gameschedule": {
+    "uid": "zzz-banner-f2bb29bcf8@gameschedule",
+    "game": "젠레스 존 제로",
+    "type": "banner",
+    "title": "[픽업] 세실리아, 비비안",
+    "chars": [
+      "세실리아",
+      "비비안"
+    ],
+    "char_icons": {
+      "세실리아": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1671.png",
+      "비비안": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1331.png"
+    },
+    "confirmed": true,
+    "start_confirmed": true,
+    "end_confirmed": true,
+    "date_evidence": {
+      "method": "fan_api_period"
+    },
+    "rerun": false,
+    "version": "3.5",
+    "version_name": null,
+    "start": "2027-01-13T03:00:00+00:00",
+    "end": "2027-02-03T03:59:59+00:00",
+    "url": null,
+    "source": "hoyolab",
+    "updated_at": "2026-12-30T23:30:30.724024+00:00",
+    "image": {
+      "src": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1671.png",
+      "wide": "dKC22SMf1I4"
     }
   }
 }

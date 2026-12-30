@@ -218,24 +218,6 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙 종료 2일 전
-TRIGGER:P2W4DT10H59M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙 종료 3시간 전
-TRIGGER:P2W6DT7H59M
-END:VALARM
-DESCRIPTION:https://game.naver.com/lounge/nikke/board/detail/8527225
-DTEND:20261223T195900Z
-DTSTART:20261203T090000Z
-SUMMARY:[승리의 여신: 니케] [픽업] 브래디 : 산타 슈톨렌\, 디젤 : 윈터 스위츠\, 브리드 : 사일런트 트랙
-UID:nikke-off-20261203-브래디산타슈톨렌@gameschedule
-URL:https://game.naver.com/lounge/nikke/board/detail/8527225
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:2.0 버전 사전 예약 종료 2일 전
 TRIGGER:P6DT7H
 END:VALARM
@@ -571,6 +553,22 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:세실리아\, 비비안 종료 2일 전
+TRIGGER:P2W5DT59M59S
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세실리아\, 비비안 종료 3시간 전
+TRIGGER:P2W6DT21H59M59S
+END:VALARM
+DTEND:20270203T035959Z
+DTSTART:20270113T030000Z
+SUMMARY:[젠레스 존 제로] [픽업] 세실리아\, 비비안
+UID:zzz-banner-f2bb29bcf8@gameschedule
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:처갓집양념치킨 콜라보 종료 2일 전
 TRIGGER:P3W6DT23H59M59S
 END:VALARM
@@ -692,14 +690,6 @@ DTSTART:20261231T120000Z
 SUMMARY:[원신] 원신｜2026 특별 라디오
 UID:genshin-UMBscyHucDE@gameschedule
 URL:https://www.youtube.com/watch?v=UMBscyHucDE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://www.ticketlink.co.kr/product/67819
-DTEND:20261223T123000Z
-DTSTART:20261223T110000Z
-SUMMARY:[명조: 워더링 웨이브] 띵조 아지트 2차(루시엘) 티켓 예매
-UID:manual-2d3a2360@gameschedule
-URL:https://www.ticketlink.co.kr/product/67819
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
