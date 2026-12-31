@@ -43,6 +43,16 @@
       },
       "레베카": {
         "first": "2026-12-21T15:00:00+00:00"
+      },
+      "에머시스트": {
+        "first": "2026-12-31T03:05:29+00:00",
+        "yt": "boqwizMWh4c",
+        "short": true
+      },
+      "케언": {
+        "first": "2026-12-31T04:05:14+00:00",
+        "yt": "nWcl42R9Ybw",
+        "short": true
       }
     },
     "versions": {}
@@ -533,7 +543,7 @@
   "승리의 여신: 니케": {
     "key": "nikke",
     "avatar": "https://yt3.ggpht.com/beiKyV5dU0fnvOq_ChQ6x9d850XPatSN4BwVR7wxwroavY4AROfwBd8PjdBVa1DXc0q49Ad_WBk=s800-c-k-c0x00ffffff-no-rj",
-    "banner": "https://yt3.googleusercontent.com/-x_2UdEDGHvDS4NxLjA889G590_2gr9U5epNS-JVJHQhoTJFQ4ay36lIh2isk3hhuRAybM_g=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "banner": "https://yt3.googleusercontent.com/mzrtiDnSYms_xEy4yphLPTX3eICj4dzIX0Hq4n_p9Ha-n_6pZAk5wax9dnrM3hwnfNwekugJM9M=w1920-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "channel": "https://www.youtube.com/channel/UCzoVPjV8FF2om0Zj3XRPwVw",
     "chars": {
       "벨로타 : 펌킨 위치": {
