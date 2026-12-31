@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T18:04:59.848826+00:00",
+  "checked_at": "2026-12-31T23:52:23.386078+00:00",
   "counts": {
     "banner": 114,
     "release": 15,
@@ -19,8 +19,8 @@
     "wuwa:youtube": {
       "game": "명조: 워더링 웨이브",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 23,
       "missing": []
@@ -28,8 +28,8 @@
     "hsr:youtube": {
       "game": "붕괴: 스타레일",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 18,
       "missing": []
@@ -37,8 +37,8 @@
     "ihwan:youtube": {
       "game": "이환",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 22,
       "missing": []
@@ -46,8 +46,8 @@
     "endfield:youtube": {
       "game": "명일방주: 엔드필드",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 5,
       "missing": []
@@ -55,8 +55,8 @@
     "genshin:youtube": {
       "game": "원신",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -64,8 +64,8 @@
     "zzz:youtube": {
       "game": "젠레스 존 제로",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -73,8 +73,8 @@
     "re1999:youtube": {
       "game": "리버스: 1999",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 12,
       "missing": []
@@ -82,8 +82,8 @@
     "hsr:hoyolab": {
       "game": "붕괴: 스타레일",
       "source": "hoyolab",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 3,
       "missing": []
@@ -91,8 +91,8 @@
     "genshin:hoyolab": {
       "game": "원신",
       "source": "hoyolab",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -100,8 +100,8 @@
     "zzz:hoyolab": {
       "game": "젠레스 존 제로",
       "source": "hoyolab",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 4,
       "missing": []
@@ -109,8 +109,8 @@
     "wuwa:official": {
       "game": "명조: 워더링 웨이브",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -118,8 +118,8 @@
     "ihwan:official": {
       "game": "이환",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 4,
       "missing": []
@@ -127,8 +127,8 @@
     "endfield:official": {
       "game": "명일방주: 엔드필드",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 10,
       "missing": []
@@ -136,8 +136,8 @@
     "pgr:youtube": {
       "game": "퍼니싱: 그레이 레이븐",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 6,
       "missing": []
@@ -145,8 +145,8 @@
     "pgr:official": {
       "game": "퍼니싱: 그레이 레이븐",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 2,
       "missing": []
@@ -154,8 +154,8 @@
     "azur:youtube": {
       "game": "아주르 프로밀리아",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -163,8 +163,8 @@
     "silver:youtube": {
       "game": "실버 팰리스",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -172,8 +172,8 @@
     "azur:official": {
       "game": "아주르 프로밀리아",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 3,
       "missing": []
@@ -181,8 +181,8 @@
     "silver:official": {
       "game": "실버 팰리스",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 1,
       "missing": []
@@ -190,8 +190,8 @@
     "nikke:youtube": {
       "game": "승리의 여신: 니케",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 8,
       "missing": []
@@ -199,8 +199,8 @@
     "nikke:official": {
       "game": "승리의 여신: 니케",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 12,
       "missing": []
@@ -208,8 +208,8 @@
     "ba:youtube": {
       "game": "블루 아카이브",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -217,8 +217,8 @@
     "bajp:youtube": {
       "game": "블루 아카이브 (일본)",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -226,8 +226,8 @@
     "ba:official": {
       "game": "블루 아카이브",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 29,
       "missing": []
@@ -235,8 +235,8 @@
     "bajp:official": {
       "game": "블루 아카이브 (일본)",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 28,
       "missing": []
@@ -244,8 +244,8 @@
     "stella:youtube": {
       "game": "스텔라 소라",
       "source": "youtube",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 0,
       "missing": []
@@ -253,8 +253,8 @@
     "stella:official": {
       "game": "스텔라 소라",
       "source": "official",
-      "attempted_at": "2026-12-31T18:04:59.848826+00:00",
-      "last_success_at": "2026-12-31T18:04:59.848826+00:00",
+      "attempted_at": "2026-12-31T23:52:23.386078+00:00",
+      "last_success_at": "2026-12-31T23:52:23.386078+00:00",
       "state": "ok",
       "count": 11,
       "missing": []
@@ -262,8 +262,8 @@
   },
   "coverage": {
     "기타": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "리버스: 1999": {
       "confirmed_until": "2027-01-27T19:59:00+00:00",
@@ -278,12 +278,12 @@
       "including_estimates_until": "2027-03-16T03:00:00+00:00"
     },
     "무한대": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "붕괴: 넥서스 아니마": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "붕괴: 스타레일": {
       "confirmed_until": "2027-01-31T19:59:00+00:00",
@@ -298,8 +298,8 @@
       "including_estimates_until": "2027-01-06T01:59:00+00:00"
     },
     "쁘띠플래닛": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "스텔라 소라": {
       "confirmed_until": "2027-01-19T02:59:00+00:00",
@@ -314,8 +314,8 @@
       "including_estimates_until": "2027-02-15T14:59:59+00:00"
     },
     "아스트라에 오라티오": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "아주르 프로밀리아": {
       "confirmed_until": "2027-01-04T19:59:00+00:00",
@@ -326,8 +326,8 @@
       "including_estimates_until": "2027-01-26T06:59:00+00:00"
     },
     "이터널 리턴": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "이환": {
       "confirmed_until": "2027-01-12T21:59:00+00:00",
@@ -338,16 +338,16 @@
       "including_estimates_until": "2027-02-03T03:59:59+00:00"
     },
     "파레이돌리아": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     },
     "퍼니싱: 그레이 레이븐": {
       "confirmed_until": "2027-01-27T20:00:00+00:00",
       "including_estimates_until": "2027-01-27T20:00:00+00:00"
     },
     "호요랜드": {
-      "confirmed_until": "2026-12-31T18:04:59.848826+00:00",
-      "including_estimates_until": "2026-12-31T18:04:59.848826+00:00"
+      "confirmed_until": "2026-12-31T23:52:23.386078+00:00",
+      "including_estimates_until": "2026-12-31T23:52:23.386078+00:00"
     }
   }
 }
