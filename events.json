@@ -606,7 +606,7 @@
     "url": "https://www.youtube.com/watch?v=uBR-gNtBfZs",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00"
+    "updated_at": "2026-12-31T11:47:03.387175+00:00"
   },
   "pgr-hint-GCA2A0EXR4c@gameschedule": {
     "uid": "pgr-hint-GCA2A0EXR4c@gameschedule",
@@ -809,7 +809,7 @@
     "end": "2026-09-23T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "note": "3.7 전반기(버전 전체). 미스 스트레인저와 겹쳐 진행. 시작일은 reverse1999-simulator.com 미래시 기준으로 정정 (2026-08-17 → 2026-08-13).",
     "confirmed": true,
     "version_name": "타인의 슬픔"
@@ -823,7 +823,7 @@
     "end": "2026-10-14T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "에버에코"
     ],
@@ -840,7 +840,7 @@
     "end": "2026-11-04T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "코너스톤"
     ],
@@ -857,7 +857,7 @@
     "end": "2026-11-25T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "헤도네"
     ],
@@ -874,7 +874,7 @@
     "end": "2026-12-16T15:00:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "나르키소스"
     ],
@@ -1560,7 +1560,7 @@
     "url": "https://www.youtube.com/watch?v=18Y_2ncWLHQ",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00"
+    "updated_at": "2026-12-31T11:47:03.387175+00:00"
   },
   "manual-09bc8445@gameschedule": {
     "uid": "manual-09bc8445@gameschedule",
@@ -2240,7 +2240,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
@@ -2646,7 +2646,7 @@
     "url": "https://www.youtube.com/watch?v=ldHRZq8PdHM",
     "url_kind": "공지",
     "source": "youtube",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00"
+    "updated_at": "2026-12-31T11:47:03.387175+00:00"
   },
   "manual-00137ad8@gameschedule": {
     "uid": "manual-00137ad8@gameschedule",
@@ -2711,7 +2711,7 @@
     "end": "2027-02-02T21:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "앨리",
       "잔홍"
@@ -2742,7 +2742,7 @@
     "url": "https://wutheringwaves.kurogames.com/kr/main/news/detail/6066",
     "url_kind": "공지",
     "source": "cycle",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "start_confirmed": false,
     "end_confirmed": false,
     "confirmed": false,
@@ -2766,7 +2766,7 @@
     "end": "2027-01-26T06:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "니콜",
       "바르카"
@@ -3255,7 +3255,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "사냥 서약의 마녀 릴리아"
     ],
@@ -3278,7 +3278,7 @@
     "end": "2027-01-27T19:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "드레이크"
     ],
@@ -3322,7 +3322,7 @@
     "end": "2027-01-06T19:59:00+00:00",
     "url": "https://x.com/REVERSE1999KR/status/2133728962694262956",
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "베릴"
     ],
@@ -3482,7 +3482,7 @@
     "end": "2027-02-01T03:59:00+00:00",
     "url": null,
     "source": "manual",
-    "updated_at": "2026-12-31T09:48:42.457013+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "chars": [
       "루시",
       "레베카"
@@ -3533,9 +3533,9 @@
     "chars": [
       "미나모토 치요"
     ],
-    "start": "2026-12-16T15:00:00+00:00",
+    "start": "2026-12-17T02:40:00+00:00",
     "end": "2027-01-04T19:59:00+00:00",
-    "start_confirmed": false,
+    "start_confirmed": true,
     "end_confirmed": true,
     "confirmed": true,
     "predicted": false,
@@ -3545,7 +3545,7 @@
     "url": "https://azurpromilia.nexon.com/news/event/3606290",
     "url_kind": "공지",
     "source": "official",
-    "updated_at": "2026-12-28T07:19:45.901319+00:00",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
     "new_char": true,
     "image": {
       "yt": "ILQRvNYb5E4"
@@ -5346,28 +5346,6 @@
     "basis": "공식 홈페이지 공지 (12.28)",
     "confirmed": true
   },
-  "manual-ae186f4f@gameschedule": {
-    "uid": "manual-ae186f4f@gameschedule",
-    "game": "아주르 프로밀리아",
-    "type": "banner",
-    "title": "[예측] 정향",
-    "start": "2027-01-04T20:00:00+00:00",
-    "end": "2027-01-25T19:59:00+00:00",
-    "url": null,
-    "source": "manual",
-    "updated_at": "2026-12-29T14:36:17.601245+00:00",
-    "chars": [
-      "정향"
-    ],
-    "note": "12-27 '첫 만남' 공개(게임뷰 12-28 기사로 확인). 1.1 포함 여부와 시작일은 한국 공식 미발표 — 미나모토 치요 종료(01-05 04:59), 일본 Ver.1.1 01-05 배포(일본 공식 유튜브 aPUGejbn8EM), 사용자 판단. 종료는 도산소옥 3주 전례로 짐작. 이벤트 게시판 공지가 나오면 자동이 대체한다.",
-    "detail": "1.1 버전에서 만날 것으로 보이는 신규 5성 캐릭터입니다. 어둠·얼음 속성의 파괴 직업이며, 새 지역 경화주에 있는 길일관의 점원입니다. 픽업 날짜는 아직 발표되지 않아, 지금 픽업이 끝나는 날과 일본 1.1 버전 배포일을 바탕으로 예상했습니다.",
-    "basis": "공식 캐릭터 공개 (12.27), 날짜는 예상",
-    "guess": [
-      "start",
-      "end"
-    ],
-    "predicted": true
-  },
   "genshin-UMBscyHucDE@gameschedule": {
     "uid": "genshin-UMBscyHucDE@gameschedule",
     "game": "원신",
@@ -5436,5 +5414,23 @@
     "url_kind": "쇼케이스",
     "source": "youtube",
     "updated_at": "2026-12-31T09:48:42.457013+00:00"
+  },
+  "manual-c90ec953@gameschedule": {
+    "uid": "manual-c90ec953@gameschedule",
+    "game": "아주르 프로밀리아",
+    "type": "banner",
+    "title": "[픽업] 정향",
+    "start": "2027-01-05T06:00:00+00:00",
+    "end": "2027-01-25T19:59:00+00:00",
+    "url": "https://azurpromilia.nexon.com/news/update/3615844",
+    "source": "manual",
+    "updated_at": "2026-12-31T11:47:03.387175+00:00",
+    "chars": [
+      "정향"
+    ],
+    "note": "「연회 뒤의 봄기운」 운명 관측. 시작은 한국 점검 공지 3615844(01-05 09:00~15:00), 종료는 일본 공식 안내 이미지(01-05 점검 후 ~ 01-26 4:59, 사용자 제공 12-31). 한국 공지의 다음 점검일도 01-26 이고, 앞선 두 픽업은 한일 종료가 같았다. 한국 이벤트 게시판 공지가 나오면 자동이 대체한다.",
+    "detail": "1.1 버전 「미래로 부는 바람」의 신규 5성 캐릭터입니다. 어둠·얼음 속성의 파괴 직업이며, 「연회 뒤의 봄기운」 운명 관측에서 만날 수 있습니다. 4성 테라라와 미티의 획득 확률도 함께 올라갑니다. 시작 시각은 점검이 끝나는 때라 달라질 수 있습니다.",
+    "basis": "한국 점검 공지 (12.31)와 일본 공식 픽업 안내",
+    "confirmed": true
   }
 }
