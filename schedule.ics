@@ -71,6 +71,12 @@ UID:manual-c90ec953@gameschedule
 URL:https://azurpromilia.nexon.com/news/update/3615844
 END:VEVENT
 BEGIN:VEVENT
+DTEND:20270215T195900Z
+DTSTART:20270126T030000Z
+SUMMARY:[아주르 프로밀리아] [예측] 쿠이모
+UID:manual-4cb8b620@gameschedule
+END:VEVENT
+BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:엔드필드 1주년 페스티벌 종료 3시간 전
